@@ -1,12 +1,13 @@
-import { nodeFrontmatterSchema, type NodeFrontmatter, type ReportItem } from '@/lib/content/schema'
+import { nodeFrontmatterSchema, type NodeFrontmatter, type ReportItem, type TrendEntry } from '@/lib/content/schema'
 import type { Status } from '@/lib/content/enums'
 import type { Highlight, Person } from '@/lib/content/types'
 import { isAdjacentStatus } from '@/lib/radar'
 import { splitSectionsBy } from '@/lib/content/sections'
 import { normalizeUrl, type RawItem } from './collect'
 import type { Judgement } from './judge'
+import { statsForKeys, type Candidate, type Key, type KeyStats } from './trends'
 
-export const LIMITS = { items: 15, statusChanges: 5, newNodes: 3, highlights: 5 } as const
+export const LIMITS = { items: 15, statusChanges: 5, newNodes: 3, highlights: 5, trends: 5 } as const
 const MAX_HIGHLIGHTS = 5
 
 export interface ValidationContext {
@@ -15,6 +16,12 @@ export interface ValidationContext {
   people: Person[]
   categoryIds: string[]
   today: string
+  candidates: Candidate[]
+  stats: Map<Key, KeyStats>
+  /** URLs normalizadas no sembradas de las últimas 2 semanas */
+  archiveUrls: Set<string>
+  personIds: Set<string>
+  paths: { id: string; nodes: string[] }[]
 }
 
 export interface StatusChange { nodeId: string; from: Status; to: Status; reason: string; evidence: string[] }
@@ -27,6 +34,7 @@ export interface ValidatedJudgement {
   statusChanges: StatusChange[]
   newNodes: NewNode[]
   highlights: HighlightProposal[]
+  trends: TrendEntry[]
   discarded: string[]
 }
 
@@ -140,11 +148,45 @@ export function validateJudgement(j: Judgement, ctx: ValidationContext): Validat
     })
   }
 
+  // Tendencias: las claves, las URLs y las cifras salen del código; el modelo solo elige y redacta
+  const candidateByKey = new Map(ctx.candidates.map((c) => [c.key, c]))
+  const sourceByUrl = new Map<string, string>()
+  for (const it of ctx.items) sourceByUrl.set(it.url, it.source)
+  for (const c of ctx.candidates) for (const s of c.samples) sourceByUrl.set(normalizeUrl(s.url) ?? s.url, s.source)
+  const inArchive = (urls: string[]) => [...new Set(urls.map((u) => normalizeUrl(u) ?? u))].filter((u) => ctx.archiveUrls.has(u))
+  const newNodeIds = new Set(newNodes.map((n) => n.front.id))
+  const pathById = new Map(ctx.paths.map((p) => [p.id, p]))
+
+  const drop = (label: string, why: string) => discarded.push(`${label}: ${why}`)
+  const trends: TrendEntry[] = []
+  for (const t of j.trends) {
+    const label = `tendencia "${t.label}"`
+    const badKey = t.keys.find((k) => !candidateByKey.has(k))
+    if (t.keys.length === 0) { drop(label, 'sin claves'); continue }
+    if (badKey) { drop(label, `clave "${badKey}" no es candidata`); continue }
+    const summary = t.summary.trim()
+    if (!t.label.trim() || !summary || summary.length > 280) { drop(label, 'etiqueta o resumen vacío, o resumen de más de 280 caracteres'); continue }
+    const evidence = inArchive(t.evidence).slice(0, 5)
+    if (evidence.length < 2) { drop(label, 'menos de 2 URLs de evidencia en el archivo'); continue }
+    const videos = inArchive(t.learn.videos).filter((u) => ctx.personIds.has(sourceByUrl.get(u) ?? '')).slice(0, 2)
+    if (videos.length === 0) { drop(label, 'ningún video de un referente en el archivo'); continue }
+    if (trends.length >= LIMITS.trends) { drop(label, `supera el tope de ${LIMITS.trends}`); continue }
+    const node = t.learn.node && (nodeStatus.has(t.learn.node) || newNodeIds.has(t.learn.node)) ? t.learn.node : undefined
+    const path = node && t.learn.path && pathById.get(t.learn.path)?.nodes.includes(node) ? t.learn.path : undefined
+    const keys = [...new Set(t.keys)]
+    const stats = statsForKeys(ctx.stats, keys)
+    trends.push({
+      keys, label: t.label.trim(), eje: t.eje ?? undefined, kind: candidateByKey.get(keys[0])!.kind,
+      summary, evidence, creators: stats.creators2w.length, mentions: stats.mentions,
+      learn: { node, videos, path },
+    })
+  }
+
   // El resumen no se descarta: perderlo dejaría el informe sin contexto; se bajan sus títulos a ###
   let summary = j.summary.trim()
   if (hasH2(summary)) {
     summary = demoteH2(summary)
     reject('resumen semanal', 'tenía títulos ##; se convirtieron en ###')
   }
-  return { summary, items, statusChanges, newNodes, highlights, discarded }
+  return { summary, items, statusChanges, newNodes, highlights, trends, discarded }
 }

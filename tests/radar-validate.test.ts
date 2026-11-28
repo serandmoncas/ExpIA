@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest'
 import { validateJudgement, type ValidationContext } from '@/scripts/radar/validate'
 import { EMPTY_JUDGEMENT, type Judgement } from '@/scripts/radar/judge'
 import type { RawItem } from '@/scripts/radar/collect'
+import type { Candidate, KeyStats } from '@/scripts/radar/trends'
 import type { Person } from '@/lib/content/types'
 
 type NewNodeIn = Judgement['newNodes'][number]
@@ -12,12 +13,26 @@ const person = (id: string, highlightCount: number): Person => ({
   highlights: Array.from({ length: highlightCount }, (_, i) => ({ title: `h${i}`, url: `https://example.com/${id}/${i}`, format: 'video' as const })),
   verified: false, added: '2026-10-17', why: 'w',
 })
+const stat = (key: string, mentions: number[], creators2w: string[]): KeyStats => ({ key, mentions, creators1w: creators2w, creators2w, creators4w: creators2w, firstSeen: '2026-10-01' })
+const sample = (url: string, source = 'blog') => ({ title: `T ${url}`, url, source })
+const SA = stat('node:rag', [0, 0, 0, 0, 0, 0, 1, 2], ['p', 'q'])
+const SB = stat('term:rag-agentico', [0, 0, 0, 0, 0, 0, 0, 3], ['q', 'r', 's'])
+const cand = (s: KeyStats, kind: Candidate['kind'], samples = [sample('https://a.com/1'), sample('https://a.com/2'), sample('https://www.youtube.com/watch?v=p1', 'p')]): Candidate => ({ key: s.key, kind, stats: s, samples })
+const tr = (o: Partial<Judgement['trends'][number]> = {}): Judgement['trends'][number] => ({
+  keys: ['node:rag'], label: 'RAG', eje: null, summary: 'Importa.', evidence: ['https://a.com/1', 'https://a.com/2'],
+  learn: { node: 'rag', videos: ['https://www.youtube.com/watch?v=p1'], path: null }, ...o,
+})
 const ctx = (o: Partial<ValidationContext> = {}): ValidationContext => ({
   items: [raw('https://a.com/1'), raw('https://a.com/2'), raw('https://www.youtube.com/watch?v=p1', 'p'), raw('https://www.youtube.com/watch?v=p2', 'p')],
   nodes: [{ id: 'rag', status: 'mainstream' }, { id: 'mcp', status: 'emerging' }],
   people: [person('p', 4)],
   categoryIds: ['llm-apps'],
   today: '2026-10-23',
+  candidates: [cand(SA, 'semana'), cand(SB, 'nueva')],
+  stats: new Map([[SA.key, SA], [SB.key, SB]]),
+  archiveUrls: new Set(['https://a.com/1', 'https://a.com/2', 'https://www.youtube.com/watch?v=p1', 'https://www.youtube.com/watch?v=p2']),
+  personIds: new Set(['p']),
+  paths: [{ id: 'ruta-rag', nodes: ['rag'] }, { id: 'ruta-otra', nodes: ['mcp'] }],
   ...o,
 })
 const j = (o: Partial<Judgement> = {}): Judgement => ({ ...EMPTY_JUDGEMENT, summary: 'Semana movida.', ...o })
@@ -135,5 +150,64 @@ describe('validateJudgement: títulos ## en el texto del modelo', () => {
     const v = validateJudgement(j({ summary: '## Lo importante\nTexto' }), ctx())
     expect(v.summary).toBe('### Lo importante\nTexto')
     expect(v.discarded.some((d) => d.startsWith('resumen semanal'))).toBe(true)
+  })
+})
+
+describe('validateJudgement: tendencias', () => {
+  it('acepta una tendencia válida y fija kind y cifras desde el código', () => {
+    const v = validateJudgement(j({ trends: [tr()] }), ctx())
+    expect(v.trends).toEqual([{
+      keys: ['node:rag'], label: 'RAG', kind: 'semana', summary: 'Importa.', evidence: ['https://a.com/1', 'https://a.com/2'],
+      creators: 2, mentions: SA.mentions, learn: { node: 'rag', videos: ['https://www.youtube.com/watch?v=p1'], path: undefined },
+    }])
+    expect(v.trends[0].eje).toBeUndefined()
+    expect(v.discarded).toEqual([])
+  })
+  it('convierte eje y descarta una tendencia con una clave que no es candidata', () => {
+    expect(validateJudgement(j({ trends: [tr({ eje: 'herramientas' })] }), ctx()).trends[0].eje).toBe('herramientas')
+    const v = validateJudgement(j({ trends: [tr({ keys: ['node:rag', 'term:inventado'] })] }), ctx())
+    expect(v.trends).toEqual([])
+    expect(v.discarded).toEqual(['tendencia "RAG": clave "term:inventado" no es candidata'])
+  })
+  it('quita evidencia que no está en el archivo y descarta si quedan menos de 2', () => {
+    const ok = validateJudgement(j({ trends: [tr({ evidence: ['https://a.com/1?utm_source=x', 'https://a.com/2', 'https://inventada.com'] })] }), ctx())
+    expect(ok.trends[0].evidence).toEqual(['https://a.com/1', 'https://a.com/2'])
+    const bad = validateJudgement(j({ trends: [tr({ evidence: ['https://a.com/1', 'https://inventada.com'] })] }), ctx())
+    expect(bad.trends).toEqual([])
+    expect(bad.discarded[0]).toMatch(/evidencia/)
+  })
+  it('las cifras salen del código, no del modelo', () => {
+    const v = validateJudgement(j({ trends: [tr({ keys: ['term:rag-agentico', 'node:rag'] })] }), ctx())
+    expect(v.trends[0].kind).toBe('nueva')
+    expect(v.trends[0].creators).toBe(4)
+    expect(v.trends[0].mentions).toEqual([0, 0, 0, 0, 0, 0, 1, 5])
+  })
+  it('learn.videos solo acepta ítems de referentes; sin ninguno se descarta', () => {
+    const v = validateJudgement(j({ trends: [tr({ learn: { node: 'rag', videos: ['https://a.com/1', 'https://www.youtube.com/watch?v=p1'], path: null } })] }), ctx())
+    expect(v.trends[0].learn.videos).toEqual(['https://www.youtube.com/watch?v=p1'])
+  })
+  it('descarta la tendencia si no queda ningún video de referente', () => {
+    const v = validateJudgement(j({ trends: [tr({ learn: { node: 'rag', videos: ['https://a.com/1'], path: null } })] }), ctx())
+    expect(v.trends).toEqual([])
+    expect(v.discarded[0]).toMatch(/video/)
+  })
+  it('learn.node inexistente pasa a undefined', () => {
+    const v = validateJudgement(j({ trends: [tr({ learn: { node: 'zzz', videos: ['https://www.youtube.com/watch?v=p1'], path: 'ruta-rag' } })] }), ctx())
+    expect(v.trends[0].learn).toEqual({ node: undefined, videos: ['https://www.youtube.com/watch?v=p1'], path: undefined })
+  })
+  it('learn.path se omite si la ruta no contiene el nodo o no existe', () => {
+    const f = (path: string) => validateJudgement(j({ trends: [tr({ learn: { node: 'rag', videos: ['https://www.youtube.com/watch?v=p1'], path } })] }), ctx()).trends[0].learn.path
+    expect(f('ruta-otra')).toBeUndefined()
+    expect(f('nada')).toBeUndefined()
+    expect(f('ruta-rag')).toBe('ruta-rag')
+  })
+  it('learn.node acepta el id de un nodo nuevo de la misma semana', () => {
+    const v = validateJudgement(j({ newNodes: [newNode('nuevo')], trends: [tr({ learn: { node: 'nuevo', videos: ['https://www.youtube.com/watch?v=p1'], path: null } })] }), ctx())
+    expect(v.trends[0].learn.node).toBe('nuevo')
+  })
+  it('recorta a 5 tendencias', () => {
+    const v = validateJudgement(j({ trends: Array.from({ length: 6 }, (_, n) => tr({ label: `T${n}` })) }), ctx())
+    expect(v.trends).toHaveLength(5)
+    expect(v.discarded).toHaveLength(1)
   })
 })
