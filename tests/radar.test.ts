@@ -7,7 +7,7 @@ const item = (url: string, o: Partial<ReportItem> = {}): ReportItem => ({
   title: url, url, source: 'hn', publishedAt: '2026-10-20', topics: ['rag'], relevance: 'medium', summary: 's', ...o,
 })
 const report = (week: string, items: ReportItem[] = []): Report => ({
-  week, from: week, sourcesChecked: 1, items, proposals: [], generated: { by: 'manual', at: `${week}T00:00:00Z` }, summary: 'r',
+  week, from: week, sourcesChecked: 1, items, proposals: [], trends: [], continuing: [], cooled: [], generated: { by: 'manual', at: `${week}T00:00:00Z` }, summary: 'r',
 })
 
 describe('getLatestReport', () => {

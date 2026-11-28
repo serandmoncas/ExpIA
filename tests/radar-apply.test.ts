@@ -28,6 +28,7 @@ const REPORT: RadarFrontmatter = {
   week: '2026-10-23', from: '2026-10-16', sourcesChecked: 2,
   items: [{ title: 'Nuevo modelo & agentes', url: 'https://blog.example.com/nuevo-modelo', source: 'blog', publishedAt: '2026-10-20', topics: ['mcp'], relevance: 'high', summary: 'Un modelo: "nuevo".' }],
   proposals: [{ type: 'status', target: 'mcp', from: 'emerging', to: 'rising', reason: 'r', evidence: ['https://blog.example.com/nuevo-modelo'] }],
+  trends: [], continuing: [], cooled: [],
   generated: { by: 'radar-agent', model: 'claude-opus-5-5', at: '2026-10-23T13:00:00.000Z' },
 }
 

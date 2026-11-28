@@ -116,6 +116,9 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
     sourcesChecked,
     items: validated.items,
     proposals: toReportProposals(applied),
+    trends: [],
+    continuing: [],
+    cooled: [],
     generated: { by: 'radar-agent', ...(items.length ? { model: MODEL } : {}), at: deps.now.toISOString() },
   }
   const summary = validated.summary || 'Sin novedades destacadas esta semana.'

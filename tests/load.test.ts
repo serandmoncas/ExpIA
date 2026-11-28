@@ -278,6 +278,66 @@ describe('loadCatalog: radar', () => {
   })
 })
 
+const EV = '["https://example.com/a", "https://example.com/b"]'
+const trend = (over: Record<string, string> = {}) => {
+  const f: Record<string, string> = {
+    keys: '[mcp]', label: '"MCP"', eje: 'herramientas', kind: 'nueva', summary: '"Resumen"', evidence: EV,
+    creators: '3', mentions: '[0, 0, 0, 0, 0, 1, 2, 3]', learn: '{ node: a, videos: ["https://example.com/v"] }', ...over,
+  }
+  return `{ ${Object.entries(f).map(([k, v]) => `${k}: ${v}`).join(', ')} }`
+}
+const followUp = '{ keys: [mcp], label: "MCP", since: 2026-10-16, creators: 2, mentions: [0, 0, 0, 0, 1, 1, 1, 1] }'
+
+describe('loadCatalog: tendencias del radar', () => {
+  it('un informe sin trends ni continuing ni cooled sigue siendo válido', () => {
+    const cat = loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23') }))
+    expect(cat.reports[0].trends).toEqual([])
+    expect(cat.reports[0].continuing).toEqual([])
+    expect(cat.reports[0].cooled).toEqual([])
+  })
+  it('los informes reales de content/radar siguen cargando', () => {
+    expect(() => loadCatalog(path.join(process.cwd(), 'content'))).not.toThrow()
+  })
+  it('acepta una entrada completa, con eje opcional, y los seguimientos', () => {
+    const trends = `[${trend()}, ${trend().replace('eje: herramientas, ', '')}]`
+    const cat = loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends, continuing: `[${followUp}]`, cooled: `[${followUp}]` }) }))
+    expect(cat.reports[0].trends).toHaveLength(2)
+    expect(cat.reports[0].trends[0].eje).toBe('herramientas')
+    expect(cat.reports[0].trends[1].eje).toBeUndefined()
+    expect(cat.reports[0].continuing[0].since).toBe('2026-10-16')
+  })
+  it('rechaza mentions de largo distinto de 8', () => {
+    const trends = `[${trend({ mentions: '[0, 1, 2]' })}]`
+    const errs = errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends }) }))
+    expect(errs.some((e) => e.startsWith(`${W} › trends.0.mentions`))).toBe(true)
+  })
+  it('rechaza más de 5 entradas', () => {
+    const trends = `[${Array(6).fill(trend()).join(', ')}]`
+    const errs = errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends }) }))
+    expect(errs.some((e) => e.startsWith(`${W} › trends`))).toBe(true)
+  })
+  it('rechaza evidence con menos de 2 URLs', () => {
+    const trends = `[${trend({ evidence: '["https://example.com/a"]' })}]`
+    const errs = errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends }) }))
+    expect(errs.some((e) => e.startsWith(`${W} › trends.0.evidence`))).toBe(true)
+  })
+  it('reporta un eje inválido en un referente', () => {
+    const errs = errorsOf(withPerson({ p: personFile('p', { ejes: '[frontend]' }) }))
+    expect(errs.some((e) => e.startsWith('people/p.mdx › ejes.0'))).toBe(true)
+  })
+  it('acepta ejes válidos en un referente', () => {
+    expect(loadCatalog(withPerson({ p: personFile('p', { ejes: '[arquitectura, interfaces]' }) })).people[0].ejes).toEqual(['arquitectura', 'interfaces'])
+  })
+  it('falla si trends[].learn.node no existe', () => {
+    const trends = `[${trend({ learn: '{ node: zzz, videos: ["https://example.com/v"] }' })}]`
+    expect(errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends }) }))).toContain(`${W} › trends.0.learn.node: "zzz" no existe`)
+  })
+  it('falla si trends[].learn.path no existe', () => {
+    const trends = `[${trend({ learn: '{ path: zzz, videos: ["https://example.com/v"] }' })}]`
+    expect(errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends }) }))).toContain(`${W} › trends.0.learn.path: "zzz" no existe`)
+  })
+})
+
 describe('loadCatalog: rutas', () => {
   const REVIEW = '[{ question: "¿a?", answer: "b" }, { question: "¿c?", answer: "d" }]'
   // Cadena n1 ← n2 ← … ← n9: cada nodo requiere el anterior

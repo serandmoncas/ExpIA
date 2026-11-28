@@ -31,6 +31,13 @@ export type Relevance = (typeof RELEVANCES)[number]
 export type ProposalType = (typeof PROPOSAL_TYPES)[number]
 export type SourceKind = (typeof SOURCE_KINDS)[number]
 
+export const EJES = ['arquitectura', 'herramientas', 'novedades', 'interfaces'] as const
+// semana = arranque en frío ("tema de la semana")
+export const TREND_KINDS = ['nueva', 'sube', 'semana'] as const
+
+export type Eje = (typeof EJES)[number]
+export type TrendKind = (typeof TREND_KINDS)[number]
+
 export const LABELS: Record<string, string> = {
   concept: 'Concepto',
   technique: 'Técnica',
@@ -77,4 +84,11 @@ export const LABELS: Record<string, string> = {
   feeds: 'Feed de YouTube',
   rss: 'RSS',
   hackernews: 'Hacker News',
+  arquitectura: 'Arquitectura',
+  herramientas: 'Herramientas y agentes',
+  novedades: 'Novedades',
+  interfaces: 'Interfaces',
+  nueva: 'Nueva',
+  sube: 'Sube',
+  semana: 'Tema de la semana',
 }
