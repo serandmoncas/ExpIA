@@ -30,7 +30,7 @@ describe('buildStats / isCandidate', () => {
   })
 
   it('1 mención por semana que pasa a 4 en las últimas 2 es "sube"; 3 por semana antes y 4 después es null', () => {
-    const base = [mk('ana', 16, ['n']), mk('ana', 23, ['n']), mk('ana', 30, ['n']), mk('ana', 37, ['n']), mk('ana', 44, ['n']), mk('ana', 48, ['n'])]
+    const base = [mk('ana', 16, ['n']), mk('ana', 23, ['n']), mk('ana', 30, ['n']), mk('ana', 37, ['n']), mk('ana', 44, ['n'])]
     const rise = [mk('ana', 1, ['n']), mk('beto', 3, ['n']), mk('carla', 8, ['n']), mk('beto', 10, ['n'])]
     expect(kindOf([...base, ...rise], 'node:n')).toBe('sube')
     const dense = Array.from({ length: 18 }, (_, i) => mk('ana', 15 + (i % 6) * 5 + 1, ['m']))
@@ -75,6 +75,15 @@ describe('buildStats / isCandidate', () => {
     expect(stats.get('node:n')!.mentions.reduce((a, b) => a + b, 0)).toBe(1)
   })
 
+  it('arranque reciente: con 4 semanas de historial el promedio usa solo las semanas con datos (plano 14/semana es null)', () => {
+    const items = [mk('ana', 28.5, ['otro'])]
+    for (const w of [4, 5, 6, 7]) for (let i = 0; i < 14; i++) items.push(mk(['ana', 'beto', 'carla'][i % 3], (7 - w) * 7 + 1 + i * 0.4, ['n']))
+    const { stats, historyWeeks } = buildStats(items, PEOPLE, NOW)
+    expect(historyWeeks).toBe(4)
+    expect(stats.get('node:n')!.mentions.slice(4)).toEqual([14, 14, 14, 14])
+    expect(isCandidate(stats.get('node:n')!, historyWeeks, NOW)).toBeNull()
+  })
+
   it('statsForKeys suma menciones y une creadores sin duplicar', () => {
     const { stats } = run([mk('ana', 1, ['a']), mk('ana', 2, [], ['b']), mk('beto', 2, [], ['b'])])
     const u = statsForKeys(stats, ['node:a', 'term:b'])
@@ -105,6 +114,22 @@ describe('followUps / pickCandidates', () => {
     const again = followUps([report('2026-12-04', [t]), report('2026-12-11', [], f.cooled)], stats, historyWeeks, NOW)
     expect(again.cooled).toEqual([])
     expect(again.excluded.has('node:n')).toBe(true)
+  })
+
+  it('las tendencias de arranque en frío ("semana") no se siguen ni se excluyen', () => {
+    const { stats, historyWeeks } = run(rising)
+    const t = { ...trend(['node:n'], [0, 0, 0, 0, 0, 0, 1, 2]), kind: 'semana' } as Report['trends'][number]
+    const f = followUps([report('2026-12-18', [t])], stats, historyWeeks, NOW)
+    expect(f.continuing).toEqual([])
+    expect(f.cooled).toEqual([])
+    expect(f.excluded.has('node:n')).toBe(false)
+  })
+
+  it('el informe del mismo día no cuenta como anterior', () => {
+    const { stats, historyWeeks } = run(rising)
+    const f = followUps([report('2026-12-25', [trend(['node:n'], [0, 0, 0, 0, 0, 0, 1, 2])])], stats, historyWeeks, NOW)
+    expect(f.continuing).toEqual([])
+    expect(f.excluded.size).toBe(0)
   })
 
   it('pickCandidates devuelve como máximo 15, con muestras de las últimas 2 semanas', () => {

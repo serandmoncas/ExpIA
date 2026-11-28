@@ -9,10 +9,12 @@ import { resolveMissingFeeds } from './resolve-feeds'
 import { judge, EMPTY_JUDGEMENT, MODEL, type JudgeClient, type JudgeInput } from './judge'
 import { validateJudgement } from './validate'
 import { applyProposals, writeReport, type Proposals } from './apply'
-import { readArchive, type ArchivedItem } from './archive'
+import { readArchive, readFailures, type ArchivedItem } from './archive'
 import { buildStats, followUps, pickCandidates, type Candidate, type Key, type KeyStats } from './trends'
 
 export const MAX_ITEMS = 250
+/** 8 y no 7: la foto diaria es a las 12:00 UTC y el semanal a las 13:00; seenUrls evita repetir ítems ya informados. */
+export const WEEK_ITEMS_DAYS = 8
 const DAY = 86_400_000
 const toDay = (d: Date) => d.toISOString().slice(0, 10)
 
@@ -77,7 +79,7 @@ export function weekFromArchive(archive: ArchivedItem[], catalog: Catalog, now: 
   const byUrl = new Map<string, ArchivedItem>()
   for (const item of archive) {
     const url = normalizeUrl(item.url)
-    if (!url || seen.has(url) || byUrl.has(url) || !inWindow(item, now, 7)) continue
+    if (!url || seen.has(url) || byUrl.has(url) || !inWindow(item, now, WEEK_ITEMS_DAYS)) continue
     byUrl.set(url, { ...item, url })
   }
   return [...byUrl.values()]
@@ -148,16 +150,19 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   let continuing: RadarFrontmatter['continuing'] = []
   let cooled: RadarFrontmatter['cooled'] = []
   let archiveUrls = new Set<string>()
+  let history: number | undefined
   if (useArchive) {
     // El archivo ya trae lo que leyó la recolección diaria: no se vuelven a pedir los feeds
     const feeds = await resolveMissingFeeds(catalog.people, deps.fetch)
     items = weekFromArchive(archive, catalog, deps.now)
     resolved = feeds.resolved
-    failures = feeds.failures
+    // fallos de las recolecciones diarias de los últimos 7 días (incluido hoy)
+    failures = [...new Set([...feeds.failures, ...readFailures(deps.archiveDir!, toDay(new Date(deps.now.getTime() - 6 * DAY)))])]
     sourcesChecked = new Set(items.map((i) => i.source)).size
     const personIds = new Set(catalog.people.map((p) => p.id))
     const built = buildStats(archive, personIds, deps.now)
     stats = built.stats
+    history = built.historyWeeks
     const follow = followUps(catalog.reports, stats, built.historyWeeks, deps.now)
     continuing = follow.continuing
     cooled = follow.cooled
@@ -204,6 +209,7 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
     trends: validated.trends.map((t) => (t.learn.node && !knownNodes.has(t.learn.node) ? { ...t, learn: { videos: t.learn.videos } } : t)),
     continuing,
     cooled,
+    ...(history !== undefined ? { history } : {}),
     generated: { by: 'radar-agent', ...(called ? { model: MODEL } : {}), at: deps.now.toISOString() },
   }
   const summary = validated.summary || 'Sin novedades destacadas esta semana.'

@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
-import { judge, buildUserMessage, judgementSchema, EMPTY_JUDGEMENT, JudgeError, MODEL, FALLBACK_BETA, type Judgement, type JudgeClient, type JudgeInput } from '@/scripts/radar/judge'
+import { judge, buildUserMessage, judgementSchema, SYSTEM_PROMPT, EMPTY_JUDGEMENT, JudgeError, MODEL, FALLBACK_BETA, type Judgement, type JudgeClient, type JudgeInput } from '@/scripts/radar/judge'
 
 const INPUT: JudgeInput = {
   items: [{ title: 'Nuevo', url: 'https://blog.example.com/nuevo', source: 'blog', publishedAt: '2026-10-21T00:00:00.000Z', excerpt: 'x' }],
@@ -23,6 +23,12 @@ function fakeClient(response: { stop_reason: string; parsed_output: Judgement | 
 describe('judgementSchema', () => {
   it('funciona con el helper de salida estructurada del SDK (zod v4)', () => {
     expect(betaZodOutputFormat(judgementSchema).parse(JSON.stringify(RESULT))).toEqual(RESULT)
+  })
+})
+
+describe('SYSTEM_PROMPT', () => {
+  it('la regla general de URLs admite también los samples de los candidatos', () => {
+    expect(SYSTEM_PROMPT).toContain('Usa solo URLs que aparezcan en la lista de ítems o en los samples de los candidatos.')
   })
 })
 

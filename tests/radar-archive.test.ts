@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { readArchive, readArchiveByDay, writeDay, archivedUrls, seedFromReports, type ArchivedItem } from '@/scripts/radar/archive'
+import { readArchive, readArchiveByDay, writeDay, archivedUrls, seedFromReports, writeFailures, readFailures, type ArchivedItem } from '@/scripts/radar/archive'
 import type { Report } from '@/lib/content/types'
 
 const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'radar-archive-'))
@@ -67,5 +67,20 @@ describe('archive', () => {
     expect(byDay.get('2026-11-01')?.map((i) => i.url)).toEqual(['https://a.com/x'])
     expect(byDay.get('seed')).toHaveLength(1)
     expect(byDay.has('2026-11-02')).toBe(false)
+  })
+})
+
+describe('fallos de fuentes en el archivo', () => {
+  it('writeFailures guarda failures/<día>.json y readFailures une los días desde sinceDay sin duplicar', () => {
+    const dir = tmp()
+    expect(readFailures(dir, '2026-10-01')).toEqual([])
+    writeFailures(dir, '2026-10-15', ['viejo: 500'])
+    writeFailures(dir, '2026-10-20', ['blog: 404 (https://b/feed)', 'hn: timeout'])
+    writeFailures(dir, '2026-10-21', ['blog: 404 (https://b/feed)'])
+    expect(JSON.parse(fs.readFileSync(path.join(dir, 'failures', '2026-10-20.json'), 'utf8'))).toEqual({ day: '2026-10-20', failures: ['blog: 404 (https://b/feed)', 'hn: timeout'] })
+    expect(readFailures(dir, '2026-10-17')).toEqual(['blog: 404 (https://b/feed)', 'hn: timeout'])
+    // el mismo día se reescribe con lo último
+    writeFailures(dir, '2026-10-21', [])
+    expect(readFailures(dir, '2026-10-21')).toEqual([])
   })
 })

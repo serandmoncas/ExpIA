@@ -1,9 +1,9 @@
 import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import path from 'node:path'
-import { runRadar, renderPrBody } from '@/scripts/radar/pipeline'
+import { runRadar, renderPrBody, weekFromArchive } from '@/scripts/radar/pipeline'
 import { renderReport } from '@/scripts/radar/apply'
-import type { ArchivedItem } from '@/scripts/radar/archive'
+import { writeFailures, type ArchivedItem } from '@/scripts/radar/archive'
 import type { RadarFrontmatter } from '@/lib/content/schema'
 import type { FetchFn } from '@/scripts/radar/fetch-sources'
 import type { Judgement, JudgeClient } from '@/scripts/radar/judge'
@@ -90,7 +90,7 @@ describe('runRadar', () => {
     expect(res.report!.continuing).toEqual([])
     expect(res.report!.cooled).toEqual([])
     const mdx = fs.readFileSync(path.join(dir, 'radar/2026-10-23.mdx'), 'utf8')
-    expect(mdx).not.toMatch(/^(trends|continuing|cooled):/m)
+    expect(mdx).not.toMatch(/^(trends|continuing|cooled|history):/m)
   })
 
   it('sin ítems nuevos ni feeds no llama al modelo ni reporta cambios', async () => {
@@ -132,8 +132,8 @@ const ARCHIVE_ITEMS = [
 const PREV: RadarFrontmatter = {
   week: '2026-10-16', from: '2026-10-09', sourcesChecked: 3, items: [], proposals: [],
   trends: [
-    { keys: ['term:foo'], label: 'Foo', kind: 'semana', summary: 'Foo crece.', evidence: ['https://a.example.com/1', 'https://a.example.com/2'], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 3], learn: { videos: ['https://a.example.com/1'] } },
-    { keys: ['term:bar'], label: 'Bar', kind: 'semana', summary: 'Bar crece.', evidence: ['https://a.example.com/3', 'https://a.example.com/4'], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 4, 6], learn: { videos: ['https://a.example.com/3'] } },
+    { keys: ['term:foo'], label: 'Foo', kind: 'nueva', summary: 'Foo crece.', evidence: ['https://a.example.com/1', 'https://a.example.com/2'], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 3], learn: { videos: [{ url: 'https://a.example.com/1', source: 'p' }] } },
+    { keys: ['term:bar'], label: 'Bar', kind: 'nueva', summary: 'Bar crece.', evidence: ['https://a.example.com/3', 'https://a.example.com/4'], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 4, 6], learn: { videos: [{ url: 'https://a.example.com/3', source: 'p' }] } },
   ],
   continuing: [], cooled: [],
   generated: { by: 'radar-agent', model: 'claude-opus-5-5', at: '2026-10-16T13:00:00Z' },
@@ -186,10 +186,11 @@ describe('runRadar con archivo', () => {
     const res = await runRadar({ contentDir: dir, archiveDir: makeArchive(ARCHIVE_ITEMS), now: A_NOW, fetch: fakeFetch(ROUTES), client: fakeClient(TREND_JUDGEMENT).client, write: true })
 
     expect(res.report!.trends).toHaveLength(1)
+    expect(res.report!.history).toBe(0)
     expect(res.report!.trends[0]).toMatchObject({
       keys: ['node:mcp'], kind: 'semana', creators: 3,
       evidence: ['https://www.youtube.com/watch?v=p1', 'https://www.youtube.com/watch?v=q1'],
-      learn: { node: 'mcp', videos: ['https://www.youtube.com/watch?v=q1'] },
+      learn: { node: 'mcp', videos: [{ url: 'https://www.youtube.com/watch?v=q1', source: 'q' }] },
     })
     expect(res.report!.continuing.map((c) => c.keys)).toEqual([['term:foo']])
     expect(res.report!.cooled.map((c) => c.keys)).toEqual([['term:bar']])
@@ -198,9 +199,31 @@ describe('runRadar con archivo', () => {
     const cat = loadCatalog(dir)
     const report = cat.reports.find((r) => r.week === '2026-10-23')!
     expect(report.trends.map((t) => t.label)).toEqual(['MCP en todas partes'])
+    expect(report.history).toBe(0)
     expect(report.continuing[0]).toMatchObject({ label: 'Foo', since: '2026-10-16' })
     expect(report.cooled[0]).toMatchObject({ label: 'Bar', since: '2026-10-16' })
     expect(res.prBody).toContain('### Tendencias')
+  })
+})
+
+describe('weekFromArchive', () => {
+  it('toma 8 días: no pierde lo publicado entre la recolección diaria (12:00) y el semanal (13:00) de hace una semana', () => {
+    const cat = loadCatalog(makeDir(ARCHIVE_FILES))
+    const at = (iso: string) => archived('p', 9, { url: `https://x.example.com/${iso}`, publishedAt: iso })
+    const urls = weekFromArchive([at('2026-10-16T12:30:00.000Z'), at('2026-10-15T14:00:00.000Z'), at('2026-10-14T12:00:00.000Z')], cat, A_NOW).map((i) => i.url)
+    expect(urls).toEqual(['https://x.example.com/2026-10-16T12:30:00.000Z', 'https://x.example.com/2026-10-15T14:00:00.000Z'])
+  })
+})
+
+describe('runRadar con archivo: fallos de fuentes', () => {
+  it('el semanal suma los fallos de los últimos 7 días del archivo, sin duplicar, y los lista en el PR', async () => {
+    const archiveDir = makeArchive(ARCHIVE_ITEMS)
+    writeFailures(archiveDir, '2026-10-15', ['viejo: 500 (https://viejo/feed)'])
+    writeFailures(archiveDir, '2026-10-20', ['blog: 404 (https://blog/feed)'])
+    writeFailures(archiveDir, '2026-10-23', ['blog: 404 (https://blog/feed)', 'hn: timeout (https://hn)'])
+    const res = await runRadar({ contentDir: makeDir(ARCHIVE_FILES), archiveDir, now: A_NOW, fetch: fakeFetch(ROUTES), client: fakeClient(TREND_JUDGEMENT).client, write: false })
+    expect(res.failures).toEqual(['blog: 404 (https://blog/feed)', 'hn: timeout (https://hn)'])
+    expect(res.prBody).toContain('### Fuentes con error\n\n- blog: 404 (https://blog/feed)\n- hn: timeout (https://hn)')
   })
 })
 

@@ -57,6 +57,15 @@ describe('workflow diario del radar', () => {
     expect(dailyConc['cancel-in-progress']).toBe(false)
   })
 
+  it('si el etiquetado falla, igual guarda lo escrito: el push corre con always() solo si run-daily llegó a escribir', () => {
+    const all = dailySteps as (Step & { id?: string; if?: string })[]
+    const run = all.find((s) => /run-daily\.ts/.test(s.run ?? ''))!
+    const save = all.find((s) => /git push/.test(s.run ?? ''))!
+    expect(run.id).toBeTruthy()
+    expect(save.if).toContain('always()')
+    expect(save.if).toContain(`steps.${run.id}.outputs.escrito == 'true'`)
+  })
+
   it('vercel.json desactiva el despliegue de datos/radar', () => {
     const vercel = JSON.parse(fs.readFileSync('vercel.json', 'utf8'))
     expect(vercel.git.deploymentEnabled['datos/radar']).toBe(false)

@@ -3,7 +3,7 @@ import { collectItems } from './collect'
 import { buildRequests, fetchAll, type FetchFn } from './fetch-sources'
 import { resolveMissingFeeds } from './resolve-feeds'
 import type { JudgeClient } from './judge'
-import { archivedUrls, readArchive, readArchiveByDay, seedFromReports, writeDay, type ArchivedItem } from './archive'
+import { archivedUrls, readArchive, readArchiveByDay, seedFromReports, writeDay, writeFailures, type ArchivedItem } from './archive'
 import { tagItems } from './tag'
 
 export const DAILY_WINDOW_DAYS = 2
@@ -29,6 +29,11 @@ export interface DailyResult {
   failures: string[]
 }
 
+/** Había ítems que etiquetar y ninguno quedó etiquetado: casi seguro un problema con la API o la llave. */
+export function taggingFailed(r: DailyResult): boolean {
+  return r.untagged > 0 && r.tagged + r.retagged === 0
+}
+
 export async function runDaily(deps: DailyDeps): Promise<DailyResult> {
   const log = deps.log ?? (() => {})
   const { archiveDir, now } = deps
@@ -42,6 +47,8 @@ export async function runDaily(deps: DailyDeps): Promise<DailyResult> {
   const extra = Object.fromEntries(feeds.resolved.map((f) => [f.personId, f.channelId]))
   const fetched = await fetchAll(buildRequests(catalog.sources, catalog.people, now, extra), deps.fetch, deps.githubToken)
   const failures = [...feeds.failures, ...fetched.failures.map((f) => `${f.sourceId}: ${f.error} (${f.url})`)]
+  // el semanal no vuelve a leer los feeds: los fallos le llegan por el archivo
+  writeFailures(archiveDir, day, failures)
 
   const fresh: ArchivedItem[] = collectItems(fetched.items, {
     now,

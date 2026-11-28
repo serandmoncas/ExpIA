@@ -2,8 +2,8 @@ import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { runDaily } from '@/scripts/radar/daily'
-import { readArchive, readArchiveByDay, writeDay, type ArchivedItem } from '@/scripts/radar/archive'
+import { runDaily, taggingFailed } from '@/scripts/radar/daily'
+import { readArchive, readArchiveByDay, readFailures, writeDay, type ArchivedItem } from '@/scripts/radar/archive'
 import type { FetchFn } from '@/scripts/radar/fetch-sources'
 import type { JudgeClient } from '@/scripts/radar/judge'
 import { BASE_FILES, makeDir } from './helpers/radar-content'
@@ -108,6 +108,24 @@ describe('runDaily', () => {
     expect(res.untagged).toBe(1)
     expect(logs.some((l) => /sin etiquetar/i.test(l) && l.includes('1'))).toBe(true)
     expect(readArchive(dir)[0].taggedAt).toBeNull()
+    expect(taggingFailed(res)).toBe(true)
+  })
+
+  it('taggingFailed solo es verdadero si había ítems y ninguno quedó etiquetado', () => {
+    const r = { day: 'd', added: 0, failures: [] }
+    expect(taggingFailed({ ...r, tagged: 0, retagged: 0, untagged: 0 })).toBe(false)
+    expect(taggingFailed({ ...r, tagged: 1, retagged: 0, untagged: 3 })).toBe(false)
+    expect(taggingFailed({ ...r, tagged: 0, retagged: 1, untagged: 3 })).toBe(false)
+    expect(taggingFailed({ ...r, tagged: 0, retagged: 0, untagged: 2 })).toBe(true)
+  })
+
+  it('guarda los fallos de las fuentes en failures/<día>.json', async () => {
+    const dir = archiveDir()
+    const broken = (async (input: RequestInfo | URL) => (String(input).startsWith('https://blog.example.com') ? new Response('caído', { status: 500 }) : fakeFetch(rss([]))(input))) as FetchFn
+    const res = await runDaily({ contentDir: makeDir(BASE_FILES), archiveDir: dir, now: NOW, fetch: broken, client: taggingClient() })
+    expect(res.failures.length).toBeGreaterThan(0)
+    expect(fs.existsSync(path.join(dir, 'failures', '2026-10-22.json'))).toBe(true)
+    expect(readFailures(dir, '2026-10-22')).toEqual(res.failures)
   })
 
   it('siembra desde los informes en la primera ejecución', async () => {

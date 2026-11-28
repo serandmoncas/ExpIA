@@ -176,7 +176,7 @@ const trendSchema = z
     creators: z.number().int().nonnegative(),
     mentions: mentionsSchema,
     learn: z
-      .object({ node: id.optional(), videos: z.array(url).min(1).max(2), path: id.optional() })
+      .object({ node: id.optional(), videos: z.array(z.object({ url, source: id }).strict()).min(1).max(2), path: id.optional() })
       .strict(),
   })
   .strict()
@@ -202,6 +202,8 @@ export const radarFrontmatterSchema = z
     trends: z.array(trendSchema).max(5).default([]),
     continuing: z.array(followUpSchema).default([]),
     cooled: z.array(followUpSchema).default([]),
+    // semanas de historial del archivo; solo lo escribe el radar con archivo
+    history: z.number().int().min(0).max(8).optional(),
     generated: z.object({ by: z.enum(GENERATORS), model: z.string().optional(), at: z.string().min(1) }).strict(),
   })
   .strict()

@@ -2,9 +2,10 @@ import type { TrendKind } from '@/lib/content/enums'
 import type { FollowUp } from '@/lib/content/schema'
 import type { Report } from '@/lib/content/types'
 import type { ArchivedItem } from './archive'
+import { MIN_HISTORY_WEEKS } from '@/lib/radar'
 import { normalizeTerm } from './tag'
 
-export const TREND_RULES = { minCreators: 3, growthFactor: 2, maxCandidates: 15, minHistoryWeeks: 4, weeks: 8 } as const
+export const TREND_RULES = { minCreators: 3, growthFactor: 2, maxCandidates: 15, minHistoryWeeks: MIN_HISTORY_WEEKS, weeks: 8 } as const
 
 /** `node:<id>` para nodos y `term:<normalizado>` para términos libres. */
 export type Key = string
@@ -98,11 +99,17 @@ export function isCandidate(s: KeyStats, historyWeeks: number, now: Date): Trend
   const recent = s.mentions[6] + s.mentions[7]
   const twoWeeksAgo = day(new Date(now.getTime() - 2 * WEEK_MS).toISOString())
   if (before === 0 && s.firstSeen >= twoWeeksAgo) return 'nueva'
-  if (recent / 2 >= TREND_RULES.growthFactor * (before / 6)) return 'sube'
+  if (recent / 2 >= TREND_RULES.growthFactor * baseline(s, historyWeeks)) return 'sube'
   return null
 }
 
-const growth = (s: KeyStats) => ((s.mentions[6] + s.mentions[7]) / 2) / Math.max(sum(s.mentions.slice(0, 6)) / 6, 0.5)
+/** Promedio semanal de las 6 semanas previas, solo sobre las que tienen historial (tras el arranque en frío hay menos de 6). */
+function baseline(s: KeyStats, historyWeeks: number): number {
+  const base = Math.max(1, Math.min(6, historyWeeks - 2))
+  return sum(s.mentions.slice(6 - base, 6)) / base
+}
+
+const growth = (s: KeyStats, historyWeeks: number) => ((s.mentions[6] + s.mentions[7]) / 2) / Math.max(baseline(s, historyWeeks), 0.5)
 
 export function followUps(
   previous: Report[],
@@ -111,11 +118,13 @@ export function followUps(
   now: Date,
 ): { continuing: FollowUp[]; cooled: FollowUp[]; excluded: Set<Key> } {
   const since = day(new Date(now.getTime() - TREND_RULES.weeks * WEEK_MS).toISOString())
-  const recent = previous.filter((r) => r.week >= since && r.week <= day(now.toISOString())).sort((a, b) => (a.week < b.week ? -1 : 1))
+  const recent = previous.filter((r) => r.week >= since && r.week < day(now.toISOString())).sort((a, b) => (a.week < b.week ? -1 : 1))
   const alreadyCooled = new Set(recent.flatMap((r) => (r.cooled ?? []).flatMap((c) => c.keys)))
   // la aparición más vieja de cada conjunto de claves da `since` y la referencia de menciones
   const groups = new Map<string, { week: string; trend: Report['trends'][number] }>()
+  // las de arranque en frío ('semana') no tienen línea base: ni se siguen ni se excluyen
   for (const r of recent) for (const t of r.trends ?? []) {
+    if (t.kind === 'semana') continue
     const id = [...t.keys].sort().join('|')
     if (!groups.has(id)) groups.set(id, { week: r.week, trend: t })
   }
@@ -139,7 +148,7 @@ export function pickCandidates(stats: Map<Key, KeyStats>, historyWeeks: number, 
     const kind = isCandidate(s, historyWeeks, now)
     if (kind) picked.push({ key, kind, stats: s })
   }
-  picked.sort((a, b) => b.stats.creators2w.length - a.stats.creators2w.length || growth(b.stats) - growth(a.stats))
+  picked.sort((a, b) => b.stats.creators2w.length - a.stats.creators2w.length || growth(b.stats, historyWeeks) - growth(a.stats, historyWeeks))
   const recent = items
     .filter((i) => !i.seeded && (weekIndex(i.publishedAt, now) ?? -1) >= TREND_RULES.weeks - 2)
     .sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : a.publishedAt > b.publishedAt ? -1 : 0))

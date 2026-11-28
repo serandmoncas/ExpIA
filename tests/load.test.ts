@@ -282,7 +282,7 @@ const EV = '["https://example.com/a", "https://example.com/b"]'
 const trend = (over: Record<string, string> = {}) => {
   const f: Record<string, string> = {
     keys: '[mcp]', label: '"MCP"', eje: 'herramientas', kind: 'nueva', summary: '"Resumen"', evidence: EV,
-    creators: '3', mentions: '[0, 0, 0, 0, 0, 1, 2, 3]', learn: '{ node: a, videos: ["https://example.com/v"] }', ...over,
+    creators: '3', mentions: '[0, 0, 0, 0, 0, 1, 2, 3]', learn: '{ node: a, videos: [{ url: "https://example.com/v", source: p }] }', ...over,
   }
   return `{ ${Object.entries(f).map(([k, v]) => `${k}: ${v}`).join(', ')} }`
 }
@@ -305,6 +305,13 @@ describe('loadCatalog: tendencias del radar', () => {
     expect(cat.reports[0].trends[0].eje).toBe('herramientas')
     expect(cat.reports[0].trends[1].eje).toBeUndefined()
     expect(cat.reports[0].continuing[0].since).toBe('2026-10-16')
+  })
+  it('acepta history entre 0 y 8 y rechaza otros valores', () => {
+    expect(loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23', { history: '2' }) })).reports[0].history).toBe(2)
+    expect(loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23') })).reports[0].history).toBeUndefined()
+    for (const bad of ['9', '-1', '1.5']) {
+      expect(errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { history: bad }) })).some((e) => e.startsWith(`${W} › history`))).toBe(true)
+    }
   })
   it('rechaza mentions de largo distinto de 8', () => {
     const trends = `[${trend({ mentions: '[0, 1, 2]' })}]`
@@ -329,11 +336,11 @@ describe('loadCatalog: tendencias del radar', () => {
     expect(loadCatalog(withPerson({ p: personFile('p', { ejes: '[arquitectura, interfaces]' }) })).people[0].ejes).toEqual(['arquitectura', 'interfaces'])
   })
   it('falla si trends[].learn.node no existe', () => {
-    const trends = `[${trend({ learn: '{ node: zzz, videos: ["https://example.com/v"] }' })}]`
+    const trends = `[${trend({ learn: '{ node: zzz, videos: [{ url: "https://example.com/v", source: p }] }' })}]`
     expect(errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends }) }))).toContain(`${W} › trends.0.learn.node: "zzz" no existe`)
   })
   it('falla si trends[].learn.path no existe', () => {
-    const trends = `[${trend({ learn: '{ path: zzz, videos: ["https://example.com/v"] }' })}]`
+    const trends = `[${trend({ learn: '{ path: zzz, videos: [{ url: "https://example.com/v", source: p }] }' })}]`
     expect(errorsOf(withRadar({ '2026-10-23': reportFile('2026-10-23', { trends }) }))).toContain(`${W} › trends.0.learn.path: "zzz" no existe`)
   })
 })

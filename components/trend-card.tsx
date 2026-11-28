@@ -4,12 +4,12 @@ import type { TrendEntry } from '@/lib/content/schema'
 import { sparkline } from '@/lib/radar'
 import { Badge } from '@/components/ui/badge'
 
-export function TrendCard({ trend, topicTitles, pathTitles, videoOwners = {} }: {
+export function TrendCard({ trend, topicTitles, pathTitles, personNames }: {
   trend: TrendEntry
   topicTitles: Record<string, string>
   pathTitles: Record<string, string>
-  /** URL del video → nombre del referente, solo cuando se conoce */
-  videoOwners?: Record<string, string>
+  /** id del referente → nombre */
+  personNames: Record<string, string>
 }) {
   const { learn } = trend
   const hasLearn = Boolean(learn.node) || learn.videos.length > 0 || Boolean(learn.path)
@@ -31,8 +31,8 @@ export function TrendCard({ trend, topicTitles, pathTitles, videoOwners = {} }: 
         <p data-testid="trend-learn" className="text-sm">
           <span className="font-medium">Para aprender →</span>{' '}
           {learn.node && <Link href={`/node/${learn.node}`} className="underline underline-offset-4">ficha: {topicTitles[learn.node] ?? learn.node}</Link>}
-          {learn.videos.map((url) => (
-            <span key={url}>{' · '}<a href={url} target="_blank" rel="noreferrer" className="underline underline-offset-4">▶ {videoOwners[url] ?? 'Ver video'}</a></span>
+          {learn.videos.map((v) => (
+            <span key={v.url}>{' · '}<a href={v.url} target="_blank" rel="noreferrer" className="underline underline-offset-4">▶ {personNames[v.source] ?? v.source}</a></span>
           ))}
           {learn.path && <span>{' · '}<Link href={`/paths/${learn.path}`} className="underline underline-offset-4">ruta: {pathTitles[learn.path] ?? learn.path}</Link></span>}
         </p>

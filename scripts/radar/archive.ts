@@ -17,10 +17,17 @@ interface DayFile {
   items: ArchivedItem[]
 }
 
+interface FailuresFile {
+  day: string
+  failures: string[]
+}
+
 const key = (url: string) => normalizeUrl(url) ?? url
 const itemsDir = (dir: string) => path.join(dir, 'items')
 
-function writeJson(file: string, data: DayFile): void {
+const failuresDir = (dir: string) => path.join(dir, 'failures')
+
+function writeJson(file: string, data: DayFile | FailuresFile): void {
   fs.mkdirSync(path.dirname(file), { recursive: true })
   fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n')
 }
@@ -82,4 +89,23 @@ export function seedFromReports(dir: string, reports: Report[]): number {
   }
   writeJson(file, { day: 'seed', items: items.sort(byDateDesc) })
   return items.length
+}
+
+/** Fallos de fuentes de la recolección diaria; reescribe el del mismo día con lo último. */
+export function writeFailures(dir: string, day: string, failures: string[]): string {
+  const file = path.join(failuresDir(dir), `${day}.json`)
+  writeJson(file, { day, failures })
+  return file
+}
+
+/** Fallos desde `sinceDay` (incluido), sin duplicados y en orden de aparición. */
+export function readFailures(dir: string, sinceDay: string): string[] {
+  const base = failuresDir(dir)
+  if (!fs.existsSync(base)) return []
+  const out = new Set<string>()
+  for (const f of fs.readdirSync(base).filter((f) => f.endsWith('.json')).sort()) {
+    const data = JSON.parse(fs.readFileSync(path.join(base, f), 'utf8')) as FailuresFile
+    if (data.day >= sinceDay) data.failures.forEach((x) => out.add(x))
+  }
+  return [...out]
 }

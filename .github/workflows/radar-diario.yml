@@ -52,12 +52,15 @@ jobs:
           git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
 
       - name: Recolectar y etiquetar
+        id: recolectar
         run: npx tsx scripts/radar/run-daily.ts --archive .radar-datos
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      # Corre aunque el etiquetado falle, pero solo si run-daily llegó a escribir el archivo
       - name: Guardar en datos/radar
+        if: always() && steps.recolectar.outputs.escrito == 'true'
         working-directory: .radar-datos
         env:
           RAMA_EXISTE: ${{ steps.rama.outputs.existe }}

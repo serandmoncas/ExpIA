@@ -164,11 +164,16 @@ export function validateJudgement(j: Judgement, ctx: ValidationContext): Validat
     const badKey = t.keys.find((k) => !candidateByKey.has(k))
     if (t.keys.length === 0) { drop(label, 'sin claves'); continue }
     if (badKey) { drop(label, `clave "${badKey}" no es candidata`); continue }
+    if (t.keys.some((k) => trends.some((x) => x.keys.includes(k)))) { drop(label, 'clave repetida en otra tendencia'); continue }
     const summary = t.summary.trim()
     if (!t.label.trim() || !summary || summary.length > 280) { drop(label, 'etiqueta o resumen vacío, o resumen de más de 280 caracteres'); continue }
     const evidence = inArchive(t.evidence).slice(0, 5)
     if (evidence.length < 2) { drop(label, 'menos de 2 URLs de evidencia en el archivo'); continue }
-    const videos = inArchive(t.learn.videos).filter((u) => ctx.personIds.has(sourceByUrl.get(u) ?? '')).slice(0, 2)
+    // el autor sale del mapa url → fuente del código; solo cuentan los referentes
+    const videos = inArchive(t.learn.videos)
+      .map((url) => ({ url, source: sourceByUrl.get(url) ?? '' }))
+      .filter((v) => ctx.personIds.has(v.source))
+      .slice(0, 2)
     if (videos.length === 0) { drop(label, 'ningún video de un referente en el archivo'); continue }
     if (trends.length >= LIMITS.trends) { drop(label, `supera el tope de ${LIMITS.trends}`); continue }
     const node = t.learn.node && (nodeStatus.has(t.learn.node) || newNodeIds.has(t.learn.node)) ? t.learn.node : undefined

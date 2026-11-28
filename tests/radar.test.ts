@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { getLatestReport, getTopItems, getMentionsForTopic, isAdjacentStatus, formatWeek, sourceNames, sparkline, getTrendingNodeIds, weeksSince } from '@/lib/radar'
+import { getLatestReport, getTopItems, getMentionsForTopic, isAdjacentStatus, formatWeek, sourceNames, sparkline, getTrendingNodeIds, weeksSince, historyNote } from '@/lib/radar'
 import type { Report } from '@/lib/content/types'
 import type { ReportItem } from '@/lib/content/schema'
 
@@ -85,11 +85,16 @@ describe('getTrendingNodeIds', () => {
   it('toma claves node: y learn.node e ignora términos', () => {
     const r = report('2026-11-27')
     r.trends = [
-      { keys: ['node:rag', 'term:fabricas'], label: 'a', kind: 'nueva', summary: 's', evidence: [], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 2], learn: { node: 'agents', videos: [] } },
+      { keys: ['node:rag', 'term:fabricas'], label: 'a', kind: 'nueva', summary: 's', evidence: [], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 2], learn: { node: 'agents', videos: [{ url: 'https://example.com/v', source: 'p' }] } },
       { keys: ['term:solo'], label: 'b', kind: 'sube', summary: 's', evidence: [], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 2], learn: { videos: [] } },
     ]
     expect([...getTrendingNodeIds(r)].sort()).toEqual(['agents', 'rag'])
     expect(getTrendingNodeIds(undefined).size).toBe(0)
+  })
+  it('incluye los nodos de las tendencias que siguen subiendo', () => {
+    const r = report('2026-11-27')
+    r.continuing = [{ keys: ['node:mcp', 'term:x'], label: 'c', since: '2026-11-13', creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 2] }]
+    expect([...getTrendingNodeIds(r)]).toEqual(['mcp'])
   })
 })
 
@@ -98,5 +103,15 @@ describe('weeksSince', () => {
     expect(weeksSince('2026-11-13', '2026-11-13')).toBe(1)
     expect(weeksSince('2026-11-27', '2026-11-13')).toBe(3)
     expect(weeksSince('2026-11-26', '2026-11-13')).toBe(2)
+  })
+})
+
+describe('historyNote', () => {
+  it('avisa del arranque en frío solo con menos de 4 semanas de historial', () => {
+    const r = report('2026-11-27')
+    expect(historyNote(r)).toBeNull()
+    expect(historyNote({ ...r, history: 1 })).toBe('Tendencias: acumulando historial (1 de 4 semanas)')
+    expect(historyNote({ ...r, history: 0 })).toBe('Tendencias: acumulando historial (0 de 4 semanas)')
+    expect(historyNote({ ...r, history: 4 })).toBeNull()
   })
 })

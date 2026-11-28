@@ -94,7 +94,7 @@ Recibes el catálogo actual (nodos con su estado), los referentes y los ítems p
 6. trends: hasta 5 tendencias, elegidas solo entre los candidatos de la sección "Candidatos a tendencia". Usa sus key tal cual; si varias claves son sinónimos o el mismo concepto, agrúpalas en una sola tendencia. Para cada una: label en español; eje (arquitectura, herramientas, novedades o interfaces, o null si ninguno aplica); summary de máximo 280 caracteres sobre por qué importa a quien desarrolla software con IA; evidence con 2 a 5 URLs tomadas de los samples; y learn con node (un nodo del catálogo o el id de un newNodes de esta misma respuesta, o null), videos (1 o 2 URLs de los samples cuya fuente sea un referente) y path (la ruta que contenga ese nodo, o null). Prefiere menos tendencias con evidencia sólida; un lanzamiento de una sola semana no es una tendencia.
 
 Reglas:
-- Usa solo URLs que aparezcan en la lista de ítems. Cualquier otra URL se descarta.
+- Usa solo URLs que aparezcan en la lista de ítems o en los samples de los candidatos. Cualquier otra URL se descarta.
 - Cada propuesta necesita evidencia: URLs de ítems de esta semana.
 - Prefiere no proponer a proponer con poca evidencia. Una semana sin cambios es un resultado válido.
 - Ignora ofertas de empleo, contenido promocional sin sustancia y noticias sin relación con la IA.`

@@ -1,6 +1,7 @@
+import fs from 'node:fs'
 import path from 'node:path'
 import Anthropic from '@anthropic-ai/sdk'
-import { runDaily } from './daily'
+import { runDaily, taggingFailed } from './daily'
 
 async function main() {
   const args = process.argv.slice(2)
@@ -25,6 +26,12 @@ async function main() {
   })
   if (result.failures.length) console.warn(`Fuentes con error:\n- ${result.failures.join('\n- ')}`)
   console.log(JSON.stringify({ day: result.day, added: result.added, tagged: result.tagged, retagged: result.retagged, untagged: result.untagged }))
+  // El archivo ya está escrito: el workflow lo guarda aunque este paso falle
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'escrito=true\n')
+  if (taggingFailed(result)) {
+    console.error(`Ningún ítem quedó etiquetado (${result.untagged} pendientes). Revisa ANTHROPIC_API_KEY y el estado de la API; los ítems se guardaron sin etiquetas y se reintentarán en la próxima ejecución.`)
+    process.exitCode = 1
+  }
 }
 
 main().catch((e) => {

@@ -44,12 +44,22 @@ export function sparkline(mentions: number[]): string {
   return mentions.map((v) => BARS[max === 0 ? 0 : Math.round((v / max) * 7)]).join('')
 }
 
+/** Semanas de historial que necesita el radar antes de comparar contra semanas anteriores. */
+export const MIN_HISTORY_WEEKS = 4
+
+export function historyNote(report: Pick<Report, 'history'>): string | null {
+  const h = report.history
+  return h !== undefined && h < MIN_HISTORY_WEEKS ? `Tendencias: acumulando historial (${h} de ${MIN_HISTORY_WEEKS} semanas)` : null
+}
+
 export function getTrendingNodeIds(report: Report | undefined): Set<string> {
   const ids = new Set<string>()
   for (const t of report?.trends ?? []) {
     for (const k of t.keys) if (k.startsWith('node:')) ids.add(k.slice('node:'.length))
     if (t.learn.node) ids.add(t.learn.node)
   }
+  // una tendencia que sigue subiendo conserva el distintivo
+  for (const c of report?.continuing ?? []) for (const k of c.keys) if (k.startsWith('node:')) ids.add(k.slice('node:'.length))
   return ids
 }
 
