@@ -153,3 +153,15 @@ test('la ficha de un nodo mencionado muestra menciones recientes', async ({ page
   await page.goto(`/node/${first.topics[0]}`)
   await expect(page.getByTestId('recent-mentions')).toContainText(first.title)
 })
+
+test('un informe con tendencias muestra la tarjeta y Para aprender', async ({ page }) => {
+  const dir = path.join(process.cwd(), 'content/radar')
+  const withTrends = fs.readdirSync(dir).filter((f) => f.endsWith('.mdx')).sort().reverse()
+    .map((f) => matter(fs.readFileSync(path.join(dir, f), 'utf8'), { engines: { yaml: (s: string) => load(s, { schema: JSON_SCHEMA }) as object } }).data as { week: string; trends?: { label: string }[] })
+    .find((d) => (d.trends ?? []).length > 0)
+  test.skip(!withTrends, 'aún no hay informes con tendencias')
+  await page.goto(`/radar/${withTrends!.week}`)
+  await expect(page.getByRole('heading', { name: 'Tendencias', level: 2 })).toBeVisible()
+  await expect(page.getByTestId('trend-card').first()).toBeVisible()
+  await expect(page.getByTestId('trend-learn').first()).toContainText('Para aprender')
+})

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { getLatestReport, getTopItems, getMentionsForTopic, isAdjacentStatus, formatWeek, sourceNames } from '@/lib/radar'
+import { getLatestReport, getTopItems, getMentionsForTopic, isAdjacentStatus, formatWeek, sourceNames, sparkline, getTrendingNodeIds, weeksSince } from '@/lib/radar'
 import type { Report } from '@/lib/content/types'
 import type { ReportItem } from '@/lib/content/schema'
 
@@ -69,5 +69,34 @@ describe('formatWeek', () => {
 describe('sourceNames', () => {
   it('une nombres de fuentes y referentes por id', () => {
     expect(sourceNames([{ id: 'hn', name: 'Hacker News' }], [{ id: 'p', name: 'Persona' }])).toEqual({ hn: 'Hacker News', p: 'Persona' })
+  })
+})
+
+describe('sparkline', () => {
+  it('escala cada valor contra el máximo', () => {
+    expect(sparkline([0, 0, 0, 0, 1, 2, 4, 8])).toBe('▁▁▁▁▂▃▅█')
+  })
+  it('todo en cero queda plano', () => {
+    expect(sparkline([0, 0, 0, 0, 0, 0, 0, 0])).toBe('▁▁▁▁▁▁▁▁')
+  })
+})
+
+describe('getTrendingNodeIds', () => {
+  it('toma claves node: y learn.node e ignora términos', () => {
+    const r = report('2026-11-27')
+    r.trends = [
+      { keys: ['node:rag', 'term:fabricas'], label: 'a', kind: 'nueva', summary: 's', evidence: [], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 2], learn: { node: 'agents', videos: [] } },
+      { keys: ['term:solo'], label: 'b', kind: 'sube', summary: 's', evidence: [], creators: 3, mentions: [0, 0, 0, 0, 0, 0, 1, 2], learn: { videos: [] } },
+    ]
+    expect([...getTrendingNodeIds(r)].sort()).toEqual(['agents', 'rag'])
+    expect(getTrendingNodeIds(undefined).size).toBe(0)
+  })
+})
+
+describe('weeksSince', () => {
+  it('cuenta la semana de origen como la 1.ª', () => {
+    expect(weeksSince('2026-11-13', '2026-11-13')).toBe(1)
+    expect(weeksSince('2026-11-27', '2026-11-13')).toBe(3)
+    expect(weeksSince('2026-11-26', '2026-11-13')).toBe(2)
   })
 })
