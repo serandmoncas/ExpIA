@@ -1,0 +1,52 @@
+import { describe, it, expect } from 'vitest'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { readArchive, writeDay, archivedUrls, seedFromReports, type ArchivedItem } from '@/scripts/radar/archive'
+import type { Report } from '@/lib/content/types'
+
+const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'radar-archive-'))
+const item = (url: string, publishedAt = '2026-11-01', over: Partial<ArchivedItem> = {}): ArchivedItem => ({
+  title: url, url, source: 's', publishedAt, excerpt: '', topics: [], terms: [], eje: null, taggedAt: null, ...over,
+})
+const report = (items: Array<{ url: string; publishedAt: string; topics: string[] }>): Report =>
+  ({
+    generated: { at: '2026-10-20T08:00:00Z' },
+    summary: 's',
+    items: items.map((i) => ({ title: i.url, url: i.url, source: 'blog', publishedAt: i.publishedAt, topics: i.topics, relevance: 3, summary: 'resumen' })),
+  }) as unknown as Report
+
+describe('archive', () => {
+  it('readArchive de un directorio inexistente devuelve []', () => {
+    expect(readArchive(path.join(tmp(), 'nada'))).toEqual([])
+  })
+
+  it('writeDay dos veces el mismo día fusiona y no duplica URLs', () => {
+    const dir = tmp()
+    writeDay(dir, '2026-11-01', [item('https://a.com/x', '2026-11-01'), item('https://b.com/y', '2026-11-01')])
+    const file = writeDay(dir, '2026-11-01', [item('https://a.com/x?utm_source=rss'), item('https://c.com/z', '2026-11-02')])
+    expect(file).toBe(path.join(dir, 'items', '2026-11-01.json'))
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'))
+    expect(data.day).toBe('2026-11-01')
+    expect(data.items.map((i: ArchivedItem) => i.url)).toEqual(['https://c.com/z', 'https://a.com/x', 'https://b.com/y'])
+  })
+
+  it('seedFromReports siembra una sola vez y marca seeded', () => {
+    const dir = tmp()
+    const reports = [report([{ url: 'https://a.com/1', publishedAt: '2026-10-10', topics: ['agentes'] }])]
+    expect(seedFromReports(dir, reports)).toBe(1)
+    expect(seedFromReports(dir, reports)).toBe(0)
+    const [it0] = readArchive(dir)
+    expect(it0).toMatchObject({ seeded: true, terms: [], eje: null, taggedAt: '2026-10-20T08:00:00Z', topics: ['agentes'], excerpt: 'resumen' })
+  })
+
+  it('readArchive devuelve los ítems de todos los días, incluida la semilla', () => {
+    const dir = tmp()
+    seedFromReports(dir, [report([{ url: 'https://a.com/1', publishedAt: '2026-10-10', topics: [] }])])
+    writeDay(dir, '2026-11-01', [item('https://b.com/2')])
+    writeDay(dir, '2026-11-02', [item('https://c.com/3')])
+    const all = readArchive(dir)
+    expect(all.map((i) => i.url).sort()).toEqual(['https://a.com/1', 'https://b.com/2', 'https://c.com/3'])
+    expect(archivedUrls(all).has('https://b.com/2')).toBe(true)
+  })
+})
