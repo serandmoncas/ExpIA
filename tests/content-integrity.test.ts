@@ -43,4 +43,71 @@ describe('content/ real', () => {
     const { nodes } = loadCatalog()
     for (const n of nodes) expect(getLearningPath(nodes, n.id).at(-1)).toBe(n.id)
   })
+
+  // Top 50 de YouTube (docs/referentes/2026-11-28-top-50-youtube.md)
+  const TOP_50 = [
+    'latent-space',
+    'hamel-husain',
+    'midudev',
+    'mouredev',
+    'codigofacilito',
+    'claude-anthropic',
+    'ai-engineer',
+    'pragmatic-engineer',
+    'indydevdan',
+    'cole-medin',
+    'matt-pocock',
+    'modern-software-engineering',
+    'arjancodes',
+    'jo-van-eyck',
+    'langchain-oficial',
+    'arize-ai',
+    'james-briggs',
+    'adam-lucek',
+    'bytebytego',
+    'hello-interview',
+    'sam-witteveen',
+    'web-dev-cody',
+    'dan-vega',
+    'ray-fernando',
+    'leon-van-zyl',
+    'ras-mic',
+    'chris-hay',
+    'steve-sewell',
+    'vercel-oficial',
+    'kent-c-dodds',
+    'brian-casel',
+    'peter-yang',
+    'tommy-geoco',
+    'dive-club',
+    'kole-jain',
+    'syntax',
+    'theo-t3gg',
+    'developers-digest',
+    'codelytv',
+    'gentleman-programming',
+    'joaquin-ruiz',
+    'eric-risco',
+    'web-reactiva',
+    'bettatech',
+    'holamundo',
+    'carlos-azaustre',
+    'fernando-herrera',
+    'daniel-avila',
+    'jonmircha',
+    'manzdev',
+  ]
+  // IDs de canal que no se pudieron resolver: se excluyen de la comprobación del feed
+  const WITHOUT_CHANNEL: string[] = []
+
+  it('los 50 del top 50 están en el catálogo con ejes y canal', () => {
+    const { people } = loadCatalog()
+    const byId = new Map(people.map((p) => [p.id, p]))
+    expect(TOP_50.filter((id) => !byId.has(id))).toEqual([])
+    for (const id of TOP_50) {
+      const p = byId.get(id)!
+      expect(p.ejes?.length ?? 0, `${id} sin ejes`).toBeGreaterThanOrEqual(1)
+      if (!WITHOUT_CHANNEL.includes(id)) expect(p.feeds?.youtubeChannelId, `${id} sin canal`).toBeTruthy()
+    }
+  })
 })
