@@ -2,7 +2,7 @@ import { describe, it, expect } from 'vitest'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
-import { readArchive, writeDay, archivedUrls, seedFromReports, type ArchivedItem } from '@/scripts/radar/archive'
+import { readArchive, readArchiveByDay, writeDay, archivedUrls, seedFromReports, type ArchivedItem } from '@/scripts/radar/archive'
 import type { Report } from '@/lib/content/types'
 
 const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'radar-archive-'))
@@ -28,7 +28,7 @@ describe('archive', () => {
     expect(file).toBe(path.join(dir, 'items', '2026-11-01.json'))
     const data = JSON.parse(fs.readFileSync(file, 'utf8'))
     expect(data.day).toBe('2026-11-01')
-    expect(data.items.map((i: ArchivedItem) => i.url)).toEqual(['https://c.com/z', 'https://a.com/x', 'https://b.com/y'])
+    expect(data.items.map((i: ArchivedItem) => i.url)).toEqual(['https://c.com/z', 'https://a.com/x?utm_source=rss', 'https://b.com/y'])
   })
 
   it('seedFromReports siembra una sola vez y marca seeded', () => {
@@ -48,5 +48,24 @@ describe('archive', () => {
     const all = readArchive(dir)
     expect(all.map((i) => i.url).sort()).toEqual(['https://a.com/1', 'https://b.com/2', 'https://c.com/3'])
     expect(archivedUrls(all).has('https://b.com/2')).toBe(true)
+  })
+
+  it('writeDay: el ítem entrante reemplaza al existente (re-etiquetado)', () => {
+    const dir = tmp()
+    writeDay(dir, '2026-11-01', [item('https://a.com/x')])
+    writeDay(dir, '2026-11-01', [item('https://a.com/x?utm_source=rss', '2026-11-01', { terms: ['mcp'], eje: 'herramientas', taggedAt: '2026-11-03T00:00:00Z' })])
+    const all = readArchive(dir)
+    expect(all).toHaveLength(1)
+    expect(all[0]).toMatchObject({ terms: ['mcp'], eje: 'herramientas', taggedAt: '2026-11-03T00:00:00Z' })
+  })
+
+  it('readArchiveByDay agrupa por el día del archivo, no por publishedAt', () => {
+    const dir = tmp()
+    writeDay(dir, '2026-11-01', [item('https://a.com/x', '2026-11-02')])
+    seedFromReports(dir, [report([{ url: 'https://s.com/1', publishedAt: '2026-10-10', topics: [] }])])
+    const byDay = readArchiveByDay(dir)
+    expect(byDay.get('2026-11-01')?.map((i) => i.url)).toEqual(['https://a.com/x'])
+    expect(byDay.get('seed')).toHaveLength(1)
+    expect(byDay.has('2026-11-02')).toBe(false)
   })
 })

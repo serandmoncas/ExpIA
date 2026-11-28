@@ -27,28 +27,28 @@ function writeJson(file: string, data: DayFile): void {
 
 const byDateDesc = (a: ArchivedItem, b: ArchivedItem) => (a.publishedAt < b.publishedAt ? 1 : a.publishedAt > b.publishedAt ? -1 : 0)
 
-export function readArchive(dir: string): ArchivedItem[] {
+export function readArchiveByDay(dir: string): Map<string, ArchivedItem[]> {
   const base = itemsDir(dir)
-  if (!fs.existsSync(base)) return []
-  return fs
-    .readdirSync(base)
-    .filter((f) => f.endsWith('.json'))
-    .sort()
-    .flatMap((f) => (JSON.parse(fs.readFileSync(path.join(base, f), 'utf8')) as DayFile).items)
+  const out = new Map<string, ArchivedItem[]>()
+  if (!fs.existsSync(base)) return out
+  for (const f of fs.readdirSync(base).filter((f) => f.endsWith('.json')).sort()) {
+    const data = JSON.parse(fs.readFileSync(path.join(base, f), 'utf8')) as DayFile
+    out.set(data.day, [...(out.get(data.day) ?? []), ...data.items])
+  }
+  return out
+}
+
+export function readArchive(dir: string): ArchivedItem[] {
+  return [...readArchiveByDay(dir).values()].flat()
 }
 
 export function writeDay(dir: string, day: string, items: ArchivedItem[]): string {
   const file = path.join(itemsDir(dir), `${day}.json`)
   const existing = fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, 'utf8')) as DayFile).items : []
-  const seen = new Set<string>()
-  const merged: ArchivedItem[] = []
-  for (const it of [...existing, ...items]) {
-    const k = key(it.url)
-    if (seen.has(k)) continue
-    seen.add(k)
-    merged.push(it)
-  }
-  writeJson(file, { day, items: merged.sort(byDateDesc) })
+  // el ítem entrante reemplaza al existente con la misma URL normalizada (permite re-etiquetar)
+  const merged = new Map<string, ArchivedItem>()
+  for (const it of [...existing, ...items]) merged.set(key(it.url), it)
+  writeJson(file, { day, items: [...merged.values()].sort(byDateDesc) })
   return file
 }
 
