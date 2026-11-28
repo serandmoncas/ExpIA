@@ -98,11 +98,11 @@ export function isCandidate(s: KeyStats, historyWeeks: number, now: Date): Trend
   const recent = s.mentions[6] + s.mentions[7]
   const twoWeeksAgo = day(new Date(now.getTime() - 2 * WEEK_MS).toISOString())
   if (before === 0 && s.firstSeen >= twoWeeksAgo) return 'nueva'
-  if (recent >= TREND_RULES.growthFactor * (before / 6)) return 'sube'
+  if (recent / 2 >= TREND_RULES.growthFactor * (before / 6)) return 'sube'
   return null
 }
 
-const growth = (s: KeyStats) => (s.mentions[6] + s.mentions[7]) / Math.max(sum(s.mentions.slice(0, 6)) / 6, 0.5)
+const growth = (s: KeyStats) => ((s.mentions[6] + s.mentions[7]) / 2) / Math.max(sum(s.mentions.slice(0, 6)) / 6, 0.5)
 
 export function followUps(
   previous: Report[],

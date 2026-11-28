@@ -37,6 +37,16 @@ describe('buildStats / isCandidate', () => {
     expect(kindOf([...dense, ...rise.map((x) => ({ ...x, topics: ['m'] }))], 'node:m')).toBeNull()
   })
 
+  it('el ritmo semanal debe duplicarse: estable en 2/semana es null, 1 a 2 es "sube", 2 a 3 es null', () => {
+    const weekly = (perWeek: (w: number) => number) =>
+      [0, 1, 2, 3, 4, 5, 6, 7].flatMap((w) =>
+        Array.from({ length: perWeek(w) }, (_, i) => mk(['ana', 'beto', 'carla'][(w + i) % 3], (7 - w) * 7 + 3 + i * 0.1, ['n'])),
+      )
+    expect(kindOf(weekly(() => 2), 'node:n')).toBeNull()
+    expect(kindOf(weekly((w) => (w < 6 ? 1 : 2)), 'node:n')).toBe('sube')
+    expect(kindOf(weekly((w) => (w < 6 ? 2 : 3)), 'node:n')).toBeNull()
+  })
+
   it('Hacker News y GitHub no cuentan como creadores', () => {
     expect(kindOf([mk('hackernews-ai', 1, ['n']), mk('github-ai', 2, ['n']), mk('ana', 3, ['n'])], 'node:n')).toBeNull()
   })

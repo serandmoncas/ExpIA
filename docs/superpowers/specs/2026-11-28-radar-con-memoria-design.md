@@ -98,7 +98,7 @@ El viernes, antes de llamar a Opus, `scripts/radar/trends.ts` lee los archivos d
 Un tema es **candidato a tendencia** si cumple las dos:
 
 1. En las últimas 2 semanas lo mencionan **al menos 3 creadores distintos**.
-2. Sus menciones de las últimas 2 semanas son **al menos el doble** que el promedio de las 6 anteriores, o no tenía menciones antes (tema nuevo).
+2. El ritmo semanal de menciones de las últimas 2 semanas es **al menos el doble** del promedio semanal de las 6 anteriores, o no tenía menciones antes (tema nuevo).
 
 Se pasan a Opus como máximo 15 candidatos, ordenados por creadores distintos y luego por crecimiento. Los umbrales viven en una constante y se ajustan después de ver datos reales.
 
