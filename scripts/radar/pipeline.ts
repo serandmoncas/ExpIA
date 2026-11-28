@@ -3,14 +3,16 @@ import { LABELS } from '@/lib/content/enums'
 import type { Proposal, RadarFrontmatter } from '@/lib/content/schema'
 import type { Catalog } from '@/lib/content/types'
 import { formatWeek } from '@/lib/radar'
-import { collectItems, seenUrls, type RawItem } from './collect'
+import { collectItems, normalizeUrl, seenUrls, type RawItem } from './collect'
 import { buildRequests, fetchAll, type FetchFn } from './fetch-sources'
 import { resolveMissingFeeds } from './resolve-feeds'
 import { judge, EMPTY_JUDGEMENT, MODEL, type JudgeClient, type JudgeInput } from './judge'
 import { validateJudgement } from './validate'
 import { applyProposals, writeReport, type Proposals } from './apply'
+import { readArchive, type ArchivedItem } from './archive'
+import { buildStats, followUps, pickCandidates, type Candidate, type Key, type KeyStats } from './trends'
 
-export const MAX_ITEMS = 150
+export const MAX_ITEMS = 250
 const DAY = 86_400_000
 const toDay = (d: Date) => d.toISOString().slice(0, 10)
 
@@ -20,6 +22,8 @@ export interface RadarDeps {
   fetch: FetchFn
   client: JudgeClient
   githubToken?: string
+  /** Carpeta con la rama datos/radar; sin ítems recientes ahí se leen los feeds en vivo */
+  archiveDir?: string
   write: boolean
   log?: (msg: string) => void
 }
@@ -48,13 +52,38 @@ export async function collectWeek(catalog: Catalog, deps: Pick<RadarDeps, 'now' 
   }
 }
 
-export function buildJudgeInput(catalog: Catalog, items: RawItem[]): JudgeInput {
+const catalogPaths = (catalog: Catalog) => catalog.paths.map((p) => ({ id: p.id, title: p.title, nodes: p.steps.map((s) => s.node) }))
+
+export function buildJudgeInput(catalog: Catalog, items: RawItem[], candidates: Candidate[] = []): JudgeInput {
   return {
     items,
     nodes: catalog.nodes.map((n) => ({ id: n.id, title: n.title, status: n.status, level: n.level, summary: n.summary })),
     people: catalog.people.map((p) => ({ id: p.id, name: p.name, topics: p.topics, highlightCount: p.highlights.length })),
     categories: catalog.categories.map((c) => ({ id: c.id, label: c.label })),
+    candidates: candidates.map((c) => ({ key: c.key, kind: c.kind, mentions: c.stats.mentions, creators: c.stats.creators2w.length, samples: c.samples })),
+    paths: catalogPaths(catalog),
   }
+}
+
+const inWindow = (item: ArchivedItem, now: Date, days: number) => {
+  const t = Date.parse(item.publishedAt)
+  return !item.seeded && t >= now.getTime() - days * DAY && t <= now.getTime() + DAY
+}
+const isTagged = (i: ArchivedItem) => i.topics.length > 0 || i.terms.length > 0
+
+/** Ítems de la semana desde el archivo: sin sembrados ni URLs ya informadas; primero los etiquetados, luego los más recientes. */
+export function weekFromArchive(archive: ArchivedItem[], catalog: Catalog, now: Date): RawItem[] {
+  const seen = seenUrls(catalog.reports)
+  const byUrl = new Map<string, ArchivedItem>()
+  for (const item of archive) {
+    const url = normalizeUrl(item.url)
+    if (!url || seen.has(url) || byUrl.has(url) || !inWindow(item, now, 7)) continue
+    byUrl.set(url, { ...item, url })
+  }
+  return [...byUrl.values()]
+    .sort((a, b) => Number(isTagged(b)) - Number(isTagged(a)) || b.publishedAt.localeCompare(a.publishedAt))
+    .slice(0, MAX_ITEMS)
+    .map(({ title, url, source, publishedAt, excerpt }) => ({ title, url, source, publishedAt, excerpt }))
 }
 
 export function toReportProposals(p: Proposals): Proposal[] {
@@ -70,8 +99,19 @@ export function renderPrBody({ report, summary, discarded, failures }: { report:
   const lines = [
     `## Radar IA: semana del ${formatWeek(report.week)}`, '',
     summary, '',
-    `**Ítems:** ${report.items.length} · **Fuentes consultadas:** ${report.sourcesChecked}`, '',
   ]
+  if (report.trends.length) {
+    lines.push('### Tendencias', '', ...report.trends.map((t) => `- **${t.label}** (${LABELS[t.kind].toLowerCase()}, en ${t.creators} creadores)`), '')
+  }
+  if (report.continuing.length) {
+    lines.push('### Siguen subiendo', '', ...report.continuing.map((c) => `- **${c.label}** (desde ${formatWeek(c.since)}, en ${c.creators} creadores)`), '')
+  }
+  if (report.cooled.length) {
+    lines.push('### Se enfriaron', '', ...report.cooled.map((c) => `- **${c.label}** (desde ${formatWeek(c.since)})`), '')
+  }
+  lines.push(
+    `**Ítems:** ${report.items.length} · **Fuentes consultadas:** ${report.sourcesChecked}`, '',
+  )
   if (report.proposals.length) {
     lines.push('### Cambios aplicados', '')
     for (const p of report.proposals) {
@@ -86,43 +126,88 @@ export function renderPrBody({ report, summary, discarded, failures }: { report:
   return lines.join('\n')
 }
 
+// Los campos de tendencias vacíos no se escriben: los informes sin archivo quedan como antes
+function compactReport(report: RadarFrontmatter): RadarFrontmatter {
+  const { trends, continuing, cooled, ...rest } = report
+  return { ...rest, ...(trends.length ? { trends } : {}), ...(continuing.length ? { continuing } : {}), ...(cooled.length ? { cooled } : {}) } as RadarFrontmatter
+}
+
 export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   const log = deps.log ?? (() => {})
   const catalog = loadCatalog(deps.contentDir)
   const week = toDay(deps.now)
-  const { items, resolved, failures, sourcesChecked } = await collectWeek(catalog, deps)
-  log(`${items.length} ítems nuevos de ${sourcesChecked} fuentes; ${failures.length} fallos`)
+  const archive = deps.archiveDir ? readArchive(deps.archiveDir) : []
+  const useArchive = archive.some((i) => inWindow(i, deps.now, 7))
 
-  const judgement = items.length ? await judge(deps.client, buildJudgeInput(catalog, items)) : EMPTY_JUDGEMENT
+  let items: RawItem[]
+  let resolved: Proposals['feeds']
+  let failures: string[]
+  let sourcesChecked: number
+  let candidates: Candidate[] = []
+  let stats = new Map<Key, KeyStats>()
+  let continuing: RadarFrontmatter['continuing'] = []
+  let cooled: RadarFrontmatter['cooled'] = []
+  let archiveUrls = new Set<string>()
+  if (useArchive) {
+    // El archivo ya trae lo que leyó la recolección diaria: no se vuelven a pedir los feeds
+    const feeds = await resolveMissingFeeds(catalog.people, deps.fetch)
+    items = weekFromArchive(archive, catalog, deps.now)
+    resolved = feeds.resolved
+    failures = feeds.failures
+    sourcesChecked = new Set(items.map((i) => i.source)).size
+    const personIds = new Set(catalog.people.map((p) => p.id))
+    const built = buildStats(archive, personIds, deps.now)
+    stats = built.stats
+    const follow = followUps(catalog.reports, stats, built.historyWeeks, deps.now)
+    continuing = follow.continuing
+    cooled = follow.cooled
+    candidates = pickCandidates(stats, built.historyWeeks, archive, follow.excluded, deps.now)
+    archiveUrls = new Set(archive.filter((i) => inWindow(i, deps.now, 14)).map((i) => normalizeUrl(i.url) ?? i.url))
+    log(`${items.length} ítems del archivo de ${sourcesChecked} fuentes; ${candidates.length} candidatos a tendencia`)
+  } else {
+    ;({ items, resolved, failures, sourcesChecked } = await collectWeek(catalog, deps))
+    log(`${items.length} ítems nuevos de ${sourcesChecked} fuentes; ${failures.length} fallos`)
+  }
+
+  const called = items.length > 0 || candidates.length > 0
+  const judgement = called ? await judge(deps.client, buildJudgeInput(catalog, items, candidates)) : EMPTY_JUDGEMENT
   const validated = validateJudgement(judgement, {
     items,
     nodes: catalog.nodes,
     people: catalog.people,
     categoryIds: catalog.categories.map((c) => c.id),
     today: week,
+    candidates,
+    stats,
+    archiveUrls,
+    personIds: new Set(catalog.people.map((p) => p.id)),
+    paths: catalogPaths(catalog),
   })
   const proposals: Proposals = { statusChanges: validated.statusChanges, newNodes: validated.newNodes, highlights: validated.highlights, feeds: resolved }
   const proposalCount = proposals.statusChanges.length + proposals.newNodes.length + proposals.highlights.length + proposals.feeds.length
-  if (validated.items.length === 0 && proposalCount === 0) {
+  const trendCount = validated.trends.length + continuing.length + cooled.length
+  if (validated.items.length === 0 && proposalCount === 0 && trendCount === 0) {
     return { week, hasChanges: false, changed: [], discarded: validated.discarded, failures, prBody: '' }
   }
 
   const { changed, skipped, applied } = deps.write
     ? applyProposals(deps.contentDir, proposals)
     : { changed: [] as string[], skipped: [] as string[], applied: proposals }
+  // learn.node puede apuntar a un nodo nuevo de esta semana: solo vale si de verdad se aplicó
+  const knownNodes = new Set([...catalog.nodes.map((n) => n.id), ...applied.newNodes.map((n) => n.front.id)])
   const report: RadarFrontmatter = {
     week,
     from: toDay(new Date(deps.now.getTime() - 7 * DAY)),
     sourcesChecked,
     items: validated.items,
     proposals: toReportProposals(applied),
-    trends: [],
-    continuing: [],
-    cooled: [],
-    generated: { by: 'radar-agent', ...(items.length ? { model: MODEL } : {}), at: deps.now.toISOString() },
+    trends: validated.trends.map((t) => (t.learn.node && !knownNodes.has(t.learn.node) ? { ...t, learn: { videos: t.learn.videos } } : t)),
+    continuing,
+    cooled,
+    generated: { by: 'radar-agent', ...(called ? { model: MODEL } : {}), at: deps.now.toISOString() },
   }
   const summary = validated.summary || 'Sin novedades destacadas esta semana.'
-  if (deps.write) changed.push(writeReport(deps.contentDir, report, summary))
+  if (deps.write) changed.push(writeReport(deps.contentDir, compactReport(report), summary))
   const discarded = [...validated.discarded, ...skipped]
   return { week, hasChanges: true, report, changed, discarded, failures, prBody: renderPrBody({ report, summary, discarded, failures }) }
 }

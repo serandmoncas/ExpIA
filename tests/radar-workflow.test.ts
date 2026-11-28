@@ -14,6 +14,21 @@ describe('workflow del radar', () => {
   })
 })
 
+describe('workflow semanal con archivo', () => {
+  it('el radar semanal monta datos/radar y pasa --archive', () => {
+    const full = steps as (Step & { id?: string; if?: string; with?: Record<string, string> })[]
+    const check = full.findIndex((s) => /git ls-remote --exit-code --heads origin datos\/radar/.test(s.run ?? ''))
+    const checkout = full.findIndex((s) => s.with?.ref === 'datos/radar')
+    const run = full.findIndex((s) => s.name === 'Ejecutar el radar')
+    expect(check).toBeGreaterThan(-1)
+    expect(checkout).toBeGreaterThan(check)
+    expect(run).toBeGreaterThan(checkout)
+    expect(full[checkout].with!.path).toBe('.radar-datos')
+    expect(full[checkout].if).toContain(`steps.${full[check].id}.outputs.existe == 'true'`)
+    expect(full[run].run).toBe('npx tsx scripts/radar/run.ts --archive .radar-datos')
+  })
+})
+
 describe('workflow diario del radar', () => {
   const daily = load(fs.readFileSync('.github/workflows/radar-diario.yml', 'utf8')) as {
     on: { schedule: { cron: string }[]; workflow_dispatch: unknown }
