@@ -31,6 +31,17 @@ describe('workflow diario del radar', () => {
     expect(push.run).not.toMatch(/push[^\n]*\bmain\b/)
   })
 
+  it('el workflow escribe vercel.json en la rama de datos, hace rebase y comparte grupo con el semanal', () => {
+    const save = dailySteps.find((s) => /git push/.test(s.run ?? '')) as Step & { 'working-directory'?: string }
+    expect(save['working-directory']).toBe('.radar-datos')
+    expect(save.run).toMatch(/\{"git":\{"deploymentEnabled":false\}\}' > vercel\.json/)
+    expect(save.run).toContain('git pull --rebase origin datos/radar')
+    const weekly = load(fs.readFileSync('.github/workflows/radar.yml', 'utf8')) as { concurrency: { group: string; 'cancel-in-progress': boolean } }
+    const dailyConc = (daily as unknown as { concurrency: { group: string; 'cancel-in-progress': boolean } }).concurrency
+    expect(dailyConc.group).toBe(weekly.concurrency.group)
+    expect(dailyConc['cancel-in-progress']).toBe(false)
+  })
+
   it('vercel.json desactiva el despliegue de datos/radar', () => {
     const vercel = JSON.parse(fs.readFileSync('vercel.json', 'utf8'))
     expect(vercel.git.deploymentEnabled['datos/radar']).toBe(false)
