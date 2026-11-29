@@ -49,3 +49,6 @@ playwright-report/
 
 # salida local del radar
 .radar/
+
+# archivo diario del radar (rama datos/radar)
+.radar-datos/

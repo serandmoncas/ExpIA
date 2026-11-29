@@ -2,9 +2,11 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getCatalog } from '@/lib/content/load'
 import { LABELS, RELEVANCES } from '@/lib/content/enums'
-import { formatWeek, sourceNames } from '@/lib/radar'
+import { formatWeek, historyNote, sourceNames } from '@/lib/radar'
 import { Markdown } from '@/components/markdown'
 import { ReportItemCard } from '@/components/report-item-card'
+import { TrendCard } from '@/components/trend-card'
+import { TrendFollowups } from '@/components/trend-followups'
 import { ProposalList } from '@/components/proposal-list'
 
 type Props = { params: Promise<{ week: string }> }
@@ -22,12 +24,15 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function ReportPage({ params }: Props) {
   const { week } = await params
-  const { reports, nodes, people, sources } = getCatalog()
+  const { reports, nodes, people, sources, paths } = getCatalog()
   const report = reports.find((r) => r.week === week)
   if (!report) notFound()
 
   const topicTitles = Object.fromEntries(nodes.map((n) => [n.id, n.title]))
   const personNames = Object.fromEntries(people.map((p) => [p.id, p.name]))
+  const pathTitles = Object.fromEntries(paths.map((p) => [p.id, p.title]))
+  const hasTrends = report.trends.length > 0 || report.continuing.length > 0 || report.cooled.length > 0
+  const coldStart = historyNote(report)
   const names = sourceNames(sources, people)
   const groups = RELEVANCES.map((rel) => ({ rel, items: report.items.filter((i) => i.relevance === rel) })).filter((g) => g.items.length > 0)
 
@@ -45,6 +50,19 @@ export default async function ReportPage({ params }: Props) {
           </p>
         )}
       </header>
+
+      {(hasTrends || coldStart) && (
+        <section className="space-y-3">
+          <h2 className="text-xl font-semibold">Tendencias</h2>
+          {coldStart && <p data-testid="trend-history" className="text-sm text-muted-foreground">{coldStart}</p>}
+          {report.trends.length > 0 && (
+            <div className="grid gap-3 sm:grid-cols-2">
+              {report.trends.map((t) => <TrendCard key={t.keys.join('|')} trend={t} topicTitles={topicTitles} pathTitles={pathTitles} personNames={personNames} />)}
+            </div>
+          )}
+          <TrendFollowups week={report.week} continuing={report.continuing} cooled={report.cooled} />
+        </section>
+      )}
 
       <section>
         <h2 className="mb-3 text-xl font-semibold">Resumen de la semana</h2>

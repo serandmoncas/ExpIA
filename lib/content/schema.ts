@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import {
   KINDS, AUDIENCES, LEVELS, STATUSES, LICENSES, PRICINGS, LANGUAGES, PERSON_KINDS, HIGHLIGHT_FORMATS,
-  RELEVANCES, PROPOSAL_TYPES, GENERATORS,
+  RELEVANCES, PROPOSAL_TYPES, GENERATORS, EJES, TREND_KINDS,
 } from './enums'
 import { parseReleased } from '@/lib/dates'
 
@@ -73,6 +73,7 @@ export const personFrontmatterSchema = z
     topics: z.array(id).min(1),
     audience: z.array(z.enum(AUDIENCES)).min(1),
     level: z.enum(LEVELS),
+    ejes: z.array(z.enum(EJES)).min(1).optional(),
     summary: z.string().min(1).max(160),
     platforms: z
       .object({
@@ -162,6 +163,35 @@ const proposalSchema = z
     path: ['from'],
   })
 
+const mentionsSchema = z.array(z.number().int().nonnegative()).length(8)
+
+const trendSchema = z
+  .object({
+    keys: z.array(z.string().min(1)).min(1),
+    label: z.string().min(1),
+    eje: z.enum(EJES).optional(),
+    kind: z.enum(TREND_KINDS),
+    summary: z.string().min(1).max(280),
+    evidence: z.array(url).min(2).max(5),
+    creators: z.number().int().nonnegative(),
+    mentions: mentionsSchema,
+    learn: z
+      .object({ node: id.optional(), videos: z.array(z.object({ url, source: id }).strict()).min(1).max(2), path: id.optional() })
+      .strict(),
+  })
+  .strict()
+
+// since: fecha del informe donde se reportó por primera vez
+const followUpSchema = z
+  .object({
+    keys: z.array(z.string().min(1)).min(1),
+    label: z.string().min(1),
+    since: added,
+    creators: z.number().int().nonnegative(),
+    mentions: mentionsSchema,
+  })
+  .strict()
+
 export const radarFrontmatterSchema = z
   .object({
     week: added,
@@ -169,6 +199,11 @@ export const radarFrontmatterSchema = z
     sourcesChecked: z.number().int().nonnegative(),
     items: z.array(reportItemSchema).max(15).default([]),
     proposals: z.array(proposalSchema).default([]),
+    trends: z.array(trendSchema).max(5).default([]),
+    continuing: z.array(followUpSchema).default([]),
+    cooled: z.array(followUpSchema).default([]),
+    // semanas de historial del archivo; solo lo escribe el radar con archivo
+    history: z.number().int().min(0).max(8).optional(),
     generated: z.object({ by: z.enum(GENERATORS), model: z.string().optional(), at: z.string().min(1) }).strict(),
   })
   .strict()
@@ -177,3 +212,5 @@ export type Source = z.infer<typeof sourceSchema>
 export type RadarFrontmatter = z.infer<typeof radarFrontmatterSchema>
 export type ReportItem = RadarFrontmatter['items'][number]
 export type Proposal = RadarFrontmatter['proposals'][number]
+export type TrendEntry = z.infer<typeof trendSchema>
+export type FollowUp = z.infer<typeof followUpSchema>

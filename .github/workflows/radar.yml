@@ -25,9 +25,26 @@ jobs:
           cache: npm
       - run: npm ci
 
+      - name: Comprobar si existe la rama datos/radar
+        id: rama
+        run: |
+          if git ls-remote --exit-code --heads origin datos/radar > /dev/null; then
+            echo "existe=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "existe=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Sin la rama, el radar lee los feeds en vivo como antes (readArchive devuelve [])
+      - name: Traer datos/radar
+        if: steps.rama.outputs.existe == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: datos/radar
+          path: .radar-datos
+
       - name: Ejecutar el radar
         id: radar
-        run: npx tsx scripts/radar/run.ts
+        run: npx tsx scripts/radar/run.ts --archive .radar-datos
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

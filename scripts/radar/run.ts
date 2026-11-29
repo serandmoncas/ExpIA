@@ -10,6 +10,8 @@ async function main() {
   const contentDir = path.join(process.cwd(), 'content')
   const now = new Date()
   const githubToken = process.env.GITHUB_TOKEN
+  const a = args.indexOf('--archive')
+  const archiveDir = a >= 0 && args[a + 1] ? path.resolve(args[a + 1]) : undefined
 
   // Sin llave de API: solo muestra lo que se recolectaría (útil para curar fuentes)
   if (args.includes('--collect-only')) {
@@ -23,7 +25,7 @@ async function main() {
     process.exit(1)
   }
 
-  const result = await runRadar({ contentDir, now, fetch, client: new Anthropic(), githubToken, write: !dryRun, log: (m) => console.log(m) })
+  const result = await runRadar({ contentDir, now, fetch, client: new Anthropic(), githubToken, archiveDir, write: !dryRun, log: (m) => console.log(m) })
   if (result.failures.length) console.warn(`Fuentes con error:\n- ${result.failures.join('\n- ')}`)
   if (dryRun) {
     console.log(JSON.stringify({ report: result.report, discarded: result.discarded }, null, 2))

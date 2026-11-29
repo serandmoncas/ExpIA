@@ -1,0 +1,83 @@
+name: Radar IA diario
+
+on:
+  schedule:
+    - cron: '0 12 * * *' # todos los días, 7:00 en Colombia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  recolectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Comprobar si existe la rama datos/radar
+        id: rama
+        run: |
+          if git ls-remote --exit-code --heads origin datos/radar > /dev/null; then
+            echo "existe=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "existe=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Traer datos/radar
+        if: steps.rama.outputs.existe == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: datos/radar
+          path: .radar-datos
+
+      - name: Crear datos/radar como rama huérfana
+        if: steps.rama.outputs.existe != 'true'
+        run: |
+          mkdir .radar-datos
+          cd .radar-datos
+          git init
+          git checkout --orphan datos/radar
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+
+      - name: Recolectar y etiquetar
+        id: recolectar
+        run: npx tsx scripts/radar/run-daily.ts --archive .radar-datos
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Corre aunque el etiquetado falle, pero solo si run-daily llegó a escribir el archivo
+      - name: Guardar en datos/radar
+        if: always() && steps.recolectar.outputs.escrito == 'true'
+        working-directory: .radar-datos
+        env:
+          RAMA_EXISTE: ${{ steps.rama.outputs.existe }}
+        run: |
+          # Vercel lee la configuración del commit desplegado: la rama de datos lleva la suya
+          if [ ! -f vercel.json ]; then
+            echo '{"git":{"deploymentEnabled":false}}' > vercel.json
+          fi
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "datos: radar del $(date -u +%F)"
+          if [ "$RAMA_EXISTE" = "true" ]; then
+            git pull --rebase origin datos/radar
+          fi
+          git push origin HEAD:datos/radar

@@ -13,7 +13,7 @@ import { NodeCard } from '@/components/node-card'
 import { VoicesForTopic } from '@/components/voices-for-topic'
 import { getHighlightsForTopic } from '@/lib/people'
 import { RecentMentions } from '@/components/recent-mentions'
-import { getMentionsForTopic, sourceNames } from '@/lib/radar'
+import { getLatestReport, getMentionsForTopic, getTrendingNodeIds, sourceNames } from '@/lib/radar'
 import { LearnedToggle } from '@/components/learned-toggle'
 import { ReviewQuestions } from '@/components/review-questions'
 import { pathsContaining } from '@/lib/paths'
@@ -47,6 +47,7 @@ export default async function NodePage({ params }: Props) {
   const voices = people.filter((p) => p.topics.includes(id))
   const topicHighlights = getHighlightsForTopic(people, id)
   const inPaths = pathsContaining(paths, id)
+  const trending = getTrendingNodeIds(getLatestReport(reports)).has(id)
 
   return (
     <div className="grid gap-10 lg:grid-cols-[1fr_280px]">
@@ -61,6 +62,7 @@ export default async function NodePage({ params }: Props) {
             <Badge variant="secondary">{LABELS[node.kind]}</Badge>
             <Badge variant="outline">{LABELS[node.level]}</Badge>
             <Badge variant="outline">{LABELS[node.status]}</Badge>
+            {trending && <Badge>En tendencia</Badge>}
             {node.license && <Badge variant="outline">{LABELS[node.license]}</Badge>}
             {node.pricing && <Badge variant="outline">{LABELS[node.pricing]}</Badge>}
             <span className="text-muted-foreground">

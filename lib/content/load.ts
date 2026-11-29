@@ -126,6 +126,7 @@ export function loadCatalog(contentDir = path.join(process.cwd(), 'content')): C
   const sourceIds = new Set([...sources.map((s) => s.id), ...peopleIds])
 
   const reports: Report[] = []
+  const pathRefs: { rel: string; at: string; id: string }[] = []
   for (const { fileName, data, content } of readMdx(path.join(contentDir, 'radar'))) {
     const rel = `radar/${fileName}`
     const parsed = radarFrontmatterSchema.safeParse(data)
@@ -142,6 +143,10 @@ export function loadCatalog(contentDir = path.join(process.cwd(), 'content')): C
     front.proposals.forEach((p, i) => {
       const onNode = p.type === 'status' || p.type === 'new-node'
       if (onNode ? !byId.has(p.target) : !peopleIds.has(p.target)) errors.push(`${rel} › proposals.${i}.target: "${p.target}" no existe`)
+    })
+    front.trends.forEach((t, i) => {
+      if (t.learn.node && !byId.has(t.learn.node)) errors.push(`${rel} › trends.${i}.learn.node: "${t.learn.node}" no existe`)
+      if (t.learn.path) pathRefs.push({ rel, at: `trends.${i}.learn.path`, id: t.learn.path })
     })
     const split = splitSectionsBy(content, RADAR_SECTION_HEADINGS)
     errors.push(...sectionErrors(rel, split))
@@ -172,6 +177,7 @@ export function loadCatalog(contentDir = path.join(process.cwd(), 'content')): C
     paths.push({ ...front, intro: content.trim() })
   }
   const pathsById = new Map(paths.map((p) => [p.id, p]))
+  for (const r of pathRefs) if (!pathsById.has(r.id)) errors.push(`${r.rel} › ${r.at}: "${r.id}" no existe`)
   for (const p of paths) {
     const rel = `paths/${p.id}.mdx`
     const { chain, error } = resolveAfterChain(paths, p.id)
