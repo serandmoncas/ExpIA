@@ -93,6 +93,14 @@ describe('runEval', () => {
   })
 })
 
+describe('runEval: repeat inválido', () => {
+  it('rechaza repeat que no es un entero positivo', async () => {
+    const { client } = fakeClient(() => [])
+    await expect(runEval({ client, catalog, sample, golden, now, repeat: Number.NaN })).rejects.toThrow(/repeat/)
+    await expect(runEval({ client, catalog, sample, golden, now, repeat: 0 })).rejects.toThrow(/repeat/)
+  })
+})
+
 describe('renderEvalMarkdown', () => {
   const base: EvalResult = {
     at: now.toISOString(), model: 'claude-opus-5-5', n: 30, unlabeled: 0, runs: 1,

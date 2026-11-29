@@ -60,7 +60,8 @@ async function runOnce(deps: EvalDeps, items: RawItem[], batchSize: number): Pro
 
 export async function runEval(deps: EvalDeps): Promise<EvalResult> {
   const batchSize = deps.batchSize ?? 15
-  const repeat = Math.max(1, deps.repeat ?? 1)
+  const repeat = deps.repeat ?? 1
+  if (!Number.isInteger(repeat) || repeat < 1) throw new Error(`repeat debe ser un entero mayor o igual a 1 (llegó ${repeat})`)
   const labels = new Map(deps.golden.labels.map((l) => [key(l.url), l.include]))
   const items = deps.sample.items.filter((i) => labels.has(key(i.url)))
 

@@ -12,6 +12,10 @@ async function main() {
   const args = process.argv.slice(2)
   const r = args.indexOf('--repeat')
   const repeat = r >= 0 ? Number(args[r + 1]) : 1
+  if (!Number.isInteger(repeat) || repeat < 1) {
+    console.error('Uso: npm run radar:eval [-- --repeat N], con N entero mayor o igual a 1')
+    process.exit(1)
+  }
   const sample = JSON.parse(fs.readFileSync(path.join(DIR, 'sample.json'), 'utf8')) as EvalSample
   // Valida el golden set antes de exigir la llave: un error de datos no debería costar una llamada
   const golden = loadGolden(path.join(DIR, 'golden.json'), sample)

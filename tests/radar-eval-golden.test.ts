@@ -48,6 +48,10 @@ describe('loadGolden', () => {
     expect(() => loadGolden(file, sample)).toThrow(/esquema/)
   })
 
+  it('falla si no hay ninguna etiqueta', () => {
+    expect(() => loadGolden(write({ ...base, labels: [] }), sample)).toThrow(/sin etiquetas/)
+  })
+
   it('devuelve el golden set válido', () => {
     const data = { ...base, labels: [{ url: 'https://a.com/1', include: true }] }
     expect(loadGolden(write(data), sample)).toEqual(data)

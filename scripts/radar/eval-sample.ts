@@ -24,7 +24,7 @@ export function pickSample(archive: ArchivedItem[], seen: Set<string>, opts: { s
   for (const i of archive) {
     const key = normalizeUrl(i.url) ?? i.url
     if (i.seeded || seen.has(key) || byUrl.has(key)) continue
-    byUrl.set(key, { title: i.title, url: i.url, source: i.source, publishedAt: i.publishedAt, excerpt: i.excerpt })
+    byUrl.set(key, { title: i.title, url: key, source: i.source, publishedAt: i.publishedAt, excerpt: i.excerpt })
   }
   // orden estable antes de barajar: el orden de lectura del archivo no debe cambiar la muestra
   const pool = [...byUrl.values()].sort((a, b) => a.url.localeCompare(b.url))

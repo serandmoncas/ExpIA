@@ -18,6 +18,7 @@ export function loadGolden(file: string, sample: EvalSample): Golden {
   if (!fs.existsSync(file)) throw new Error(`No existe el golden set: ${file}`)
   const parsed = goldenSchema.safeParse(JSON.parse(fs.readFileSync(file, 'utf8')))
   if (!parsed.success) throw new Error(`${file} no cumple el esquema del golden set: ${parsed.error.message}`)
+  if (parsed.data.labels.length === 0) throw new Error(`${file} está sin etiquetas`)
   const inSample = new Set(sample.items.map((i) => key(i.url)))
   const seen = new Set<string>()
   for (const { url } of parsed.data.labels) {

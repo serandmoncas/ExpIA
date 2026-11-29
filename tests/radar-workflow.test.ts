@@ -111,4 +111,9 @@ describe('workflow semanal: guardar la corrida del juez', () => {
     expect(body).toContain('git pull --rebase origin datos/radar')
     expect(body.indexOf('git pull --rebase origin datos/radar')).toBeLessThan(body.indexOf('git push origin HEAD:datos/radar'))
   })
+
+  it('un fallo al guardar la corrida no impide abrir el PR semanal', () => {
+    const step = (steps as (Step & { 'continue-on-error'?: boolean })[]).find((s) => s.name === 'Guardar la corrida del juez')!
+    expect(step['continue-on-error']).toBe(true)
+  })
 })

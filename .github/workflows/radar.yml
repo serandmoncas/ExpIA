@@ -51,7 +51,9 @@ jobs:
 
       # Entrada y salida cruda del juez, para volver a juzgar semanas y crecer el golden set de la eval
       - name: Guardar la corrida del juez
-        if: always() && steps.rama.outputs.existe == 'true' && steps.radar.outcome == 'success'
+        if: steps.rama.outputs.existe == 'true'
+        # Es un archivo de apoyo: si el push falla, el PR semanal igual se abre
+        continue-on-error: true
         working-directory: .radar-datos
         run: |
           if [ -z "$(git status --porcelain judge-runs)" ]; then

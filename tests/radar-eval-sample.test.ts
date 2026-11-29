@@ -18,6 +18,11 @@ const item = (i: number, extra: Partial<ArchivedItem> = {}): ArchivedItem => ({
 const many = Array.from({ length: 50 }, (_, i) => item(i))
 
 describe('pickSample', () => {
+  it('guarda la URL normalizada, como weekFromArchive en producción', () => {
+    const out = pickSample([item(9, { url: 'https://ejemplo.com/9?utm_source=x#frag' })], new Set(), { size: 30, seed: 1 })
+    expect(out[0].url).toBe('https://ejemplo.com/9')
+  })
+
   it('excluye ítems sembrados y URLs ya informadas', () => {
     const archive = [item(1, { seeded: true }), item(2), item(3, { url: 'https://ejemplo.com/3?utm_source=x' })]
     const seen = new Set(['https://ejemplo.com/3'])
