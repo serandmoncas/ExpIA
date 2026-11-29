@@ -1,0 +1,217 @@
+{
+  "createdAt": "2026-11-29T23:47:19.290Z",
+  "seed": 20261129,
+  "source": "datos/radar",
+  "items": [
+    {
+      "title": "I Want to Watch AI Labs Prompt Live",
+      "url": "https://www.youtube.com/shorts/7PP1xIGw-Y4",
+      "source": "ray-fernando",
+      "publishedAt": "2026-11-29T16:02:59.000Z",
+      "excerpt": "Did you know the guy who made Claude Code says there's no secret to prompting? I've not seen anyone from Anthropic just livestream raw their own thinking. I would love to see that. A viewer said he's been winging his prompting, and that's the whole point of these livestreams, we all learn together.…"
+    },
+    {
+      "title": "What makes a productive engineer now",
+      "url": "https://www.youtube.com/shorts/Hyko7HFOTt8",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-11-28T16:00:11.000Z",
+      "excerpt": "with Uday Kiran Medisetty, Distinguished Engineer at Uber See the full episode on The Pragmatic Engineer Podcast"
+    },
+    {
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "simon-willison",
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "excerpt": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tag…"
+    },
+    {
+      "title": "Todo lo que necesitas saber del nuevo Claude en 20 minutos",
+      "url": "https://www.youtube.com/watch?v=ih1YLZH716Y",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-11-29T21:24:49.000Z",
+      "excerpt": "👉 Aprovecha la oferta de Hostinger (publi): https://hostinger.com/XAVIERVPS Cupón de descuento: XAVIERVPS --- 👉 Descarga la guía de las skills GRATIS: https://acumbamail.com/newform/web/XsIjg8yogJeW43falVneB2kTXlsGut5NTQCwfavcXvxNTppqzYJo3/64389/ --- MARCAS DE TIEMPO 00:00 intro 00:54 el encargo …"
+    },
+    {
+      "title": "¿Y ahora qué?",
+      "url": "https://www.youtube.com/shorts/fYlmPNGkzr8",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-11-29T21:03:55.000Z",
+      "excerpt": "Un prompt no basta: si no sabes qué sigue, esa aplicación es un castillo de cartas. Episodio completo: https://youtu.be/l7xLYdYirRo #devtalles #ia #programacion #desarrollo"
+    },
+    {
+      "title": "Cómo hacer proyectos CREATIVOS con Claude (de meses a horas)",
+      "url": "https://www.youtube.com/watch?v=RZK0PXuBsiA",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-11-28T18:51:11.000Z",
+      "excerpt": "👉 Consigue un 75 % de descuento en Higgsfield con este enlace (publi): https://higgsfield.ai/s/lMiAvF --- 👉 Descarga GRATIS la guía de Claude: https://acumbamail.com/newform/web/XsIjg8yogJeW43falVneB2kTXlsGut5NTQCwfavcXvxNTppqzYJo3/64650/ Prompts web/reel con código: https://docs.google.com/docum…"
+    },
+    {
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-28T18:57:47.000Z",
+      "excerpt": ""
+    },
+    {
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "source": "simon-willison",
+      "publishedAt": "2026-11-28T02:50:55.000Z",
+      "excerpt": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, medi…"
+    },
+    {
+      "title": "Ingeniería de Datos asistida por agentes - Curso en vivo",
+      "url": "https://www.youtube.com/watch?v=wYfx3-pyXDQ",
+      "source": "codigofacilito",
+      "publishedAt": "2026-11-28T07:09:19.000Z",
+      "excerpt": "Últimas horas de BLACK FRIDAY: https://codigofacilito.com/blackfriday Aprende a cómo incorporar agentes de IA en procesos de ingeniería de datos, con las capacidades de los agentes para intervenir en actividades como la ingesta, transformación, validación, procesamiento y orquestación de pipelines.…"
+    },
+    {
+      "title": "[AINews] Inside the exploding Coding Data Market",
+      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "source": "latent-space",
+      "publishedAt": "2026-11-28T03:45:59.000Z",
+      "excerpt": "November 27, 2026 — How frontier labs buy training data."
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-28T11:57:04.000Z",
+      "excerpt": ""
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "simon-willison",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likel…"
+    },
+    {
+      "title": "La IA escribió el fix, pero el que aprueba soy yo",
+      "url": "https://www.youtube.com/shorts/H1zNscv8AKU",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-11-28T17:02:34.000Z",
+      "excerpt": "Code review con IA | Fix with AI propone el arreglo y el test de regresión. Las reglas del repo lo frenaron: revisar y aprobar sigue siendo mi responsabilidad. Colaboración paga con CodeRabbit. #AD Probalo: https://coderabbit.link/gentleman-programming-001 Video completo en el canal: https://youtu.…"
+    },
+    {
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-28T10:37:40.000Z",
+      "excerpt": ""
+    },
+    {
+      "title": "Tidal: elimina 29 millones de canciones con IA",
+      "url": "https://www.youtube.com/shorts/1OA6D-rd1wk",
+      "source": "platzi",
+      "publishedAt": "2026-11-28T00:26:10.000Z",
+      "excerpt": "80,000 canciones rechazadas al día por Tidal. ¿Por qué? Anunció que no permitirá más música hecha con IA."
+    },
+    {
+      "title": "My iPhone Photo Glows on This Screen",
+      "url": "https://www.youtube.com/shorts/CLFWf65Fnk4",
+      "source": "ray-fernando",
+      "publishedAt": "2026-11-29T14:03:03.000Z",
+      "excerpt": "My iPhone fireworks photo is literally glowing on the new MacBook Pro. Lights off, not even full brightness. Look at the people walking in the streets with the lights on. #MacBookPro #Photography"
+    },
+    {
+      "title": "Cuando tu hijo prefiere aprender",
+      "url": "https://www.youtube.com/shorts/OwvMSEX0ELk",
+      "source": "platzi",
+      "publishedAt": "2026-11-29T16:03:47.000Z",
+      "excerpt": "Ese momento en que tu hijo elige aprender en lugar de ver otra serie 😗🤌 Estamos en las últimas horas de Black Friday y la suscripción a Platzi está a precio especial 💚"
+    },
+    {
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "simon-willison",
+      "publishedAt": "2026-11-29T22:28:22.000Z",
+      "excerpt": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite"
+    },
+    {
+      "title": "Cómo hablarle a IA según tu personalidad",
+      "url": "https://www.youtube.com/shorts/BfCR8DWZj5c",
+      "source": "platzi",
+      "publishedAt": "2026-11-29T00:06:54.000Z",
+      "excerpt": "¿Cuál de estos eres tú usando IA? 😅 Aprende a sacarle provecho con el precio de Black Friday en Platzi"
+    },
+    {
+      "title": "De Anthropic a OpenAI: ¿quién más se va?",
+      "url": "https://www.youtube.com/shorts/81329ZdL7Qc",
+      "source": "daniel-avila",
+      "publishedAt": "2026-11-28T16:30:11.000Z",
+      "excerpt": "Nueva sorpresa en el equipo de Anthropic (Claude Code): Thariq se suma al equipo de OpenAI (Codex). ¿Quién más se va? #Shorts"
+    },
+    {
+      "title": "Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan",
+      "url": "https://www.youtube.com/watch?v=dx9WXeDSg7I",
+      "source": "peter-yang",
+      "publishedAt": "2026-11-29T14:00:01.000Z",
+      "excerpt": "Copy my best AI workflows to save time and automate busywork: https://www.behindthecraft.com/?utm_source=youtube&utm_medium=podcast Vivek leads Snowflake’s 2,500-person engineering org, where AI has more than doubled code output. That sounds like a win until you have to test and review all of it, a…"
+    },
+    {
+      "title": "Tipos de personas usando IA",
+      "url": "https://www.youtube.com/shorts/wq7hqCkE-o0",
+      "source": "platzi",
+      "publishedAt": "2026-11-29T14:07:05.000Z",
+      "excerpt": "Mándaselo a tu amix que sabes que diría \"sí soy\" Aprende más sobre IA a precio especial en Platzi."
+    },
+    {
+      "title": "Probé la IA SIN CENSURA… y parece ILEGAL: Así la usé GRATIS",
+      "url": "https://www.youtube.com/watch?v=jSMc4Ty6H3M",
+      "source": "alejavi-rivera",
+      "publishedAt": "2026-11-29T18:00:13.000Z",
+      "excerpt": "Probé IA sin censura de tres formas: desde el navegador, vía API y en mi propio ordenador. Te enseño qué cambia frente a los modelos habituales, cómo usar Ollama sin pagar por cada consulta y cuándo te compensa usar una opción en la nube en vez de instalarla. 🤝 Monta tu propio VPS con promo: https…"
+    },
+    {
+      "title": "Aprende a hacer rewind con Claude",
+      "url": "https://www.youtube.com/shorts/ShX4ufgJ-BE",
+      "source": "platzi",
+      "publishedAt": "2026-11-29T02:03:40.000Z",
+      "excerpt": "Usa la opción de Rewind en Claude Apréndelo con el precio más bajo del año en Platzi"
+    },
+    {
+      "title": "Siguen llegando PRs a Claude Code Templates",
+      "url": "https://www.youtube.com/shorts/JRVGXBx9kjE",
+      "source": "daniel-avila",
+      "publishedAt": "2026-11-29T16:35:52.000Z",
+      "excerpt": "Siguen llegando PRs a Claude Code Templates y el marketplace sigue creciendo. En este video reviso el PR #1700, el plugin Ratchet, que pone un límite de líneas para que tus agentes no crezcan sin control. Comenta PR y te mando el repo para que también subas el tuyo y dejes tu estrella. #Shorts"
+    },
+    {
+      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+      "url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "source": "ai-engineer",
+      "publishedAt": "2026-11-29T14:00:07.000Z",
+      "excerpt": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to kn…"
+    },
+    {
+      "title": "DevTalles 282 - Software factories: ¿fábricas de software sin humanos?",
+      "url": "https://www.youtube.com/watch?v=jPZh4DtKLOk",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-11-29T13:00:10.000Z",
+      "excerpt": "Software factories, dark factories o fábricas con las luces apagadas: un proceso automatizado desde que llega el ticket hasta producción, con poca o ninguna intervención humana. Hablamos de la analogía con las fábricas reales, la escala de Dan Shapiro (nivel 0 a 5), por qué no conviene ir al 100 % …"
+    },
+    {
+      "title": "I Bought an iPhone Duo for One App",
+      "url": "https://www.youtube.com/shorts/NfHTBvdWAgI",
+      "source": "ray-fernando",
+      "publishedAt": "2026-11-28T14:03:13.000Z",
+      "excerpt": "The whole reason I got the iPhone Duo is literally for this app that I'm building. It's called SayRay. When someone speaks, the words show up big in real time, so a family member who needs big text can sit at the table with the phone standing up like a tabletop display. I can drag the text to the s…"
+    },
+    {
+      "title": "I'd Pick the MacBook Over My iPhone Duo",
+      "url": "https://www.youtube.com/shorts/-Hh8uCq89_M",
+      "source": "ray-fernando",
+      "publishedAt": "2026-11-29T20:06:28.000Z",
+      "excerpt": "I think the MacBook easily mogs the iPhone Duo, easily, all day. If I only had to choose one expensive toy this year, it's the MacBook: the touchscreen, the lightness, and I take phone calls on it too now. Full livestream: https://www.youtube.com/watch?v=i-VW_iTF_44 Download SayRay on the App Store…"
+    },
+    {
+      "title": "Noche Tech con Carlos Haro",
+      "url": "https://www.youtube.com/watch?v=G8mBEgeQsvI",
+      "source": "codigofacilito",
+      "publishedAt": "2026-11-28T15:39:20.000Z",
+      "excerpt": "🔥BLACK FRIDAY cierra en POCAS HORAS: https://codigofacilito.com/blackfriday 🐊 Síguenos en: Twitter: https://twitter.com/codigofacilito Facebook: https://facebook.com/codigofacilito Instagram: https://instagram.com/codigofacilito TikTok: codigofacilito.oficial ---- Código Facilito es una de las pl…"
+    }
+  ]
+}
