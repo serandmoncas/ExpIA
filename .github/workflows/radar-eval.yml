@@ -1,0 +1,39 @@
+name: Eval del juez del radar
+
+# Llama a la API: corre solo cuando cambia el juez o sus datos, o a mano
+on:
+  pull_request:
+    paths:
+      - scripts/radar/judge.ts
+      - scripts/radar/pipeline.ts
+      - scripts/radar/validate.ts
+      - evals/radar/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Acuerdo del juez con el golden set
+        run: npm run radar:eval
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      - name: Guardar el resultado
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-eval
+          path: evals/radar/results/
+          if-no-files-found: ignore
