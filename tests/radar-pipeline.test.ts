@@ -102,6 +102,20 @@ describe('runRadar', () => {
     expect(res.hasChanges).toBe(false)
     expect(res.changed).toEqual([])
   })
+
+  it('si la semana ya tiene informe, no llama al modelo ni lo reescribe (corrida manual + cron del mismo viernes)', async () => {
+    const dir = makeDir(BASE_FILES)
+    await runRadar({ contentDir: dir, now: NOW, fetch: fakeFetch(ROUTES), client: fakeClient(JUDGEMENT).client, write: true })
+    const report = path.join(dir, 'radar/2026-10-23.mdx')
+    const before = fs.readFileSync(report, 'utf8')
+
+    const { client, calls } = fakeClient(JUDGEMENT)
+    const res = await runRadar({ contentDir: dir, now: new Date('2026-10-23T21:00:00Z'), fetch: fakeFetch(ROUTES), client, write: true })
+    expect(calls).toHaveLength(0)
+    expect(res.hasChanges).toBe(false)
+    expect(res.week).toBe('2026-10-23')
+    expect(fs.readFileSync(report, 'utf8')).toBe(before)
+  })
 })
 
 // ---- Con archivo de datos/radar ----
