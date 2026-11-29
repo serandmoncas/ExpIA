@@ -3,6 +3,8 @@ import path from 'node:path'
 import Anthropic from '@anthropic-ai/sdk'
 import { loadCatalog } from '@/lib/content/load'
 import { runRadar, collectWeek } from './pipeline'
+import { writeJudgeRun } from './archive'
+import { MODEL } from './judge'
 
 async function main() {
   const args = process.argv.slice(2)
@@ -30,6 +32,10 @@ async function main() {
   if (dryRun) {
     console.log(JSON.stringify({ report: result.report, discarded: result.discarded }, null, 2))
     return
+  }
+  // Solo con la rama de datos montada: el workflow la commitea en datos/radar
+  if (archiveDir && fs.existsSync(archiveDir) && result.judgeRun) {
+    console.log(`Corrida del juez en ${writeJudgeRun(archiveDir, result.week, { model: MODEL, at: now.toISOString(), ...result.judgeRun })}`)
   }
   fs.mkdirSync('.radar', { recursive: true })
   fs.writeFileSync(path.join('.radar', 'pr-body.md'), result.prBody)

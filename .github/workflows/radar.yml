@@ -49,6 +49,22 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      # Entrada y salida cruda del juez, para volver a juzgar semanas y crecer el golden set de la eval
+      - name: Guardar la corrida del juez
+        if: always() && steps.rama.outputs.existe == 'true' && steps.radar.outcome == 'success'
+        working-directory: .radar-datos
+        run: |
+          if [ -z "$(git status --porcelain judge-runs)" ]; then
+            echo "Sin corrida del juez que guardar."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add judge-runs
+          git commit -m "datos: corrida del juez del $(date -u +%F)"
+          git pull --rebase origin datos/radar
+          git push origin HEAD:datos/radar
+
       - name: Pruebas
         id: tests
         if: steps.radar.outputs.has_changes == 'true'

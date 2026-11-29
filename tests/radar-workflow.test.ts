@@ -97,3 +97,18 @@ describe('workflow de la eval del juez', () => {
     }
   })
 })
+
+describe('workflow semanal: guardar la corrida del juez', () => {
+  it('después de ejecutar el radar guarda judge-runs en datos/radar con rebase antes del push', () => {
+    const all = steps as (Step & { if?: string; 'working-directory'?: string })[]
+    const run = all.findIndex((s) => s.name === 'Ejecutar el radar')
+    const save = all.findIndex((s) => s.name === 'Guardar la corrida del juez')
+    expect(save).toBeGreaterThan(run)
+    const step = all[save]
+    expect(step.if).toContain("steps.rama.outputs.existe == 'true'")
+    expect(step['working-directory']).toBe('.radar-datos')
+    const body = step.run ?? ''
+    expect(body).toContain('git pull --rebase origin datos/radar')
+    expect(body.indexOf('git pull --rebase origin datos/radar')).toBeLessThan(body.indexOf('git push origin HEAD:datos/radar'))
+  })
+})

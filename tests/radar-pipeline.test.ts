@@ -250,3 +250,22 @@ describe('renderPrBody', () => {
     expect(none).not.toContain('### Se enfriaron')
   })
 })
+
+describe('runRadar guarda la corrida del juez', () => {
+  it('judgeRun trae la entrada enviada y la salida cruda, antes de la validación', async () => {
+    const dir = makeDir(BASE_FILES)
+    const res = await runRadar({ contentDir: dir, now: NOW, fetch: fakeFetch(ROUTES), client: fakeClient(JUDGEMENT).client, write: false })
+    expect(res.judgeRun).toBeDefined()
+    expect(res.judgeRun!.input.items.map((i) => i.url)).toContain('https://blog.example.com/nuevo-modelo')
+    expect(res.judgeRun!.output).toEqual(JUDGEMENT)
+    expect(res.judgeRun!.output.items.some((i) => i.url === 'https://inventado.example.com/x')).toBe(true)
+  })
+
+  it('sin ítems ni candidatos no llama al juez y judgeRun queda vacío', async () => {
+    const dir = makeDir(BASE_FILES)
+    const { client, calls } = fakeClient(JUDGEMENT)
+    const res = await runRadar({ contentDir: dir, now: NOW, fetch: fakeFetch({}), client, write: false })
+    expect(calls).toHaveLength(0)
+    expect(res.judgeRun).toBeUndefined()
+  })
+})
