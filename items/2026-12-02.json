@@ -1,0 +1,754 @@
+{
+  "day": "2026-12-02",
+  "items": [
+    {
+      "title": "CharlaDev: Stream de cumpleaños",
+      "url": "https://www.youtube.com/watch?v=KZgNpR7QmhU",
+      "source": "manzdev",
+      "publishedAt": "2026-12-02T10:07:38.000Z",
+      "excerpt": "Como cada martes, hablamos, charlamos y damos un repaso a las novedades y curiosidades de la semana.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "DeepMind's New AI Just Changed Weather Forecasting Forever",
+      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "source": "two-minute-papers",
+      "publishedAt": "2026-12-02T09:36:15.000Z",
+      "excerpt": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.google/science/weathernext/ 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos…",
+      "topics": [],
+      "terms": [
+        "prediccion meteorologica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "69 - ¿Para qué aprender inglés si la IA ya traduce todo?",
+      "url": "https://www.youtube.com/watch?v=tzB2mf77rM8",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-02T04:12:22.000Z",
+      "excerpt": "🔗 Mi Web Personal: https://fernando-herrera.com 🎙️ Mi Podcast: https://anchor.fm/fernando-her85 👥 Mi Twitter: https://twitter.com/Fernando_Her85 🖼️ Mi Instagram: https://www.instagram.com/fernando_her85/ 👨🏻‍🏫 Perfil de instructor | Udemy: https://www.udemy.com/user/550c38655ec11/ 👨🏻‍💻 {d/…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Learn What's New in Spring Boot 4 (Course Trailer)",
+      "url": "https://www.youtube.com/watch?v=9VqHHlJxpuY",
+      "source": "dan-vega",
+      "publishedAt": "2026-12-02T00:40:12.000Z",
+      "excerpt": "Spring Boot 4 is here. Learn what's new by building one real app, start to finish. In this crash course we build VegaCon, a conference app, from an empty project to a finished Spring Boot 4 application. Every video adds one feature, and you see it working in the real app. What you'll learn: - Modul…",
+      "topics": [],
+      "terms": [
+        "spring boot"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-02T00:02:51.000Z",
+      "excerpt": "December 1, 2026 — Amazon, the open frontier lab?",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "pesos abiertos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-01T23:59:01.000Z",
+      "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publish…",
+      "topics": [],
+      "terms": [
+        "datasette"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Cierra el año programando en Gemini de la mano de Código Facilito 🎄",
+      "url": "https://www.youtube.com/shorts/aBbcSFWN6mA",
+      "source": "codigofacilito",
+      "publishedAt": "2026-12-01T23:39:30.000Z",
+      "excerpt": "Cierra el año programando en Gemini de la mano de Código Facilito 🎄 Programa una App para mandar cartas a Santa y tener respuestas increíbles 🎅 Participa de 12 días programando con gemini en: https://codigofacilito.com/gemini",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "programacion con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-01T23:08:10.000Z",
+      "excerpt": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format …",
+      "topics": [],
+      "terms": [
+        "datasette"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Cómo funcionan los embeddings en AI",
+      "url": "https://www.youtube.com/shorts/w5SkcRxgGNI",
+      "source": "platzi",
+      "publishedAt": "2026-12-01T23:05:47.000Z",
+      "excerpt": "",
+      "topics": [
+        "embeddings"
+      ],
+      "terms": [],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-01T21:53:09.000Z",
+      "excerpt": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x spe…",
+      "topics": [],
+      "terms": [
+        "type checker python"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Is It Okay To Waste Tokens?",
+      "url": "https://www.youtube.com/shorts/Cue8wMrK5UM",
+      "source": "hamel-husain",
+      "publishedAt": "2026-12-01T21:30:36.000Z",
+      "excerpt": "If your agent works, it's fast enough and you've got the credits, token cost is the last thing to optimise. Spend that time on error analysis instead, that's where your quality actually improves. You can come back to cost once it's the thing holding you back. Free evals guide: https://bit.ly/evals-…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "So about Antigravity...",
+      "url": "https://www.youtube.com/watch?v=jI25v3pp5aY",
+      "source": "theo-t3gg",
+      "publishedAt": "2026-12-01T21:22:13.000Z",
+      "excerpt": "Google is not banning people because of T3 code, but a lot of people think they are... So Google UPDATED THEIR TERMS OF SERVICE to prove it's not, let's talk about it Thank you Coderabbit for sponsoring! Check them out at: https://soydev.link/coderabbit Want to sponsor a video? Learn more here: htt…",
+      "topics": [],
+      "terms": [
+        "antigravity"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Las pruebas ya no son opcionales",
+      "url": "https://www.youtube.com/shorts/VN4XlDQWw6w",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-01T21:06:44.000Z",
+      "excerpt": "La IA te llena de pruebas en minutos, pero si no revisas qué cubren, es jugar a la ruleta rusa. Episodio completo: https://youtu.be/jPZh4DtKLOk #devtalles #ia #testing #programacion",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "pruebas de software"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "GTA 6 and the weaponization of copyright",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-01T21:01:18.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Threat of Superintelligent AI | Lex Fridman Podcast #506",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "source": "lex-fridman",
+      "publishedAt": "2026-12-01T20:53:53.000Z",
+      "excerpt": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep506-…",
+      "topics": [],
+      "terms": [
+        "superinteligencia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-01T20:48:54.000Z",
+      "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for pri…",
+      "topics": [],
+      "terms": [
+        "at protocol"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Context Compaction Is Last Year's Problem",
+      "url": "https://www.youtube.com/shorts/4F1oG-uKRsY",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-01T20:32:35.000Z",
+      "excerpt": "Compaction making AI agents fail is last year's thinking, and Factory measured it in July 2025. A viral post says subagents and summaries of the context window are why AI agents fail. Most modern harnesses don't do this anymore, and Factory's Compressing Context post broke it down mathematically, w…",
+      "topics": [
+        "context-engineering",
+        "agents"
+      ],
+      "terms": [
+        "compactacion de contexto"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-01T20:18:12.000Z",
+      "excerpt": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "topics": [
+        "gemini",
+        "llm"
+      ],
+      "terms": [
+        "ingenieria de software con ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "source": "latent-space",
+      "publishedAt": "2026-12-01T20:17:41.000Z",
+      "excerpt": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo. - Carbon, Hydrogen, and which model to use fo…",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco",
+      "url": "https://www.youtube.com/watch?v=TI9MiZJnFSg",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-01T20:00:13.000Z",
+      "excerpt": "Building a useful sales agent means capturing the judgment of experienced sellers, not just automating outreach. Mihail Eric explains how Monaco combines company data, agent workspaces, evolving memory and expert guided evaluations in its GTM platform. He walks through reengagement and lookalike pr…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agente de ventas"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+      "url": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-01T19:15:58.000Z",
+      "excerpt": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Una IA encontró un error en la criptografía del futuro",
+      "url": "https://www.youtube.com/watch?v=GXpm9qKXmRs",
+      "source": "midudev",
+      "publishedAt": "2026-12-01T19:13:24.000Z",
+      "excerpt": "🔥 Hostinger: hosting y VPS al mejor precio 👉 https://hostinger.com/miduvps 🎟️ Usa el cupón MIDU para un descuento extra ¿Anthropic rompió RSA-2048? 🔐 Durante días circuló el rumor de que un laboratorio de IA había logrado factorizar números de 2048 bits, lo que pondría en riesgo HTTPS, SSH y la…",
+      "topics": [],
+      "terms": [
+        "criptografia post-cuantica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "I Moved the Calculator. The AI Put It Back.",
+      "url": "https://www.youtube.com/shorts/nIeh6vStd3s",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-01T18:04:22.000Z",
+      "excerpt": "Did you know an AI model running on your own laptop can now click around your desktop for you? I loaded Qwen 3.6 on my RTX Spark laptop and had it drive the Windows calculator through agent-desktop from Vercel Labs. I moved the calculator to test it, and it put it right back in the same spot. That'…",
+      "topics": [
+        "computer-use"
+      ],
+      "terms": [
+        "agente de escritorio"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Así se usa la IA en 2027 (15 usos SALVAJES que nadie te cuenta)",
+      "url": "https://www.youtube.com/watch?v=heX5unTuTeQ",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-12-01T17:36:06.000Z",
+      "excerpt": "👉 Prueba Odoo GRATIS (publi): https://www.odoo.com/r/TyxB --- 👉 Descarga GRATIS la guía de Claude: https://acumbamail.com/newform/web/XsIjg8yogJeW43falVneB2kTXlsGut5NTQCwfavcXvxNTppqzYJo3/64650/ --- MARCAS DE TIEMPO 00:00 Intro 01:06 Caso 1 02:36 El cuadro 03:29 Caso 2 04:16 Caso 3 05:13 Caso 4 0…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-01T17:01:46.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "modelos biologicos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Context Retrieval and Memory for Agents",
+      "url": "https://www.youtube.com/watch?v=lpfenT47boI",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-01T17:01:29.000Z",
+      "excerpt": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-sour…",
+      "topics": [
+        "rag",
+        "agents",
+        "context-engineering"
+      ],
+      "terms": [
+        "memoria de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "One model call or two? What I measured",
+      "url": "https://www.youtube.com/shorts/VwGNvMXT6aA",
+      "source": "james-briggs",
+      "publishedAt": "2026-12-01T17:00:17.000Z",
+      "excerpt": "My router answers two questions in two separate calls. Doing both in one call was about 10% faster, but less accurate, so I kept two calls. Full video: https://youtu.be/YNal-nlQ5F8 Article: https://www.jamesbriggs.io/beating-jev-with-oss 🐑 Try Spacesheep, 3 months pro on us: https://spacesheep.dev…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "enrutador de modelos"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "topics": [],
+      "terms": [
+        "antigravity"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "¿Google banea tu cuenta por usar mal Antigravity? Qué pasó y qué evitar",
+      "url": "https://www.youtube.com/watch?v=hccwUlGvhm0",
+      "source": "midudev",
+      "publishedAt": "2026-12-01T16:34:21.000Z",
+      "excerpt": "¿Puede Google banearte toda tu cuenta (Gmail, Photos, YouTube y Android) por usar Antigravity? Analizamos la polémica que ha desatado el pánico entre desarrolladores tras varios bloqueos inesperados y la respuesta oficial de Sundar Pichai y el equipo de Gemini. Articulo analizado: https://x.com/its…",
+      "topics": [],
+      "terms": [
+        "antigravity"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "openai-news",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "topics": [
+        "openai-api"
+      ],
+      "terms": [
+        "alianza openai aws"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "¿Un modelo de IA rompió la criptografía?",
+      "url": "https://www.youtube.com/shorts/39mzaiSEjnc",
+      "source": "daniel-avila",
+      "publishedAt": "2026-12-01T16:29:30.000Z",
+      "excerpt": "Salió el comunicado de Anthropic sobre si un modelo logró romper la criptografía. Te explico qué dice el grupo de revisión sobre la criptografía de retículos y qué significa para la criptografía post-cuántica. #Shorts",
+      "topics": [],
+      "terms": [
+        "criptografia post-cuantica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-01T16:27:59.000Z",
+      "excerpt": "",
+      "topics": [
+        "claude",
+        "llm"
+      ],
+      "terms": [
+        "cache de prompts"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "A season on the farm with AI",
+      "url": "https://www.youtube.com/shorts/v7nvfb1sAMA",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-01T16:23:12.000Z",
+      "excerpt": "Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-01T16:10:18.000Z",
+      "excerpt": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: …",
+      "topics": [
+        "cursor"
+      ],
+      "terms": [
+        "grok build"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Ex-Apple Engineer Says Don't Post Bugs Publicly",
+      "url": "https://www.youtube.com/shorts/aCNy9xEWt0w",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-01T16:03:57.000Z",
+      "excerpt": "I guess I technically shouldn't be doing this live stream, because this is technically public. Matthew Berman made a free PDF app, Folio, so I cloned the repo to inspect the code. I asked my AI to write the bugs up as GitHub issues, and then the SECURITY.md said to report security problems privatel…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "excerpt": "",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agente de investigacion profunda"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "excerpt": "",
+      "topics": [
+        "harness-engineering",
+        "agents"
+      ],
+      "terms": [],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "How to update an agent harness from traces, with a human in the loop",
+      "url": "https://www.youtube.com/shorts/EoBi4486d24",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-01T15:33:38.000Z",
+      "excerpt": "Harrison Chase walks through how to improve an agent's harness: look at traces, identify issues, and make changes based on what you find. He explains why a human should review those changes, since they usually propagate to all users, and how LangSmith Engine automates part of the process by cluster…",
+      "topics": [
+        "harness-engineering",
+        "agents",
+        "evals"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "How AI is being used in medical research",
+      "url": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-01T15:19:51.000Z",
+      "excerpt": "At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn into new medicines.",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "investigacion biomedica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "OpenAI y Anthropic en apuros: La verdad sobre sus nuevos modelos",
+      "url": "https://www.youtube.com/watch?v=PalDqvYCV7Y",
+      "source": "mouredev",
+      "publishedAt": "2026-12-01T15:00:02.000Z",
+      "excerpt": "OpenAI y Anthropic no pueden lanzar sus modelos de IA más avanzados. Hablemos de los riesgos de seguridad tras estas decisiones y por qué empleados de ambas compañías han advertido que sus sistemas más potentes aún presentan vulnerabilidades críticas que impiden un despliegue público seguro. ━━━━━━…",
+      "topics": [],
+      "terms": [
+        "seguridad de modelos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Jared Erondu - What makes a great early stage designer",
+      "url": "https://www.youtube.com/watch?v=esrR9u_p3PI",
+      "source": "dive-club",
+      "publishedAt": "2026-12-01T14:50:59.000Z",
+      "excerpt": "This week's episode is with Jared Erondu and we're doing a deep dive into what it takes to thrive as a designer at an early stage startup. Jared leads design at Span after eight years at Lattice, where he joined as the first designer and left as SVP. Now he's back at zero to one. Some highlights: -…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Describe tu stack en una frase y tu IA te dibuja toda tu arquitectura 🤯 ¿Cómo? Con la skill de Sta",
+      "url": "https://www.youtube.com/shorts/0JdJ5YtI3ac",
+      "source": "midudev",
+      "publishedAt": "2026-12-01T14:42:26.000Z",
+      "excerpt": "Describe tu stack en una frase y tu IA te dibuja toda tu arquitectura 🤯 ¿Cómo? Con la skill de Stack Diagram. Gratis, de código abierto y con los logos oficiales de cada servicio. ✓ Iconos oficiales de AWS, Google Cloud y Azure ✓ Las flechas nunca pisan el texto ✓ Modo claro y oscuro ✓ HTML sin de…",
+      "topics": [],
+      "terms": [
+        "skills para agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
+      "url": "https://www.youtube.com/watch?v=egFi8ZWG3Sc",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-01T14:33:31.000Z",
+      "excerpt": "Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don't agree on the right response. She wal…",
+      "topics": [
+        "langchain",
+        "agents"
+      ],
+      "terms": [
+        "observabilidad"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Tiling window manager en Mac: por qué me quedé con OmniWM",
+      "url": "https://www.youtube.com/watch?v=1FFBG9pWlHg",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-01T14:32:19.000Z",
+      "excerpt": "OmniWM en Mac | ¿Abrís otra ventana y se te achica todo? Por qué cambié yabai y AeroSpace por OmniWM, un tiling window manager con scroll horizontal. Pensá en tu pantalla como una mesa. macOS te deja todo flotando y vos acomodás a mano. Hay tres formas de resolverlo: el mosaico (tiling) que reparte…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "I Can't Take My iPhone Duo to the Beach",
+      "url": "https://www.youtube.com/shorts/b_I2eJOHfrs",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-01T14:03:59.000Z",
+      "excerpt": "I took my iPhone Duo to the gym with no case and almost dropped it. After all the teardowns, I don't want to take it to the sand or the beach, which is literally where I spend most of my time in Hawaii, so this phone will have to stay home. Those hinge mechanisms are super sensitive, and you don't …",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+      "url": "https://www.youtube.com/watch?v=sMkeP2FQWbc",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-01T14:00:21.000Z",
+      "excerpt": "AI agents can write SQL and build dashboards, but they still need reliable business context. George Fraser argues that data teams should provide it through the data warehouse and dbt models they already maintain. He explains the limits of connecting agents directly to scattered systems, introduces …",
+      "topics": [
+        "context-engineering"
+      ],
+      "terms": [
+        "contexto de negocio",
+        "dbt"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Caveling-2-Mini: Half the Inkling Thinking, Twice as Fast",
+      "url": "https://www.youtube.com/watch?v=awkIEc8nmNs",
+      "source": "sam-witteveen",
+      "publishedAt": "2026-12-01T14:00:10.000Z",
+      "excerpt": "In this video I look at Caveling-2-Mini and Fine Tune of Inkling 2 Mini which aims to give it the same intelligence for less thinking HF: https://huggingface.co/caveman-so/caveling-2-mini GGUF: https://huggingface.co/caveman-so/caveling-2-mini-GGUF Blog: https://caveman.so/news/introducing-caveling…",
+      "topics": [
+        "reasoning-models",
+        "fine-tuning"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Platzi te regala 24 cursos para cerrar el año aprendiendo",
+      "url": "https://www.youtube.com/shorts/q8qTzHqPvpw",
+      "source": "platzi",
+      "publishedAt": "2026-12-01T13:35:46.000Z",
+      "excerpt": "👉 Platzi es la escuela de tecnología online más grande de habla hispana. Con tu suscripción tienes acceso a cursos en diferentes áreas de aprendizaje: Desarrollo e ingeniería Inteligencia artificial Data Science Diseño y UX Marketing Negocios y emprendimiento Producción audiovisual Liderazgo y man…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Dropping 50M parameters from GLiNER that we never use",
+      "url": "https://www.youtube.com/shorts/XXV0VNwiNQw",
+      "source": "james-briggs",
+      "publishedAt": "2026-12-01T12:30:19.000Z",
+      "excerpt": "GLiNER2.5 Decide has 486M parameters and three heads: classify, find spans, count. A decision model only needs the classifier, so cutting the other two leaves 436M. Full video: https://youtu.be/YNal-nlQ5F8 Article: https://www.jamesbriggs.io/beating-jev-with-oss 🐑 Try Spacesheep, 3 months pro on u…",
+      "topics": [
+        "decision-models"
+      ],
+      "terms": [],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-01T12:13:00.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-01T00:04:32.000Z",
+      "excerpt": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tag…",
+      "topics": [],
+      "terms": [
+        "datasette"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-30T23:00:42.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "algoritmos cuanticos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-30T22:27:19.000Z",
+      "excerpt": "",
+      "topics": [
+        "llama"
+      ],
+      "terms": [
+        "cifrado homomorfico"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-30T21:27:13.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-30T18:11:45.000Z",
+      "excerpt": "",
+      "topics": [
+        "semantic-search",
+        "llm"
+      ],
+      "terms": [],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    },
+    {
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-11-30T12:56:40.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-02T10:15:14.007Z"
+    }
+  ]
+}
