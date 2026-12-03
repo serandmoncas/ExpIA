@@ -138,7 +138,13 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   const log = deps.log ?? (() => {})
   const catalog = loadCatalog(deps.contentDir)
   const week = toDay(deps.now)
-  const archive = deps.archiveDir ? readArchive(deps.archiveDir) : []
+  // Una corrida manual y el cron del mismo viernes darían la misma semana: la segunda reescribiría
+  // el informe ya publicado (y sus propuestas new-node). Para rehacerlo, borra el MDX primero.
+  if (catalog.reports.some((r) => r.week === week)) {
+    log(`La semana ${week} ya tiene informe; no se vuelve a generar.`)
+    return { week, hasChanges: false, changed: [], discarded: [], failures: [], prBody: '' }
+  }
+  const archive =deps.archiveDir ? readArchive(deps.archiveDir) : []
   const useArchive = archive.some((i) => inWindow(i, deps.now, 7))
 
   let items: RawItem[]
