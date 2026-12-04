@@ -1,0 +1,330 @@
+---
+week: '2026-12-04'
+from: '2026-11-27'
+sourcesChecked: 53
+items:
+  - title: Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM
+    url: https://www.youtube.com/watch?v=hUCn9ZnXujQ
+    source: ai-engineer
+    publishedAt: '2026-12-03'
+    topics:
+      - harness-engineering
+      - agents
+      - context-engineering
+    relevance: high
+    summary: 'Tejas Kumar (IBM) construye paso a paso un agente de programación desde un bucle vacío: permisos, presupuestos de uso, manejo de contexto y fases de tarea. Es la mejor forma de entender qué hay dentro de un harness.'
+  - title: 'Pi: el agente de programación más minimalista, por dentro'
+    url: https://www.youtube.com/watch?v=88RZNOwb_w4
+    source: carlos-azaustre
+    publishedAt: '2026-12-03'
+    topics:
+      - harness-engineering
+      - context-engineering
+      - agents
+    relevance: high
+    summary: Carlos Azaustre explica por dentro Pi, un agente de terminal con solo cuatro herramientas que arranca con unos 1.400 tokens y compacta el contexto. Es un ejemplo claro de diseño minimalista de harness, en español.
+  - title: 'LangChain Academy New Course: Improving Agents with Evals'
+    url: https://www.youtube.com/watch?v=vajWLt7JWyc
+    source: langchain-oficial
+    publishedAt: '2026-12-03'
+    topics:
+      - evals
+      - agents
+    relevance: high
+    summary: Nuevo curso de LangChain Academy para mejorar agentes con evals. Aborda que la misma entrada puede dar resultados distintos y que un agente puede acertar tras una secuencia de herramientas defectuosa.
+  - title: 'Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt'
+    url: https://www.youtube.com/watch?v=fJ9ikum0zaA
+    source: latent-space
+    publishedAt: '2026-12-04'
+    topics:
+      - evals
+      - llm
+    relevance: medium
+    summary: Artificial Analysis rehízo su índice con cuatro áreas de igual peso. El 60% de las evaluaciones usa ahora conjuntos privados. Ayuda a interpretar los rankings de modelos con más criterio.
+  - title: Closing the Agentic Loop — Kent C. Dodds
+    url: https://www.youtube.com/watch?v=Zo4hSRXD1Ww
+    source: ai-engineer
+    publishedAt: '2026-12-02'
+    topics:
+      - agents
+      - context-engineering
+      - claude-code
+    relevance: high
+    summary: Kent C. Dodds muestra cómo gestiona un código de 1,5 millones de líneas con agentes. Usa un mapa de primitivas, registros de decisiones, un AGENTS.md corto y comprobaciones deterministas antes de publicar.
+  - title: 'Sandboxes 101: Give your coding agent a place to run'
+    url: https://www.youtube.com/watch?v=rYzMXu1e3SE
+    source: vercel-oficial
+    publishedAt: '2026-12-03'
+    topics:
+      - agents
+      - harness-engineering
+      - guardrails
+    relevance: medium
+    summary: 'Vercel explica cómo dar a un agente de programación un sandbox aislado: control del tráfico de salida, gestión de credenciales y persistencia entre tareas. Clave para ejecutar código generado sin riesgo.'
+  - title: Context Retrieval and Memory for Agents
+    url: https://www.youtube.com/watch?v=lpfenT47boI
+    source: langchain-oficial
+    publishedAt: '2026-12-01'
+    topics:
+      - rag
+      - context-engineering
+      - agents
+    relevance: medium
+    summary: LangChain repasa las tres formas en que falla la recuperación de contexto en agentes y propone una solución para cada una. Conecta RAG con la memoria de agentes.
+  - title: Google Cut Agent Tokens by 80%. Are Your Skill Files Too Long?
+    url: https://www.youtube.com/shorts/ylTCUPT2Vdw
+    source: developers-digest
+    publishedAt: '2026-12-02'
+    topics:
+      - agent-skills
+      - context-engineering
+    relevance: medium
+    summary: 'Google y Purdue presentan EfficientSkill: primero aprenden una skill sin límites y luego la recortan, conservando solo los cortes que mantienen la precisión. Logran reducir hasta un 80% los tokens de salida.'
+  - title: Introducing mid-conversation instructions in the Gemini API
+    url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+    source: google-ai-blog
+    publishedAt: '2026-12-03'
+    topics:
+      - gemini
+      - context-engineering
+      - prompting
+    relevance: medium
+    summary: La API de Gemini permite actualizar las instrucciones de sistema y las herramientas en mitad de la conversación sin perder la caché del prompt. Da más control del contexto en agentes largos.
+  - title: Your AI Chatbot Needs a Bouncer
+    url: https://www.youtube.com/watch?v=vRv4k2y_XAY
+    source: dan-vega
+    publishedAt: '2026-12-03'
+    topics:
+      - decision-models
+      - guardrails
+    relevance: medium
+    summary: Dan Vega usa un modelo de decisión, con una pregunta de sí o no y un umbral, para bloquear preguntas fuera de tema antes de que lleguen al chat. Compara seis enfoques.
+  - title: '[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?'
+    url: https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/
+    source: latent-space
+    publishedAt: '2026-12-02'
+    topics:
+      - llm
+      - mixture-of-experts
+    relevance: medium
+    summary: Amazon publica Ergo, un modelo MoE de pesos abiertos con 1,1 billones de parámetros (55.000 millones activos) orientado a programar. Se posiciona como el líder abierto de EE. UU.
+  - title: 'Welcome Qwen 4: Cutting-edge intelligence on-device'
+    url: https://huggingface.co/blog/qwen4
+    source: hugging-face
+    publishedAt: '2026-12-04'
+    topics:
+      - llm
+      - hugging-face
+    relevance: medium
+    summary: Llega Qwen 4, con variantes pensadas para ejecutarse en el propio dispositivo. Refuerza la tendencia de modelos abiertos capaces de correr en local.
+  - title: OpenAI Just Turned MCP Servers Into Folders. Is Bash All Your Agent Needs?
+    url: https://www.youtube.com/shorts/EsDq09-uWUo
+    source: developers-digest
+    publishedAt: '2026-12-03'
+    topics:
+      - mcp
+      - agents
+    relevance: medium
+    summary: OpenAI publica mcpfs, que monta servidores MCP como carpetas locales para que los agentes usen herramientas y recursos con bash. Es una demo experimental, pero abre el debate sobre interfaces para agentes.
+  - title: How Many Agents Should My AI Product Have?
+    url: https://www.youtube.com/shorts/Nb6DDuzNnco
+    source: hamel-husain
+    publishedAt: '2026-12-02'
+    topics:
+      - multi-agent
+      - evals
+      - rag
+    relevance: medium
+    summary: Hamel Husain aconseja empezar con un solo agente, medir con evals y probar recuperación de información antes de añadir más agentes. Es un antídoto contra la complejidad prematura.
+proposals:
+  - type: status
+    target: harness-engineering
+    from: emerging
+    to: rising
+    reason: Varias fuentes independientes publicaron tutoriales, cursos y análisis sobre cómo diseñar harness de agentes. El término ya se usa como disciplina propia.
+    evidence:
+      - https://www.youtube.com/watch?v=hUCn9ZnXujQ
+      - https://www.youtube.com/watch?v=88RZNOwb_w4
+      - https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
+      - https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
+      - https://www.youtube.com/shorts/EoBi4486d24
+  - type: highlight
+    target: ai-engineer
+    reason: Construcción paso a paso de un harness de agente de programación, muy didáctica.
+    evidence:
+      - https://www.youtube.com/watch?v=hUCn9ZnXujQ
+  - type: highlight
+    target: carlos-azaustre
+    reason: Explicación en español de cómo funciona por dentro un agente minimalista y cómo gestiona el contexto.
+    evidence:
+      - https://www.youtube.com/watch?v=88RZNOwb_w4
+  - type: highlight
+    target: langchain-oficial
+    reason: Curso nuevo y gratuito para mejorar agentes con evaluaciones.
+    evidence:
+      - https://www.youtube.com/watch?v=vajWLt7JWyc
+  - type: highlight
+    target: hamel-husain
+    reason: Guía práctica para interpretar benchmarks y elegir modelo con criterio.
+    evidence:
+      - https://www.youtube.com/watch?v=U_lvjXwg19g
+history: 0
+generated:
+  by: radar-agent
+  model: claude-opus-5-5
+  at: '2026-12-04T21:25:30.343Z'
+trends:
+  - keys:
+      - node:harness-engineering
+    label: Ingeniería de harness para agentes
+    eje: arquitectura
+    kind: semana
+    summary: El rendimiento de un agente depende tanto del harness (herramientas, permisos, contexto, sandbox) como del modelo. Entenderlo es clave para construir agentes fiables y depurarlos.
+    evidence:
+      - https://www.youtube.com/watch?v=88RZNOwb_w4
+      - https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
+      - https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
+      - https://www.youtube.com/shorts/EoBi4486d24
+      - https://www.youtube.com/shorts/dqG3pICjNtk
+    creators: 3
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 5
+    learn:
+      node: harness-engineering
+      videos:
+        - url: https://www.youtube.com/watch?v=88RZNOwb_w4
+          source: carlos-azaustre
+        - url: https://www.youtube.com/shorts/dqG3pICjNtk
+          source: carlos-azaustre
+  - keys:
+      - node:evals
+    label: Evals para agentes y benchmarks fiables
+    eje: herramientas
+    kind: semana
+    summary: Los agentes no son deterministas y los benchmarks públicos pueden engañar. Medir con trazas reales, revisión humana y evals propias es lo que permite mejorar con datos y no por intuición.
+    evidence:
+      - https://www.youtube.com/watch?v=vajWLt7JWyc
+      - https://www.youtube.com/watch?v=fJ9ikum0zaA
+      - https://www.youtube.com/shorts/2WE0WgQC01Y
+      - https://openai.com/index/how-we-measure-alignment
+      - https://www.youtube.com/shorts/Y7uNjl9yZqc
+    creators: 7
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 22
+    learn:
+      node: evals
+      videos:
+        - url: https://www.youtube.com/watch?v=vajWLt7JWyc
+          source: langchain-oficial
+        - url: https://www.youtube.com/shorts/2WE0WgQC01Y
+          source: hamel-husain
+      path: construir-con-llms
+  - keys:
+      - node:context-engineering
+      - node:agent-skills
+    label: Contexto y skills para agentes
+    eje: arquitectura
+    kind: semana
+    summary: Dar a cada agente solo el contexto y las skills que necesita, a tiempo y en formato breve, reduce costos y errores. Es la base de agentes que trabajan bien en códigos y empresas grandes.
+    evidence:
+      - https://www.youtube.com/watch?v=Zo4hSRXD1Ww
+      - https://www.youtube.com/watch?v=OU0iA4Xo3Xw
+      - https://www.youtube.com/shorts/ylTCUPT2Vdw
+      - https://www.youtube.com/watch?v=lpfenT47boI
+      - https://www.youtube.com/watch?v=J33wzxZNrxY
+    creators: 10
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 16
+    learn:
+      node: context-engineering
+      videos:
+        - url: https://www.youtube.com/watch?v=Zo4hSRXD1Ww
+          source: ai-engineer
+        - url: https://www.youtube.com/watch?v=J33wzxZNrxY
+          source: codelytv
+      path: construir-un-agente
+  - keys:
+      - term:fabricas de software
+    label: Fábricas de software con agentes
+    eje: herramientas
+    kind: semana
+    summary: Empresas organizan el desarrollo para que agentes hagan la mayor parte del trabajo. Para quien programa, cambia el foco hacia especificar, verificar y decidir cuánta autonomía conceder.
+    evidence:
+      - https://www.youtube.com/watch?v=jPZh4DtKLOk
+      - https://www.youtube.com/watch?v=dx9WXeDSg7I
+      - https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/
+      - https://www.youtube.com/watch?v=IsWEWB-Ownk
+    creators: 4
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 7
+    learn:
+      videos:
+        - url: https://www.youtube.com/watch?v=jPZh4DtKLOk
+          source: fernando-herrera
+        - url: https://www.youtube.com/watch?v=dx9WXeDSg7I
+          source: peter-yang
+  - keys:
+      - term:criptografia post-cuantica
+    label: Criptografía post-cuántica acelerada por la IA
+    eje: novedades
+    kind: semana
+    summary: Hallazgos atribuidos a modelos de IA llevaron a la NSA y a los grandes laboratorios a pedir una migración urgente a criptografía post-cuántica. Afecta a cualquier sistema que cifre datos.
+    evidence:
+      - https://openai.com/index/joint-statement-post-quantum-cryptography
+      - https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/
+      - https://www.youtube.com/watch?v=GXpm9qKXmRs
+      - https://www.youtube.com/watch?v=rQktQuQajV0
+      - https://simonwillison.net/2026/Dec/3/matthew-prince/
+    creators: 5
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 9
+    learn:
+      videos:
+        - url: https://www.youtube.com/watch?v=GXpm9qKXmRs
+          source: midudev
+        - url: https://www.youtube.com/watch?v=rQktQuQajV0
+          source: two-minute-papers
+---
+
+## Resumen de la semana
+
+La semana estuvo dominada por la **ingeniería alrededor del modelo**. Se multiplicaron las charlas y tutoriales sobre *harness* de agentes: cómo pasar de un bucle vacío a un agente de programación, el minimalismo de Pi y la configuración de entornos aislados (sandbox) para ejecutar código de forma segura. Junto a esto, el *context engineering* y las *skills* siguen madurando. Hay trabajos que recortan tokens acortando las skills y casos que muestran cómo dar memoria y recuperación de contexto a los agentes.
+
+Las **evals** también ganaron peso. LangChain lanzó un curso para mejorar agentes con evaluaciones y Artificial Analysis reconstruyó su índice con conjuntos de prueba privados. Hamel Husain insistió en la revisión humana y en el acceso a trazas reales. En paralelo, toma forma la idea de **fábricas de software**: equipos que entregan buena parte del ciclo de desarrollo a agentes, con debate sobre cuánta automatización es razonable.
+
+En noticias, la industria emitió un llamado urgente a migrar a **criptografía post-cuántica**, a raíz de hallazgos atribuidos a modelos de IA. Hubo además lanzamientos de modelos abiertos (Amazon Ergo, Qwen 4, MiniMax-M4) y la API de Gemini ahora permite cambiar instrucciones y herramientas en mitad de una conversación.
