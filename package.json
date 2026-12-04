@@ -9,7 +9,9 @@
     "lint": "eslint",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "radar": "tsx scripts/radar/run.ts"
+    "radar": "tsx scripts/radar/run.ts",
+    "radar:sample": "tsx scripts/radar/eval-sample.ts",
+    "radar:eval": "tsx scripts/radar/eval.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.135.0",

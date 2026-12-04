@@ -71,3 +71,49 @@ describe('workflow diario del radar', () => {
     expect(vercel.git.deploymentEnabled['datos/radar']).toBe(false)
   })
 })
+
+describe('workflow de la eval del juez', () => {
+  type EvalStep = Step & { env?: Record<string, string>; uses?: string }
+  const wf = load(fs.readFileSync('.github/workflows/radar-eval.yml', 'utf8')) as {
+    on: { pull_request: { paths: string[] }; workflow_dispatch: unknown }
+    jobs: Record<string, { steps: EvalStep[] }>
+  }
+  const evalSteps = Object.values(wf.jobs)[0].steps
+
+  it('corre solo cuando cambian el juez, el pipeline, la validación o los datos de la eval, y a mano', () => {
+    expect([...wf.on.pull_request.paths].sort()).toEqual(['evals/radar/**', 'scripts/radar/judge.ts', 'scripts/radar/pipeline.ts', 'scripts/radar/validate.ts'])
+    expect('workflow_dispatch' in wf.on).toBe(true)
+  })
+
+  it('ejecuta npm run radar:eval con la llave de Anthropic', () => {
+    const step = evalSteps.find((s) => s.run === 'npm run radar:eval')!
+    expect(step).toBeTruthy()
+    expect(step.env?.ANTHROPIC_API_KEY).toBe('${{ secrets.ANTHROPIC_API_KEY }}')
+  })
+
+  it('no empuja ramas ni fuerza nada', () => {
+    for (const s of evalSteps) {
+      expect(s.run ?? '').not.toMatch(/git push|--force/)
+    }
+  })
+})
+
+describe('workflow semanal: guardar la corrida del juez', () => {
+  it('después de ejecutar el radar guarda judge-runs en datos/radar con rebase antes del push', () => {
+    const all = steps as (Step & { if?: string; 'working-directory'?: string })[]
+    const run = all.findIndex((s) => s.name === 'Ejecutar el radar')
+    const save = all.findIndex((s) => s.name === 'Guardar la corrida del juez')
+    expect(save).toBeGreaterThan(run)
+    const step = all[save]
+    expect(step.if).toContain("steps.rama.outputs.existe == 'true'")
+    expect(step['working-directory']).toBe('.radar-datos')
+    const body = step.run ?? ''
+    expect(body).toContain('git pull --rebase origin datos/radar')
+    expect(body.indexOf('git pull --rebase origin datos/radar')).toBeLessThan(body.indexOf('git push origin HEAD:datos/radar'))
+  })
+
+  it('un fallo al guardar la corrida no impide abrir el PR semanal', () => {
+    const step = (steps as (Step & { 'continue-on-error'?: boolean })[]).find((s) => s.name === 'Guardar la corrida del juez')!
+    expect(step['continue-on-error']).toBe(true)
+  })
+})

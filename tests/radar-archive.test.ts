@@ -84,3 +84,15 @@ describe('fallos de fuentes en el archivo', () => {
     expect(readFailures(dir, '2026-10-21')).toEqual([])
   })
 })
+
+describe('writeJudgeRun', () => {
+  it('escribe judge-runs/<semana>.json con semana, modelo, fecha, entrada y salida', async () => {
+    const { writeJudgeRun } = await import('@/scripts/radar/archive')
+    const { EMPTY_JUDGEMENT } = await import('@/scripts/radar/judge')
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'judge-run-'))
+    const input = { items: [], nodes: [], people: [], categories: [], candidates: [], paths: [] }
+    const file = writeJudgeRun(dir, '2026-12-04', { model: 'claude-opus-5-5', at: '2026-12-04T13:00:00.000Z', input, output: EMPTY_JUDGEMENT })
+    expect(file).toBe(path.join(dir, 'judge-runs', '2026-12-04.json'))
+    expect(JSON.parse(fs.readFileSync(file, 'utf8'))).toEqual({ week: '2026-12-04', model: 'claude-opus-5-5', at: '2026-12-04T13:00:00.000Z', input, output: EMPTY_JUDGEMENT })
+  })
+})

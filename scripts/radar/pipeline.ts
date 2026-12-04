@@ -6,7 +6,7 @@ import { formatWeek } from '@/lib/radar'
 import { collectItems, normalizeUrl, seenUrls, type RawItem } from './collect'
 import { buildRequests, fetchAll, type FetchFn } from './fetch-sources'
 import { resolveMissingFeeds } from './resolve-feeds'
-import { judge, EMPTY_JUDGEMENT, MODEL, type JudgeClient, type JudgeInput } from './judge'
+import { judge, EMPTY_JUDGEMENT, MODEL, type JudgeClient, type JudgeInput, type Judgement } from './judge'
 import { validateJudgement } from './validate'
 import { applyProposals, writeReport, type Proposals } from './apply'
 import { readArchive, readFailures, type ArchivedItem } from './archive'
@@ -38,6 +38,8 @@ export interface RadarResult {
   discarded: string[]
   failures: string[]
   prBody: string
+  /** Entrada exacta y salida cruda del juez (antes de validar); solo si se lo llamó */
+  judgeRun?: { input: JudgeInput; output: Judgement }
 }
 
 export async function collectWeek(catalog: Catalog, deps: Pick<RadarDeps, 'now' | 'fetch' | 'githubToken'>) {
@@ -181,7 +183,9 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   }
 
   const called = items.length > 0 || candidates.length > 0
-  const judgement = called ? await judge(deps.client, buildJudgeInput(catalog, items, candidates)) : EMPTY_JUDGEMENT
+  const judgeInput = buildJudgeInput(catalog, items, candidates)
+  const judgement = called ? await judge(deps.client, judgeInput) : EMPTY_JUDGEMENT
+  const judgeRun = called ? { input: judgeInput, output: judgement } : undefined
   const validated = validateJudgement(judgement, {
     items,
     nodes: catalog.nodes,
@@ -198,7 +202,7 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   const proposalCount = proposals.statusChanges.length + proposals.newNodes.length + proposals.highlights.length + proposals.feeds.length
   const trendCount = validated.trends.length + continuing.length + cooled.length
   if (validated.items.length === 0 && proposalCount === 0 && trendCount === 0) {
-    return { week, hasChanges: false, changed: [], discarded: validated.discarded, failures, prBody: '' }
+    return { week, hasChanges: false, changed: [], discarded: validated.discarded, failures, prBody: '', judgeRun }
   }
 
   const { changed, skipped, applied } = deps.write
@@ -221,5 +225,5 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   const summary = validated.summary || 'Sin novedades destacadas esta semana.'
   if (deps.write) changed.push(writeReport(deps.contentDir, compactReport(report), summary))
   const discarded = [...validated.discarded, ...skipped]
-  return { week, hasChanges: true, report, changed, discarded, failures, prBody: renderPrBody({ report, summary, discarded, failures }) }
+  return { week, hasChanges: true, report, changed, discarded, failures, prBody: renderPrBody({ report, summary, discarded, failures }), judgeRun }
 }

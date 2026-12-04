@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import type { Eje } from '@/lib/content/enums'
 import type { Report } from '@/lib/content/types'
+import type { Judgement, JudgeInput } from './judge'
 import { normalizeUrl, type RawItem } from './collect'
 
 export interface ArchivedItem extends RawItem {
@@ -108,4 +109,15 @@ export function readFailures(dir: string, sinceDay: string): string[] {
     if (data.day >= sinceDay) data.failures.forEach((x) => out.add(x))
   }
   return [...out]
+}
+
+export interface JudgeRunFile { week: string; model: string; at: string; input: JudgeInput; output: Judgement }
+
+/** Guarda la entrada y la salida cruda del juez de una semana: base para volver a juzgar y crecer el golden set. */
+export function writeJudgeRun(dir: string, week: string, run: Omit<JudgeRunFile, 'week'>): string {
+  const file = path.join(dir, 'judge-runs', `${week}.json`)
+  fs.mkdirSync(path.dirname(file), { recursive: true })
+  const data: JudgeRunFile = { week, ...run }
+  fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n')
+  return file
 }
