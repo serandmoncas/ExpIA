@@ -1,0 +1,590 @@
+{
+  "day": "2026-12-06",
+  "items": [
+    {
+      "title": "I'm Actually Reviewing the Code Like a Human",
+      "url": "https://www.youtube.com/shorts/ki-t5tOefBY",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-06T18:03:03.000Z",
+      "excerpt": "Do you still read every line your AI writes? I caught myself doing it. Lauren Tan posted that she now considers adversarial AI code reviews mostly a waste of tokens. 90 minutes later my agents sent a PR that plays one whole match online, and I still opened the code. Download SayRay on the App Store…",
+      "topics": [
+        "claude-code",
+        "agents"
+      ],
+      "terms": [
+        "revision de codigo con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Google acaba de Cambiar TODO en Antigravity: Y esto puedes hacer 🔥",
+      "url": "https://www.youtube.com/watch?v=pny0yyn_VWI",
+      "source": "alejavi-rivera",
+      "publishedAt": "2026-12-06T18:00:09.000Z",
+      "excerpt": "Google lo ha vuelto a hacer, acaba de re-construir Antigravity: Ahora es más simple de usar y más capaz para cualquier tipo de tarea. Unifica tu creación de contenido con los últimos modelos con OpenArt: https://openart.ai/home?utm_source=youtube&utm_medium=influencer&utm_campaign=infl-youtube--na-…",
+      "topics": [],
+      "terms": [
+        "antigravity"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "source": "latent-space",
+      "publishedAt": "2026-12-06T17:19:47.000Z",
+      "excerpt": "Explore the 2026 Paper Index → https://lspapers.netlify.app/ We asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models, which lets a model write code to search through its own input. Rehaan picked a paper that asks how …",
+      "topics": [],
+      "terms": [
+        "modelos de lenguaje recursivos",
+        "articulos de investigacion"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Por qué otro modelo debería revisar tu código",
+      "url": "https://www.youtube.com/shorts/qjpgjwn7MEU",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-06T17:02:25.000Z",
+      "excerpt": "Dos modelos pueden coincidir y equivocarse: corré las pruebas. Video completo en el canal. #IA #Shorts #Programación #AgentesDeIA #ModelosAbiertos",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "revision de codigo con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Temporal In System Design Interviews",
+      "url": "https://www.youtube.com/watch?v=xKgx4XykUp0",
+      "source": "hello-interview",
+      "publishedAt": "2026-12-06T17:01:56.000Z",
+      "excerpt": "📘 Full article: https://www.hellointerview.com/youtube/temporal What happens when your service crashes halfway through processing an order? We walk through how Temporal recovers with replay, retries activities safely, and handles long waits with Signals and durable timers. Along the way, we cover …",
+      "topics": [],
+      "terms": [
+        "temporal",
+        "diseno de sistemas"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "I Made a Game in One Night. Now It Needs Heroes",
+      "url": "https://www.youtube.com/watch?v=WlB73HUhtW8",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-06T16:33:40.000Z",
+      "excerpt": "I made a game in one night, live on stream, and chat played it. It works. But every character is a plain blob. Now it needs heroes. There's $25,000 for first place in OpenGame's game jam, and I'm going for it. Entries close Dec 18. Today we design the characters, try turning a sketch into 3D with T…",
+      "topics": [
+        "diffusion-models"
+      ],
+      "terms": [
+        "game jam"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "¿Tu navegador está protegido con criptografía post-cuántica?",
+      "url": "https://www.youtube.com/shorts/zNA_HjLwVJc",
+      "source": "daniel-avila",
+      "publishedAt": "2026-12-06T16:33:33.000Z",
+      "excerpt": "Verifica si tu navegador y las páginas que visitas están protegidas con criptografía post-cuántica. En el video te muestro la herramienta de Cloudflare Radar que revisa tu navegador y cualquier web en segundos. Comenta TEST y te mando el enlace para hacer el chequeo. #Shorts",
+      "topics": [],
+      "terms": [
+        "criptografia post-cuantica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "asistente de investigacion matematica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "HomeView's First Boot Sounds Like Mac OS X",
+      "url": "https://www.youtube.com/shorts/6waUUddSFjI",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-06T16:02:53.000Z",
+      "excerpt": "Apple HomeView's first boot sounds like the Mac OS X startup chime. I just turned on my HomeView for the first time. Did you guys hear that? It kind of sounds like the Mac OS chime sound, like when you first turn it on, that little bong. You can barely hear it. It's really low, but it's really nice…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "How a bug created energy out of nowhere",
+      "url": "https://www.youtube.com/shorts/OFM0tvODCQQ",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-06T16:00:31.000Z",
+      "excerpt": "If any part of your app can change a battery's stored energy, one bug can break the laws of physics. Encapsulation puts that state behind rules that always hold. Full video: https://youtu.be/RwSXwlyuIpI",
+      "topics": [],
+      "terms": [
+        "encapsulamiento"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Did AI Just Break Your App? Stop Guessing",
+      "url": "https://www.youtube.com/shorts/KuM7PRRFqvU",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-06T15:00:17.000Z",
+      "excerpt": "How to know an AI change didn't break your live app: end-to-end tests by your coding agent with screenshots, plus automated tests as GitHub CI checks. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI coding courses, …",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "pruebas end-to-end",
+        "integracion continua"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Your AI Agents Are Team Members (The Secret Factory)",
+      "url": "https://www.youtube.com/shorts/WByzM3x2Jpw",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-06T15:00:06.000Z",
+      "excerpt": "A software factory turns AI coding agents into team members: log a GitHub issue, add a label, and an agent in the swarm picks it up. Shown in CodeDen. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI coding courses, …",
+      "topics": [
+        "agents",
+        "multi-agent"
+      ],
+      "terms": [
+        "fabricas de software"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T14:46:23.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "ingresos publicitarios"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Should I Vibe Code My Own Notion?",
+      "url": "https://www.youtube.com/shorts/vZXqBFMYtoE",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-06T14:02:48.000Z",
+      "excerpt": "Should you vibe code your own Notion to save money? I thought about it. Notion already has uptime forever, backups and security, all the stuff I just don't want to do and maintain across all my different servers. I call it the vibe code fallacy. You have the confidence to code a lot, then you can't…",
+      "topics": [],
+      "terms": [
+        "vibe coding"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Así usan la IA los ingenieros de Google y SpaceX",
+      "url": "https://www.youtube.com/watch?v=opk0AIBjRmk",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-12-06T14:00:39.000Z",
+      "excerpt": "👉 Internxt: 87% de descuento y última oportunidad de conseguir 5 TB en el plan Ultimate de por vida (publi) : https://internxt.com/es/xavier Cuando acabe la oferta, el plan Ultimate bajará a 3 TB. Si lo coges ahora, te quedas los 5 TB para siempre. --- 👉 Descarga GRATIS la guía de Claude: https:/…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "uso de ia en empresas"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+      "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-06T14:00:30.000Z",
+      "excerpt": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compact…",
+      "topics": [
+        "agents",
+        "llm"
+      ],
+      "terms": [
+        "ingenieria de inferencia",
+        "cache de prefijos"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
+      "url": "https://www.youtube.com/watch?v=LD0UjRTQSEk",
+      "source": "peter-yang",
+      "publishedAt": "2026-12-06T14:00:25.000Z",
+      "excerpt": "Copy my best AI workflows to save time and automate busywork: https://www.behindthecraft.com/?utm_source=youtube&utm_medium=podcast Get 3 months of Granola (AI meeting notes) for free: https://granola.ai/peter Jacob is the founder of Spawn, arguably one of the most AI-pilled companies in the world …",
+      "topics": [],
+      "terms": [
+        "empresa basada en ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Unlimited SVG - OCR Learns to Draw",
+      "url": "https://www.youtube.com/watch?v=Fz2aDazr-B4",
+      "source": "sam-witteveen",
+      "publishedAt": "2026-12-06T14:00:13.000Z",
+      "excerpt": "Baidu’s Unlimited SVG turns images into editable SVG code. An OCR model built on DeepSeek OCR, tested on CAD drawings, floor plans and photos. Unlimited SVG (Hugging Face): https://huggingface.co/baidu/Unlimited-SVG Code (GitHub): https://github.com/baidu/Unlimited-SVG Blog: https://unlimited-svg.g…",
+      "topics": [
+        "multimodal-models"
+      ],
+      "terms": [
+        "svg",
+        "ocr"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Gentle Shell ya tiene app de escritorio: nativa, gratis y open source",
+      "url": "https://www.youtube.com/watch?v=-N9_k4_57uk",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-06T13:39:19.000Z",
+      "excerpt": "Gentle Shell ya tiene app de escritorio: nativa, hecha en Rust con GPUI, para macOS, Windows y Linux. Gratis y open source. Descarga: https://github.com/Gentleman-Programming/gentle-shell-gpui/releases/tag/v0.1.31 Código: https://github.com/Gentleman-Programming/gentle-shell-gpui 0:00 Intro 0:12 Co…",
+      "topics": [],
+      "terms": [
+        "terminal",
+        "codigo abierto"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "interfaces de usuario para llm"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "DevTalles 283 - Low Sun - Desarrollando un video juego",
+      "url": "https://www.youtube.com/watch?v=mQA2AEJnB8w",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-06T13:00:37.000Z",
+      "excerpt": "# 283 · Low Sun — Así hice mi videojuego Después de 8 meses trabajando todos los días, Low Sun ya está en Steam. En este episodio les cuento cómo un web developer terminó haciendo un juego táctico por turnos inspirado en Advance Wars, Front Mission y Final Fantasy Tactics: el stack (TypeScript, Thr…",
+      "topics": [],
+      "terms": [
+        "desarrollo de videojuegos"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Did AI Just Break Encryption?",
+      "url": "https://www.youtube.com/watch?v=Jsn7FQYnPzo",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-06T11:59:54.000Z",
+      "excerpt": "Did AI just break encryption? Short answer: no, not yet. But in under two weeks a top complexity theorist said AI labs were sitting on cryptography \"bombshells\", the NSA and CISA told everyone to move to post-quantum crypto, and Anthropic and OpenAI said their researchers found real weaknesses in s…",
+      "topics": [],
+      "terms": [
+        "criptografia post-cuantica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T07:53:47.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "fallo de seguridad"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "criptografia post-cuantica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "excerpt": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "topics": [],
+      "terms": [
+        "modelos de lenguaje recursivos",
+        "articulos de investigacion"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "github-ai",
+      "publishedAt": "2026-12-06T05:12:35.000Z",
+      "excerpt": "Game-Anything: Play Games. Learn Anything (★ 465)",
+      "topics": [],
+      "terms": [
+        "videojuegos con ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
+      "url": "https://www.youtube.com/watch?v=ijF-QqQzsZM",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-06T03:09:11.000Z",
+      "excerpt": "Live from the Hilton Sydney, join the Day 2 keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 2: Tuesday, December 8, 2026 Keynote programme: 9:00–11:00 AM Sydney (AEDT / UTC+11) US start: Monday, December 7 at 1:00 PM Pacific / 4:00 PM Central / …",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "conferencia de ingenieria de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "excerpt": "",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "memoria de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts…",
+      "topics": [
+        "agents",
+        "llm"
+      ],
+      "terms": [
+        "sqlite",
+        "analisis de datos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "excerpt": "",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "robotica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-05T23:12:52.000Z",
+      "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "datasette",
+        "sqlite"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "I Almost Dropped My iPhone Duo on Launch Day",
+      "url": "https://www.youtube.com/shorts/V1FFZefRqFE",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-05T22:02:44.000Z",
+      "excerpt": "I said the iPhone Duo's glossy front screen was going to hit the gym floor. Then I almost dropped the brand-new Duo on my own desk, live. Download SayRay on the App Store: https://rfer.me/sayray",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
+      "url": "https://www.youtube.com/watch?v=foA3Iio0Uzs",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-05T21:06:21.000Z",
+      "excerpt": "Live from the Hilton Sydney, join the opening keynotes of AI Engineer Sydney 2026, presented by Web Directions in partnership with AI Engineer. Day 1: Monday, December 7, 2026 Keynote programme: 9:30–11:30 AM Sydney (AEDT / UTC+11) US start: Sunday, December 6 at 1:30 PM Pacific / 4:30 PM Central /…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "conferencia de ingenieria de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "¿Quién responde a las 3 a.m.?",
+      "url": "https://www.youtube.com/shorts/ewDpuFl82Ug",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-05T21:05:54.000Z",
+      "excerpt": "Si a las 3 de la mañana la producción está en llamas, en una fábrica sin humanos, ¿quién responde? Episodio completo: https://youtu.be/jPZh4DtKLOk #devtalles #ia #programacion #softwarefactory",
+      "topics": [],
+      "terms": [
+        "fabricas de software"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-05T20:59:58.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "criptografia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+      "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-05T20:00:06.000Z",
+      "excerpt": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose trac…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "patrones de agentes",
+        "orquestacion"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Your prompts should feel delusional",
+      "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
+      "source": "theo-t3gg",
+      "publishedAt": "2026-12-05T19:50:15.000Z",
+      "excerpt": "You have to start asking your agents to do things that feel impossible, because agents are getting that much better. Let's talk about it Thank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith SOURCES: https://x.com/poteto/status/2126754224843473374 Want to sponsor a …",
+      "topics": [
+        "agents",
+        "prompting"
+      ],
+      "terms": [
+        "agentes de ia"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-05T19:30:07.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "sistemas operativos moviles"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
+      "excerpt": "",
+      "topics": [
+        "mistral"
+      ],
+      "terms": [
+        "agente de codigo"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-05T13:19:55.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "eslint",
+        "rust"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-05T04:34:53.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "criptografia post-cuantica",
+        "git"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-06T19:55:55.949Z"
+    }
+  ]
+}
