@@ -1,0 +1,1124 @@
+{
+  "day": "2026-12-08",
+  "items": [
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land …",
+      "topics": [
+        "llm",
+        "openai-api"
+      ],
+      "terms": [
+        "datasette"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+      "url": "https://www.youtube.com/watch?v=-K91f75tYjU",
+      "source": "cole-medin",
+      "publishedAt": "2026-12-07T23:43:04.000Z",
+      "excerpt": "With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works! ~~~~~~~~~~~~~~~~~~~~~…",
+      "topics": [
+        "claude-code",
+        "harness-engineering"
+      ],
+      "terms": [
+        "auditoria de harness"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "source": "latent-space",
+      "publishedAt": "2026-12-07T22:57:31.000Z",
+      "excerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti, 1:19:44 A single batch can contain five million identical tablets. For a personalized cell therapy, the entire batch is for one patient. How do you get the economics of mass production when the batch size stays at one? We …",
+      "topics": [],
+      "terms": [
+        "terapia celular personalizada"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-07T22:44:03.000Z",
+      "excerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "topics": [],
+      "terms": [
+        "terapia celular personalizada"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "I Played My AI Song on Apple HomeView",
+      "url": "https://www.youtube.com/shorts/7jcXaPTAH74",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-07T22:02:44.000Z",
+      "excerpt": "I played my own AI song on Apple HomeView and turned it up. Let's see how the audio is. Can I turn up the music? By the way, this is all an AI song. So right now, it was basically playing a song from Suno. And that's a song that basically I was like singing into. HomeView's speaker sits in the base…",
+      "topics": [],
+      "terms": [
+        "musica generada por ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Qwen 4: 3B Active Params, Runs Locally",
+      "url": "https://www.youtube.com/shorts/jTduqj3tpZY",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-07T22:00:31.000Z",
+      "excerpt": "Full 7-minute breakdown: https://youtu.be/b0dhC1gR0U4 Read the full breakdown: https://www.developersdigest.tech/blog/qwen4-35b-a3b-open-model-run-locally Alibaba released Qwen4-35B-A3B under Apache 2.0: 35B total parameters with only 3B active per token, native 1M token context, and text, image, a…",
+      "topics": [
+        "mixture-of-experts",
+        "llm"
+      ],
+      "terms": [
+        "qwen"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new …",
+      "topics": [],
+      "terms": [
+        "transcripcion en vivo",
+        "cohere transcribe"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Who Checks The Answer Key Of A Math Benchmark?",
+      "url": "https://www.youtube.com/shorts/v-5XHX4MkkE",
+      "source": "hamel-husain",
+      "publishedAt": "2026-12-07T21:30:47.000Z",
+      "excerpt": "Even an answer key written by experts needs checking. When a model keeps disagreeing with your labels, read those examples before you count them as failures. The label might be the thing that's wrong, and fixing it can change your scores more than any prompt tweak.",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "benchmarks de matematicas"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T21:20:42.000Z",
+      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Ku…",
+      "topics": [],
+      "terms": [
+        "sagemaker hyperpod"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "excerpt": "https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Regla número 1: ¿Es divertido?",
+      "url": "https://www.youtube.com/shorts/ntOZZlyXWIU",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-07T21:03:53.000Z",
+      "excerpt": "Antes de saltar de cabeza, prueba tu juego con un jugador: basta un prototipo, un MVP. Episodio completo: https://youtu.be/mQA2AEJnB8w #devtalles #gamedev #videojuegos #programacion",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "My Phone Folded in Half at YC",
+      "url": "https://www.youtube.com/shorts/T1EeZOJiAMY",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-07T20:06:27.000Z",
+      "excerpt": "I walked into YC's hackathon holding my iPhone Duo with two fingers. Hours later, the team building an app I use asked if their mobile app works on a Duo. The only person they know so far who has one is me. Recorded live at YC's Consumer Mobile Hackathon. Download SayRay on the App Store: https://r…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+      "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-07T20:00:11.000Z",
+      "excerpt": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses …",
+      "topics": [
+        "harness-engineering",
+        "agents"
+      ],
+      "terms": [
+        "consumo de tokens por tarea"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "XBOX Gatekeeping Nothing ⟡ Post-Quantum Panic ⟡ Laravel ported to Rust and Go ⌁ Syntax Weekly ⌁",
+      "url": "https://www.youtube.com/watch?v=1ov5RIXkg8A",
+      "source": "syntax",
+      "publishedAt": "2026-12-07T19:28:09.000Z",
+      "excerpt": "Wes, Scott, and CJ run through the week's biggest agentic engineering news: the new XBOX CLI, Laravel's new Rust and Go versions, and the industry-wide push to post-quantum cryptography after AI labs found weaknesses in some current encryption. Plus Amazon Ergo, a 1.1-trillion-parameter open-weight…",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "criptografia post-cuantica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "She's Just a Painting. I Need Her in My Game",
+      "url": "https://www.youtube.com/watch?v=1u_zUt600k8",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-07T19:18:32.000Z",
+      "excerpt": "My favorite character is just a painting. In my game she's still a gray capsule, and a painting can't walk, turn or run. Today I try to get her into the game. There's $25,000 for first place in OpenGame's game jam, and I'm going for it. Entries close Dec 18, so we have 11 days left. Today we try tu…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Fabric Fest - Powered by Microsoft",
+      "url": "https://www.youtube.com/watch?v=y1j-Uu7UqXY",
+      "source": "codigofacilito",
+      "publishedAt": "2026-12-07T18:57:08.000Z",
+      "excerpt": "Un evento virtual donde podrás aprender cómo las empresas líderes en IA están usando Microsoft Fabric para adoptar la IA más allá de los modelos y agentes, proporcionando un contexto confiable para toda la organización. Únete a sesiones dirigidas por expertos, demos en vivo y casos de uso reales qu…",
+      "topics": [],
+      "terms": [
+        "microsoft fabric"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-07T18:46:09.000Z",
+      "excerpt": "Six years ago, the HN comment https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathem…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How I Find AI Tools Before They Blow Up",
+      "url": "https://www.youtube.com/shorts/GjnXB1sKL9Y",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-07T18:03:17.000Z",
+      "excerpt": "I reached out to Factory to sponsor a live stream when a lot of people didn't really know about them. Before things get really blown up, it comes from talking to friends. I'm here in San Francisco, I go to a lot of different events, and stuff comes up in conversations. Factory was one of those. I r…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Design workflows with Framer MCP",
+      "url": "https://www.youtube.com/shorts/Uu4CRcl41RE",
+      "source": "tommy-geoco",
+      "publishedAt": "2026-12-07T18:00:50.000Z",
+      "excerpt": "Spending most of my time using the new MCP for @Framer to explore their shaders. What MCP workflows are you using?",
+      "topics": [
+        "mcp"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "I Rebuilt AI Attention to Understand How It Works",
+      "url": "https://www.youtube.com/watch?v=JDEKZ9RwrTM",
+      "source": "chris-hay",
+      "publishedAt": "2026-12-07T18:00:10.000Z",
+      "excerpt": "I built a small language model with attention but no transformer. Change one thing, where attention looks, and its prediction goes from \"park\" to \"cat\". In this video we play with attention, build it in four lines of Python, make it learn, take my model apart, then look inside GPT-2 to see how a re…",
+      "topics": [
+        "attention",
+        "transformer",
+        "gpt"
+      ],
+      "terms": [],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "curso de evaluacion de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How to Build a Coding Agent with LangSmith Managed Agents",
+      "url": "https://www.youtube.com/watch?v=iMHmJ11AUNA",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-07T17:59:00.000Z",
+      "excerpt": "Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the background purple, and a pe…",
+      "topics": [
+        "agents",
+        "langchain"
+      ],
+      "terms": [
+        "agente de programacion"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-07T17:37:36.000Z",
+      "excerpt": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the …",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Cómo conseguir experiencia sin trabajo",
+      "url": "https://www.youtube.com/shorts/-AXT_-bA4Ho",
+      "source": "mouredev",
+      "publishedAt": "2026-12-07T17:33:43.000Z",
+      "excerpt": "¿Practicar programación todos los días cuenta como experiencia en tu currículum? No. Practicar es lo que necesitas para aprender, pero no es experiencia. La experiencia se tiene que poder demostrar. Lo que sí cuenta como experiencia real: → Un proyecto tuyo que resuelva un problema real y que tenga…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Learn with LangChain Academy",
+      "url": "https://www.youtube.com/shorts/Cg0-Z08xt1I",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-07T17:26:04.000Z",
+      "excerpt": "LangChain Academy offers courses and certification programs for agent engineers, and this is a quick guide to finding the right one. The course library follows the agent development lifecycle. Courses on building agents use LangChain's open-source frameworks, including LangGraph and Deep Agents, an…",
+      "topics": [
+        "langchain",
+        "agents"
+      ],
+      "terms": [
+        "formacion en agentes"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "NotiWeb 26: ¿Rompieron RSA? Amazon Ergo, Cursor ahora es Grok Build y más - jonmircha",
+      "url": "https://www.youtube.com/watch?v=ulLFzBC5tgg",
+      "source": "jonmircha",
+      "publishedAt": "2026-12-07T17:11:06.000Z",
+      "excerpt": "¿Rompieron RSA? No. Un rumor viral se mezcló con cuatro papers teóricos de Anthropic sobre criptografía de retículos, y la NSA pidió migrar ya a criptografía post-cuántica. Además, Dario Amodei pide frenar la IA y Anthropic retrasa su siguiente modelo. También: Amazon Ergo, Gemini 4 Live, los Dots …",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "criptografia post-cuantica",
+        "amazon ergo"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T17:08:31.000Z",
+      "excerpt": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "cache multicapa",
+        "amazon elasticache"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Dive Radio: What Studios Still Get Paid For",
+      "url": "https://www.youtube.com/watch?v=0MHSXRH1lC8",
+      "source": "dive-club",
+      "publishedAt": "2026-12-07T17:06:59.000Z",
+      "excerpt": "New episodes live every week. Drop a comment or call in. The best takes make the show.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Dive Radio: What Studios Still Get Paid For",
+      "url": "https://www.youtube.com/watch?v=3XyxiPzzbTU",
+      "source": "tommy-geoco",
+      "publishedAt": "2026-12-07T17:06:58.000Z",
+      "excerpt": "New episodes live every week. Drop a comment or call in. The best takes make the show.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "El mismo modelo de IA rinde distinto según la herramienta",
+      "url": "https://www.youtube.com/shorts/7nWIt97ldoM",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-07T17:02:01.000Z",
+      "excerpt": "Probá el mismo encargo y cambiá un agente a la vez. Video completo en el canal. #IA #Shorts #Programación #AgentesDeIA #ModelosAbiertos",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "modelos abiertos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:54:18.000Z",
+      "excerpt": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+      "topics": [
+        "mcp",
+        "agents"
+      ],
+      "terms": [
+        "autenticacion de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:45:13.000Z",
+      "excerpt": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, c…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "linaje de datos"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Hugging Face lanzó un curso gratis sobre agentes de IA",
+      "url": "https://www.youtube.com/shorts/ibXTAkxABdg",
+      "source": "daniel-avila",
+      "publishedAt": "2026-12-07T16:30:13.000Z",
+      "excerpt": "Hugging Face lanzó un curso gratuito de context engineering para agentes de código con IA. En el video te muestro qué trae: MCP, skills, plugins de Claude Code y el agentic loop, en seis unidades. #Shorts",
+      "topics": [
+        "context-engineering",
+        "agent-skills",
+        "mcp"
+      ],
+      "terms": [
+        "curso gratuito"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:25:10.000Z",
+      "excerpt": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or …",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "aws quick"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:24:34.000Z",
+      "excerpt": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the righ…",
+      "topics": [
+        "mcp",
+        "agents"
+      ],
+      "terms": [
+        "aws quick"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:24:27.000Z",
+      "excerpt": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping kno…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "aws quick"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:22:10.000Z",
+      "excerpt": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding…",
+      "topics": [
+        "guardrails",
+        "agents"
+      ],
+      "terms": [
+        "seguridad de contenido"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:20:50.000Z",
+      "excerpt": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language p…",
+      "topics": [
+        "prompting",
+        "evals"
+      ],
+      "terms": [
+        "modelos de vision-lenguaje"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:20:15.000Z",
+      "excerpt": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the thre…",
+      "topics": [
+        "rag"
+      ],
+      "terms": [
+        "gobernanza de ia"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:19:03.000Z",
+      "excerpt": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "cache de prefijos"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:16:39.000Z",
+      "excerpt": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no…",
+      "topics": [
+        "mcp"
+      ],
+      "terms": [
+        "permisos de archivos"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:15:32.000Z",
+      "excerpt": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-mo…",
+      "topics": [
+        "agents",
+        "mcp"
+      ],
+      "terms": [
+        "aprendizaje por refuerzo"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:13:29.000Z",
+      "excerpt": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we ope…",
+      "topics": [
+        "agents",
+        "multi-agent"
+      ],
+      "terms": [
+        "sistema operativo agentico"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Foundation first: an agentic approach to foundation model development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:12:16.000Z",
+      "excerpt": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can'…",
+      "topics": [
+        "fine-tuning",
+        "agents"
+      ],
+      "terms": [
+        "modelos fundacionales"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:10:22.000Z",
+      "excerpt": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quota…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "gobernanza de inferencia"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:07:56.000Z",
+      "excerpt": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation, per-item cost accou…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "aws batch"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:04:49.000Z",
+      "excerpt": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support effort by close to 90%. …",
+      "topics": [
+        "multi-agent",
+        "agents"
+      ],
+      "terms": [
+        "agentes por equipo"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:03:32.000Z",
+      "excerpt": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every pipeline by hand.",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "pipelines de datos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-07T16:01:53.000Z",
+      "excerpt": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving cross-agent context, names…",
+      "topics": [
+        "agents",
+        "vector-db",
+        "embeddings"
+      ],
+      "terms": [
+        "memoria semantica compartida"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Messy code starts with coupling",
+      "url": "https://www.youtube.com/shorts/9URkMtPojAk",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-07T16:00:38.000Z",
+      "excerpt": "Scattering API keys and low-level calls through your code is coupling, and it makes every change harder. Full video: https://youtu.be/RwSXwlyuIpI",
+      "topics": [],
+      "terms": [
+        "acoplamiento"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "source": "ai-explained",
+      "publishedAt": "2026-12-07T15:40:40.000Z",
+      "excerpt": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how …",
+      "topics": [],
+      "terms": [
+        "seguridad de modelos fronterizos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Why Satya Nadella loves decision models",
+      "url": "https://www.youtube.com/shorts/ZwgpQoF6094",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-07T15:30:03.000Z",
+      "excerpt": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+      "topics": [],
+      "terms": [
+        "modelos de decision"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Claude Code's Hidden 61K Tokens (I Only Said Hello)",
+      "url": "https://www.youtube.com/shorts/T28Y2HH7fZk",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-07T15:00:23.000Z",
+      "excerpt": "I said hello and Claude Code's /context already showed 61.8K tokens used: a 4.3K system prompt and 19.8K of system tools. Why the context window limit matters, and /clear. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [
+        "ventana de contexto"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "The Truth About Claude Code (It's Not the AI Model)",
+      "url": "https://www.youtube.com/shorts/CCschC_WVes",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-07T15:00:19.000Z",
+      "excerpt": "Claude Code is not the AI model. Fable, Opus, Sonnet and Haiku are the brain; Claude Code is the agent harness that gives the model tools, like a kitchen for a chef. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI c…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [
+        "harness de agente"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "I Launched My Game With 1 Player and 7 Bots",
+      "url": "https://www.youtube.com/shorts/uOO825yz_VM",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-07T14:32:09.000Z",
+      "excerpt": "Who else is joining my game? We're so live, 1 player online, 7 bots. Let me know if you're playing, because I want to see if you're actually playing right now. Oh God, I got chipped. You guys are killing it right now. One of us, one of us, one of us. Chip wins. Thanks daniel-l5c4m and ocean-xix fro…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "url": "https://news.ycombinator.com/item?id=50795410",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-07T14:06:55.000Z",
+      "excerpt": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach. According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses. What caught my attention was this statemen…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "My M5 Ultra 512GB Mac Studio STATS: Perf, Cost, OWNERSHIP",
+      "url": "https://www.youtube.com/watch?v=NiFJ-ooQJIo",
+      "source": "indydevdan",
+      "publishedAt": "2026-12-07T14:00:35.000Z",
+      "excerpt": "I spent $26,000 on an M5 Ultra 512GB Mac Studio and the token math says I'm COOKED. 28 years to pay it back with one agent. So why am I buying ANOTHER one? Because ZDR is a promise. It is not ownership. 🔥 Every prompt you send to a model provider ships your business IP, your proprietary algos, you…",
+      "topics": [
+        "ollama",
+        "llama-cpp"
+      ],
+      "terms": [
+        "ejecucion local"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+      "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-07T14:00:05.000Z",
+      "excerpt": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how differen…",
+      "topics": [
+        "agent-skills"
+      ],
+      "terms": [
+        "ast-grep"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Orange's Agent Stack: Trusted Foundations, Evals, and Governance | Interrupt London",
+      "url": "https://www.youtube.com/watch?v=eCgau90RSq0",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-07T13:59:03.000Z",
+      "excerpt": "Usman Javaid, Group Chief AI Officer at Orange, one of the world's leading telecommunications operators, talks with Harrison Chase, Co-Founder and CEO of LangChain, about how Orange, which he says has more than 400 AI use cases in production, is approaching agents with an AI-first mindset, aiming t…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "gobernanza de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "The missing app for editing videos with Claude",
+      "url": "https://www.youtube.com/watch?v=sqSqIxBubcc",
+      "source": "brian-casel",
+      "publishedAt": "2026-12-07T13:00:28.000Z",
+      "excerpt": "Claude can edit video now, but raw footage alone won't get you a finished video. So I built Cues, a Mac app that takes you from idea to finished video with Claude Code. Watch me make my next video with it. 👇 **Get Cues** https://cues.studio - The Mac app for creating and editing video with Claude …",
+      "topics": [
+        "claude-code",
+        "claude"
+      ],
+      "terms": [
+        "edicion de video"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Claude Managed Agents: Harness, Cost, Credits",
+      "url": "https://www.youtube.com/shorts/FYXjSI03rPM",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-07T12:44:45.000Z",
+      "excerpt": "Full 14-minute breakdown: https://youtu.be/bpCoNCabjXI Anthropic launched Claude Managed Agents in public beta on the Claude Platform: a pre-built, configurable agent harness paired with managed cloud sandboxes so you do not have to build the agent loop, checkpointing, and container plumbing yourse…",
+      "topics": [
+        "claude-agent-sdk",
+        "agents",
+        "claude"
+      ],
+      "terms": [
+        "agentes gestionados"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Master Claude Code in 30 Minutes (Beginner Crash Course)",
+      "url": "https://www.youtube.com/watch?v=ZMCwOIqCli8",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-07T12:00:37.000Z",
+      "excerpt": "Clone your own voice and power your voice agents with AssemblyAI's Text-to-Speech. New accounts get $50 in free credits, applied automatically: https://www.assemblyai.com/dashboard/signup?utm_source=youtube&utm_medium=influencer&utm_campaign=leonvanzyl&utm_content=tts_voice_agent This Claude Code t…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Claude Managed Agents in 14 Minutes",
+      "url": "https://www.youtube.com/watch?v=bpCoNCabjXI",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-07T11:00:11.000Z",
+      "excerpt": "Claude Managed Agents gives you a managed agent harness and cloud sandboxes on the Claude Platform, so you can ship long-running agents without building the loop, checkpointing, and container plumbing yourself. Here is how to get an agent running in TypeScript or a single markdown file with the ant…",
+      "topics": [
+        "agents",
+        "claude"
+      ],
+      "terms": [
+        "agentes gestionados"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-07T07:08:03.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "multiplicacion de enteros"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-07T05:33:18.000Z",
+      "excerpt": "LLM UI Smells &amp; How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.…",
+      "topics": [
+        "llm",
+        "prompting"
+      ],
+      "terms": [
+        "interfaces generadas por ia"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Don't Train the Model, Evolve the Harness",
+      "url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-07T04:47:21.000Z",
+      "excerpt": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hugging Face: an automated Meta-Harness loop that rewrites only the harness (code, tool definitions, prompts) around a frozen open model like …",
+      "topics": [
+        "harness-engineering",
+        "fine-tuning"
+      ],
+      "terms": [
+        "meta-harness"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-07T03:41:28.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-07T03:31:52.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Qwen 4 in 7 Minutes: Runs on Your Own Machine",
+      "url": "https://www.youtube.com/watch?v=b0dhC1gR0U4",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-07T02:08:22.000Z",
+      "excerpt": "Alibaba just released Qwen 4 (Qwen4-35B-A3B): an open-weight mixture-of-experts model with 35B total parameters, only 3B active per token, a native 1M-token context window, and an Apache 2.0 license. I go through the blog and model card, the Artificial Analysis numbers, cost against frontier models…",
+      "topics": [
+        "mixture-of-experts",
+        "llm"
+      ],
+      "terms": [
+        "modelos locales"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "source": "github-ai",
+      "publishedAt": "2026-12-07T01:16:07.000Z",
+      "excerpt": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (★ 423)",
+      "topics": [
+        "mcp"
+      ],
+      "terms": [
+        "blender"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "",
+      "topics": [
+        "harness-engineering"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T22:53:09.000Z",
+      "excerpt": "",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "I coded robots by hand in high school. Now mine trains itself in a sim",
+      "url": "https://www.youtube.com/shorts/uK7r-Rra5Zk",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-06T22:31:48.000Z",
+      "excerpt": "Before reinforcement learning, you would have to code these things by hand. When I was in high school, I was playing around with robotics: a sensor looking for specific data, and when it crosses a threshold, react. It took a long time, and it was reactive, with no actual programmatic thinking. Now …",
+      "topics": [
+        "machine-learning"
+      ],
+      "terms": [
+        "aprendizaje por refuerzo"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-06T21:52:58.000Z",
+      "excerpt": "A systems thinking approach to AI Engineering",
+      "topics": [
+        "machine-learning"
+      ],
+      "terms": [
+        "ingenieria de sistemas de ia"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-06T21:40:29.000Z",
+      "excerpt": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use …",
+      "topics": [],
+      "terms": [
+        "datasette"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-06T21:33:36.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "My Alert Turned a 5 Euro Super Chat Into 5 Million",
+      "url": "https://www.youtube.com/shorts/z4HVh6Li7Bc",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-06T20:32:00.000Z",
+      "excerpt": "I got the biggest donation on my live stream right now. Bro, is it 5 million? Maria sent a 5 euro Super Chat on day 0 of my game jam stream, and my alert said 5 million euros. I didn't see the alert come up at first, and then I had to ask if I was reading that correctly. It's 5, and yeah, this is c…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "Machine Trust — CJ Avilla, Anthropic",
+      "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-06T20:00:30.000Z",
+      "excerpt": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews a…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "confianza en sistemas de ia"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    },
+    {
+      "title": "How I Use Claude to Build Maps for My Game",
+      "url": "https://www.youtube.com/watch?v=qWL1rr5bcYk",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-06T20:00:29.000Z",
+      "excerpt": "https://survivethenightgame.com/",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-08T01:24:12.446Z"
+    }
+  ]
+}
