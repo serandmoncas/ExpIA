@@ -1,0 +1,67 @@
+name: Radar IA backfill de trabajo
+
+# Lanzar fuera de 11:30–13:30 UTC: comparte el grupo de concurrencia `radar` con la corrida diaria (12:00 UTC)
+# y la semanal del viernes; una corrida en cola cancela a la pendiente anterior.
+# Una sola vez: etiqueta con subtemas de trabajo todo el archivo de datos/radar
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Comprobar que existe la rama datos/radar
+        run: |
+          if ! git ls-remote --exit-code --heads origin datos/radar > /dev/null; then
+            echo "::error::No existe la rama datos/radar: no hay nada que etiquetar. Lanza antes el radar diario."
+            exit 1
+          fi
+
+      - name: Traer datos/radar
+        uses: actions/checkout@v4
+        with:
+          ref: datos/radar
+          path: .radar-datos
+
+      - name: Etiquetar trabajo
+        id: backfill
+        run: npx tsx scripts/radar/backfill-trabajo.ts --archive .radar-datos
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      # Corre aunque queden ítems pendientes: lo etiquetado se guarda y se reintenta al relanzar
+      - name: Guardar en datos/radar
+        if: always() && steps.backfill.outcome != 'skipped'
+        working-directory: .radar-datos
+        run: |
+          # Vercel lee la configuración del commit desplegado: la rama de datos lleva la suya
+          if [ ! -f vercel.json ]; then
+            echo '{"git":{"deploymentEnabled":false}}' > vercel.json
+          fi
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "datos: backfill de trabajo del $(date -u +%F)"
+          git pull --rebase origin datos/radar
+          git push origin HEAD:datos/radar

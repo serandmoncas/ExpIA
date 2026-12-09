@@ -30,3 +30,15 @@ sources:
     kind: github
     minStars: 300
     topics: [llm, ai-agents, rag, generative-ai, mcp]
+  - id: metr-blog
+    name: METR
+    kind: rss
+    url: https://metr.org/feed.xml
+  - id: stackoverflow-blog
+    name: Blog de Stack Overflow
+    kind: rss
+    url: https://stackoverflow.blog/feed/
+  - id: observatorio-tec-educacion
+    name: Observatorio del Instituto para el Futuro de la Educación (Tec de Monterrey)
+    kind: rss
+    url: https://observatorio.tec.mx/feed/

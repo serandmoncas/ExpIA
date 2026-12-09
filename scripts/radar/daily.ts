@@ -4,7 +4,7 @@ import { buildRequests, fetchAll, type FetchFn } from './fetch-sources'
 import { resolveMissingFeeds } from './resolve-feeds'
 import type { JudgeClient } from './judge'
 import { archivedUrls, readArchive, readArchiveByDay, seedFromReports, writeDay, writeFailures, type ArchivedItem } from './archive'
-import { tagItems } from './tag'
+import { needsTagging, tagItems } from './tag'
 
 export const DAILY_WINDOW_DAYS = 2
 export const RETAG_WINDOW_DAYS = 14
@@ -57,13 +57,13 @@ export async function runDaily(deps: DailyDeps): Promise<DailyResult> {
     days: DAILY_WINDOW_DAYS,
   }).map((i) => ({ ...i, topics: [], terms: [], eje: null, taggedAt: null }))
 
-  // Pendientes de etiquetar de los últimos 14 días, con el día de su archivo original
+  // Pendientes de etiquetar (o sin trabajo) de los últimos 14 días, con el día de su archivo original
   const since = now.getTime() - RETAG_WINDOW_DAYS * DAY
   const pending: { item: ArchivedItem; day: string }[] = []
   for (const [d, items] of readArchiveByDay(archiveDir)) {
     if (d === 'seed') continue
     for (const item of items) {
-      if (!item.seeded && item.taggedAt === null && Date.parse(item.publishedAt) >= since) pending.push({ item, day: d })
+      if (!item.seeded && needsTagging(item) && Date.parse(item.publishedAt) >= since) pending.push({ item, day: d })
     }
   }
 
@@ -75,13 +75,13 @@ export async function runDaily(deps: DailyDeps): Promise<DailyResult> {
   if (taggedFresh.length) writeDay(archiveDir, day, taggedFresh)
   const byDay = new Map<string, ArchivedItem[]>()
   taggedPending.forEach((item, i) => {
-    if (item.taggedAt === null) return // sin cambios: no se reescribe
+    if (needsTagging(item)) return // sin cambios: no se reescribe
     byDay.set(pending[i].day, [...(byDay.get(pending[i].day) ?? []), item])
   })
   for (const [d, items] of byDay) writeDay(archiveDir, d, items)
 
-  const tagged = taggedFresh.filter((i) => i.taggedAt !== null).length
-  const retagged = taggedPending.filter((i) => i.taggedAt !== null).length
+  const tagged = taggedFresh.filter((i) => !needsTagging(i)).length
+  const retagged = taggedPending.filter((i) => !needsTagging(i)).length
   const untagged = result.length - tagged - retagged
   log(`${fresh.length} ítems nuevos (${tagged} etiquetados), ${retagged} reetiquetados, ${fetched.sourcesChecked} fuentes; ${failures.length} fallos`)
   log(`${untagged} ítems sin etiquetar`)

@@ -1,10 +1,11 @@
-import { nodeFrontmatterSchema, type NodeFrontmatter, type ReportItem, type TrendEntry } from '@/lib/content/schema'
+import { nodeFrontmatterSchema, type NodeFrontmatter, type ReportItem, type TrabajoSection, type TrendEntry } from '@/lib/content/schema'
 import type { Status } from '@/lib/content/enums'
 import type { Highlight, Person } from '@/lib/content/types'
 import { isAdjacentStatus } from '@/lib/radar'
 import { splitSectionsBy } from '@/lib/content/sections'
 import { normalizeUrl, type RawItem } from './collect'
 import type { Judgement } from './judge'
+import type { ConteosTrabajo, TrabajoCandidato } from './trabajo'
 import { statsForKeys, type Candidate, type Key, type KeyStats } from './trends'
 
 export const LIMITS = { items: 15, statusChanges: 5, newNodes: 3, highlights: 5, trends: 5 } as const
@@ -194,4 +195,50 @@ export function validateJudgement(j: Judgement, ctx: ValidationContext): Validat
     reject('resumen semanal', 'tenía títulos ##; se convirtieron en ###')
   }
   return { summary, items, statusChanges, newNodes, highlights, trends, discarded }
+}
+
+export type TrabajoValidated = Omit<TrabajoSection, 'conteos'>
+
+export interface TrabajoContext {
+  candidatos: TrabajoCandidato[]
+  conteos: ConteosTrabajo
+  /** URLs de los ítems técnicos del informe: una pieza no sale en las dos secciones */
+  itemUrls: Set<string>
+}
+
+const MAX_TRABAJO_ITEMS = 5
+
+// Descarta (nunca corrige): las piezas salen de los candidatos y las cifras de la lectura, de los conteos
+export function validateTrabajo(t: Judgement['trabajo'], ctx: TrabajoContext): { section: TrabajoValidated | null; discarded: string[] } {
+  if (!t) return { section: null, discarded: [] }
+  const discarded: string[] = []
+  const drop = (what: string, why: string) => discarded.push(`${what} — ${why}`)
+  const none = () => ({ section: null, discarded })
+
+  const lectura = t.lectura.trim()
+  if (!lectura || lectura.length > 400) { drop('sección de trabajo', 'lectura vacía o de más de 400 caracteres'); return none() }
+  // el encabezado del mensaje dice «8 semanas»: el largo de la ventana también es una cifra válida
+  const allowed = new Set<number>([...ctx.conteos.total, ctx.conteos.history, ctx.conteos.total.length])
+  for (const s of Object.values(ctx.conteos.subtemas)) for (const n of [...s.piezas, ...s.fuentes]) allowed.add(n)
+  const stray = (lectura.match(/\d+/g) ?? []).find((n) => !allowed.has(Number(n)))
+  if (stray !== undefined) { drop('sección de trabajo', `la lectura cita ${stray}, que no está en los conteos`); return none() }
+
+  const byUrl = new Map(ctx.candidatos.map((c) => [normalizeUrl(c.url) ?? c.url, c]))
+  const itemUrls = new Set([...ctx.itemUrls].map((u) => normalizeUrl(u) ?? u))
+  const items: TrabajoValidated['items'] = []
+  for (const it of t.items) {
+    const label = `pieza de trabajo ${it.url}`
+    const url = normalizeUrl(it.url) ?? it.url
+    const cand = byUrl.get(url)
+    if (!cand) { drop(label, 'URL fuera de los candidatos de trabajo'); continue }
+    if (items.some((x) => x.url === url)) { drop(label, 'duplicado'); continue }
+    if (itemUrls.has(url)) { drop(label, 'ya está en los ítems técnicos'); continue }
+    if (!cand.subtemas.includes(it.subtema)) { drop(label, `la pieza no trata el subtema ${it.subtema}`); continue }
+    const summary = it.summary.trim()
+    if (!summary || summary.length > 280) { drop(label, 'resumen vacío o de más de 280 caracteres'); continue }
+    if (items.length >= MAX_TRABAJO_ITEMS) { drop(label, `supera el tope de ${MAX_TRABAJO_ITEMS}`); continue }
+    items.push({ title: cand.title, url, source: cand.source, publishedAt: cand.publishedAt.slice(0, 10), subtema: it.subtema, summary })
+  }
+  if (items.length < 2) { drop('sección de trabajo', `quedaron ${items.length} piezas válidas; se necesitan al menos 2`); return none() }
+  return { section: { lectura, items }, discarded }
 }

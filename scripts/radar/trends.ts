@@ -41,7 +41,7 @@ function itemKeys(item: ArchivedItem): Key[] {
 }
 
 /** Índice de semana (7 = termina en now) o null si cae fuera de las 8 semanas o en el futuro. */
-function weekIndex(publishedAt: string, now: Date): number | null {
+export function weekIndex(publishedAt: string, now: Date): number | null {
   const age = now.getTime() - new Date(publishedAt).getTime()
   if (Number.isNaN(age) || age < 0) return null
   const back = age === 0 ? 0 : Math.ceil(age / WEEK_MS) - 1

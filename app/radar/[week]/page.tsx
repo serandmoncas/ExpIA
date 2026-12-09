@@ -6,6 +6,7 @@ import { formatWeek, historyNote, sourceNames } from '@/lib/radar'
 import { Markdown } from '@/components/markdown'
 import { ReportItemCard } from '@/components/report-item-card'
 import { TrendCard } from '@/components/trend-card'
+import { TrabajoReportSection } from '@/components/trabajo-section'
 import { TrendFollowups } from '@/components/trend-followups'
 import { ProposalList } from '@/components/proposal-list'
 
@@ -63,6 +64,8 @@ export default async function ReportPage({ params }: Props) {
           <TrendFollowups week={report.week} continuing={report.continuing} cooled={report.cooled} />
         </section>
       )}
+
+      {report.trabajo && <TrabajoReportSection trabajo={report.trabajo} sourceName={(id) => names[id] ?? id} />}
 
       <section>
         <h2 className="mb-3 text-xl font-semibold">Resumen de la semana</h2>

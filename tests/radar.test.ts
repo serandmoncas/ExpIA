@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { getLatestReport, getTopItems, getMentionsForTopic, isAdjacentStatus, formatWeek, sourceNames, sparkline, getTrendingNodeIds, weeksSince, historyNote } from '@/lib/radar'
+import { getLatestReport, getTopItems, getMentionsForTopic, isAdjacentStatus, formatWeek, sourceNames, sparkline, getTrendingNodeIds, weeksSince, historyNote, reportsWithTrabajo } from '@/lib/radar'
 import type { Report } from '@/lib/content/types'
 import type { ReportItem } from '@/lib/content/schema'
 
@@ -113,5 +113,13 @@ describe('historyNote', () => {
     expect(historyNote({ ...r, history: 1 })).toBe('Tendencias: acumulando historial (1 de 4 semanas)')
     expect(historyNote({ ...r, history: 0 })).toBe('Tendencias: acumulando historial (0 de 4 semanas)')
     expect(historyNote({ ...r, history: 4 })).toBeNull()
+  })
+})
+
+describe('reportsWithTrabajo', () => {
+  it('filtra los informes con sección de trabajo y los ordena del más nuevo al más viejo', () => {
+    const trabajo = {} as NonNullable<Report['trabajo']>
+    const out = reportsWithTrabajo([{ ...report('2026-11-20'), trabajo }, report('2026-12-04'), { ...report('2026-12-11'), trabajo }, { ...report('2026-11-27'), trabajo }])
+    expect(out.map((r) => r.week)).toEqual(['2026-12-11', '2026-11-27', '2026-11-20'])
   })
 })

@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
+import { contarTrabajo } from '@/scripts/radar/trabajo'
 import { judge, buildUserMessage, judgementSchema, SYSTEM_PROMPT, EMPTY_JUDGEMENT, JudgeError, MODEL, FALLBACK_BETA, type Judgement, type JudgeClient, type JudgeInput } from '@/scripts/radar/judge'
 
 const INPUT: JudgeInput = {
@@ -9,6 +10,10 @@ const INPUT: JudgeInput = {
   categories: [{ id: 'llm-apps', label: 'Apps' }],
   candidates: [{ key: 'node:mcp', kind: 'semana', mentions: [0, 0, 0, 0, 0, 0, 1, 3], creators: 3, samples: [{ title: 'T', url: 'https://blog.example.com/nuevo', source: 'p' }] }],
   paths: [{ id: 'ruta-mcp', title: 'Ruta MCP', nodes: ['mcp'] }],
+}
+const TRABAJO_IN: NonNullable<JudgeInput['trabajo']> = {
+  candidatos: [{ title: 'Revisar código de agentes', url: 'https://blog.example.com/revision', source: 'blog', publishedAt: '2026-10-21T00:00:00.000Z', subtemas: ['revision'] }],
+  conteos: contarTrabajo([], new Date('2026-10-23T13:00:00Z')),
 }
 const RESULT: Judgement = { ...EMPTY_JUDGEMENT, summary: 'Semana tranquila.' }
 
@@ -32,7 +37,29 @@ describe('SYSTEM_PROMPT', () => {
   })
 })
 
+describe('SYSTEM_PROMPT: trabajo', () => {
+  it('el prompt pide 3 a 5 piezas, lectura de máx. 400 y solo cifras de los conteos', () => {
+    expect(SYSTEM_PROMPT).toContain('trabajo')
+    expect(SYSTEM_PROMPT).toMatch(/de 3 a 5 piezas/)
+    expect(SYSTEM_PROMPT).toMatch(/máximo 400 caracteres/)
+    expect(SYSTEM_PROMPT).toMatch(/solo cifras de la tabla de conteos/)
+    expect(SYSTEM_PROMPT).toContain('Candidatos de trabajo')
+    expect(SYSTEM_PROMPT).toContain('ningún otro número: ni años ni versiones de modelos')
+  })
+})
+
 describe('buildUserMessage', () => {
+  it('el mensaje incluye la sección Candidatos de trabajo con candidatos y conteos', () => {
+    const m = buildUserMessage({ ...INPUT, trabajo: TRABAJO_IN })
+    expect(m).toContain('## Candidatos de trabajo')
+    expect(m).toContain('https://blog.example.com/revision')
+    expect(m).toContain('## Conteos de trabajo (8 semanas, [7] = esta semana)')
+    expect(m).toContain('"revision"')
+  })
+  it('sin input.trabajo no aparece la sección', () => {
+    expect(buildUserMessage(INPUT)).not.toContain('Candidatos de trabajo')
+    expect(buildUserMessage(INPUT)).not.toContain('Conteos de trabajo')
+  })
   it('incluye candidatos y rutas', () => {
     const m = buildUserMessage(INPUT)
     expect(m).toContain('## Candidatos a tendencia')

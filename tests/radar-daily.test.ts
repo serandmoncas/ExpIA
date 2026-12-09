@@ -35,7 +35,7 @@ function taggingClient(fail = false) {
         parse: async (p: { messages: { content: string }[] }) => {
           if (fail) throw new Error('sin llave')
           const sent = JSON.parse(p.messages[0].content.split('\n\n').pop()!) as { url: string }[]
-          return { stop_reason: 'end_turn', parsed_output: { items: sent.map((i) => ({ url: i.url, topics: ['mcp'], terms: ['agentes'], eje: 'herramientas' })) } }
+          return { stop_reason: 'end_turn', parsed_output: { items: sent.map((i) => ({ url: i.url, topics: ['mcp'], terms: ['agentes'], eje: 'herramientas', trabajo: [] })) } }
         },
       },
     },
@@ -81,7 +81,7 @@ describe('runDaily', () => {
 
   it('reetiqueta ítems pendientes de días anteriores en su archivo original', async () => {
     const dir = archiveDir()
-    writeDay(dir, '2026-10-19', [old('https://blog.example.com/pendiente'), old('https://blog.example.com/listo', { taggedAt: '2026-10-19T10:00:00.000Z', topics: ['rag'] })])
+    writeDay(dir, '2026-10-19', [old('https://blog.example.com/pendiente'), old('https://blog.example.com/listo', { taggedAt: '2026-10-19T10:00:00.000Z', topics: ['rag'], trabajo: [] })])
     const res = await runDaily({ contentDir: makeDir(BASE_FILES), archiveDir: dir, now: NOW, fetch: fakeFetch(rss([])), client: taggingClient() })
     expect(res.retagged).toBe(1)
     const days = readArchiveByDay(dir)
@@ -89,6 +89,31 @@ describe('runDaily', () => {
     expect(d19.find((i) => i.url.endsWith('/pendiente'))!.taggedAt).toBe(NOW.toISOString())
     expect(d19.find((i) => i.url.endsWith('/listo'))!.topics).toEqual(['rag'])
     expect(days.get('2026-10-22')!.some((i) => i.url.endsWith('/pendiente'))).toBe(false)
+  })
+
+  it('reetiqueta piezas de los últimos 14 días a las que les falta trabajo', async () => {
+    const dir = archiveDir()
+    const sent: string[] = []
+    const client = {
+      beta: { messages: { parse: async (p: { messages: { content: string }[] }) => {
+        const items = JSON.parse(p.messages[0].content.split('\n\n').pop()!) as { url: string }[]
+        sent.push(...items.map((i) => i.url))
+        return { stop_reason: 'end_turn', parsed_output: { items: items.map((i) => ({ url: i.url, topics: ['mcp'], terms: [], eje: null, trabajo: ['delegacion'] })) } }
+      } } },
+    } as unknown as JudgeClient
+    const tagged = { taggedAt: '2026-10-01T10:00:00.000Z', topics: ['rag'], terms: ['x'] }
+    writeDay(dir, '2026-10-19', [old('https://blog.example.com/reciente', tagged)])
+    writeDay(dir, '2026-10-02', [old('https://blog.example.com/lejano', { ...tagged, publishedAt: hoursAgo(20 * 24).toISOString() })])
+    const res = await runDaily({ contentDir: makeDir(BASE_FILES), archiveDir: dir, now: NOW, fetch: fakeFetch(rss([])), client })
+    expect(res.retagged).toBe(1)
+    expect(sent).toContain('https://blog.example.com/reciente')
+    expect(sent).not.toContain('https://blog.example.com/lejano')
+    const days = readArchiveByDay(dir)
+    const it = days.get('2026-10-19')!.find((i) => i.url.endsWith('/reciente'))!
+    expect(it.trabajo).toEqual(['delegacion'])
+    expect(it.topics).toEqual(['rag'])
+    expect(it.taggedAt).toBe(tagged.taggedAt)
+    expect(days.get('2026-10-02')![0].trabajo).toBeUndefined()
   })
 
   it('no reetiqueta ítems de más de 14 días ni los sembrados', async () => {
