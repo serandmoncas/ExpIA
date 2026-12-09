@@ -71,3 +71,25 @@ describe('workflow diario del radar', () => {
     expect(vercel.git.deploymentEnabled['datos/radar']).toBe(false)
   })
 })
+
+describe('workflow de backfill de trabajo', () => {
+  const backfill = load(fs.readFileSync('.github/workflows/radar-backfill-trabajo.yml', 'utf8')) as {
+    on: Record<string, unknown>
+    concurrency: { group: string; 'cancel-in-progress': boolean }
+    jobs: Record<string, { steps: (Step & { with?: Record<string, string>; env?: Record<string, string> })[] }>
+  }
+  const bSteps = Object.values(backfill.jobs)[0].steps
+
+  it('el backfill es manual y empuja solo a datos/radar', () => {
+    expect('workflow_dispatch' in backfill.on).toBe(true)
+    expect('schedule' in backfill.on).toBe(false)
+    expect(backfill.concurrency.group).toBe('radar')
+    const run = bSteps.find((s) => /backfill-trabajo\.ts/.test(s.run ?? ''))!
+    expect(run.run).toContain('npx tsx scripts/radar/backfill-trabajo.ts --archive .radar-datos')
+    expect(run.env!.ANTHROPIC_API_KEY).toContain('secrets.ANTHROPIC_API_KEY')
+    const push = bSteps.find((s) => /git push/.test(s.run ?? ''))!
+    expect(push.run).toContain('git push origin HEAD:datos/radar')
+    expect(push.run).toContain('git pull --rebase origin datos/radar')
+    expect(push.run).not.toMatch(/push[^\n]*\bmain\b/)
+  })
+})
