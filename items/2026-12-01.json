@@ -13,7 +13,8 @@
         "pull request"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Presentamos: 12 días con Gemini para construir tu primera app con IA.",
@@ -29,7 +30,8 @@
         "primera app con ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Nadie puede reemplazar a Jensen Huang",
@@ -42,7 +44,8 @@
         "industria de chips"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -57,7 +60,8 @@
         "open source"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "The Organizational AI Gap",
@@ -70,7 +74,8 @@
         "adopcion organizacional de ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
@@ -83,7 +88,8 @@
         "inversion en ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Por qué ya nadie puede concentrarse",
@@ -96,7 +102,8 @@
         "atencion digital"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "The three fruits puzzle",
@@ -107,7 +114,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Is It An Eval Or A Product Metric?",
@@ -122,7 +130,10 @@
         "metricas de producto"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Dark factories o entrenar juniors",
@@ -136,7 +147,11 @@
         "desarrollo de software"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "fabricas",
+        "aprendizaje"
+      ]
     },
     {
       "title": "I joked my HomeView wouldn't turn on",
@@ -147,7 +162,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "How Stripe built their AI \"company brain\" on LangChain",
@@ -163,7 +179,10 @@
         "asistente interno de ia"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
@@ -176,7 +195,8 @@
         "neurociencia computacional"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "How to Use AI Benchmarks to Choose a Model ft. Florian Brand",
@@ -192,7 +212,8 @@
         "benchmarks de ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
@@ -208,7 +229,10 @@
         "ia empresarial"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Week Progress",
@@ -221,7 +245,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "How to Build and Deploy with Managed Agents | Lesson 1 | LangChain Academy",
@@ -237,7 +262,8 @@
         "agentes gestionados"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Did AI break ALL Crypto? ⟡ Is Google Banning Accounts for Using Antigravity? ⌁ Syntax Weekly ⌁",
@@ -248,7 +274,8 @@
       "topics": [],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
@@ -261,7 +288,8 @@
         "hackathon de reproduccion"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
@@ -277,7 +305,8 @@
         "ley de ia de la ue"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
@@ -290,7 +319,8 @@
         "neurociencia computacional"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "No more blank canvases",
@@ -303,7 +333,8 @@
         "diseno de interfaces"
       ],
       "eje": "interfaces",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "A 5090 has more transistors than existed on the planet in 1972",
@@ -316,7 +347,8 @@
         "transistores"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Droid Rebuilt My Blog While I Played Games",
@@ -331,7 +363,10 @@
         "migracion de blog"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "delegacion"
+      ]
     },
     {
       "title": "Starting a company with Claude",
@@ -346,7 +381,8 @@
         "creacion de startups"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "NotiWeb 25: Claude y la hipótesis de Riemann, Hackean 1Password, GLM 5.4 y más - jonmircha",
@@ -361,7 +397,8 @@
         "hipotesis de riemann"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "System Design Interviews: Stop Doing Estimation Math Up Front",
@@ -374,7 +411,8 @@
         "entrevistas de diseno de sistemas"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
@@ -389,7 +427,8 @@
         "unlearning"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "My local model is better calibrated than Jev AI #JevAI",
@@ -406,7 +445,8 @@
         "decision models"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "How agents are reshaping software engineering",
@@ -422,7 +462,10 @@
         "ingenieria de software con agentes"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "delegacion"
+      ]
     },
     {
       "title": "Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)",
@@ -438,7 +481,8 @@
         "apps de claude"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
@@ -454,7 +498,10 @@
         "migracion de python a rust"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "Así funcionan los Meta Ray-Ban Display",
@@ -467,7 +514,8 @@
         "gafas inteligentes"
       ],
       "eje": "interfaces",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
@@ -482,7 +530,8 @@
         "modelos hibridos pequenos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "I Am Him (It's Just a Hobby)",
@@ -493,7 +542,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Anthropic Just Hit the Brakes on Its Next AI Model",
@@ -506,7 +556,8 @@
         "seguridad de modelos de frontera"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "10 cursos GRATIS para aprender Inteligencia Artificial. Y 5 de ellos están en español 🇪🇸 Hay cur",
@@ -519,7 +570,8 @@
         "cursos gratuitos de ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
@@ -535,7 +587,8 @@
         "sistemas multiagente"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "A la programación solo le quedan seis meses",
@@ -550,7 +603,11 @@
         "programacion con agentes"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "delegacion",
+        "revision"
+      ]
     },
     {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -565,7 +622,8 @@
         "conversion de documentos"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "We're rolling out a new model training control for Search Services History.",
@@ -578,7 +636,8 @@
         "entrenamiento de modelos con datos"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
@@ -594,7 +653,8 @@
         "modelos de diseno"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "I Wasn't Expecting to Like This iPhone Duo Case",
@@ -605,7 +665,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "My 2027 PLAN to Become KING of AGENTIC Engineering",
@@ -620,7 +681,10 @@
         "ingenieria agentica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "roles"
+      ]
     },
     {
       "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
@@ -636,7 +700,8 @@
         "memoria de agentes"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "AutoFA: Towards Targeted AI Improvement",
@@ -651,7 +716,8 @@
         "mejora dirigida de ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "OpenAI's 10,000 Agent Swarm Cost $20 Million. More Agents Won't Make It Smarter",
@@ -667,7 +733,8 @@
         "enjambre de agentes"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "What Makes Jev Different from an LLM? Explained in 75 Seconds",
@@ -683,7 +750,8 @@
         "calibracion de confianza"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
@@ -699,7 +767,8 @@
         "pesos como codigo"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "GLiNER could do what Jev AI does since 2025 #JevAI",
@@ -714,7 +783,8 @@
         "gliner"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
@@ -728,7 +798,8 @@
         "gpu nvidia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "People report Claude sabotages any ML-related projects/tasks",
@@ -742,7 +813,10 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "confianza"
+      ]
     },
     {
       "title": "Gamma 5 Makes AI Slides That Don’t Look Like AI",
@@ -755,7 +829,8 @@
         "presentaciones con ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Edge AI in wonderland",
@@ -768,7 +843,8 @@
         "edge ai"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
@@ -781,7 +857,8 @@
         "activos digitales"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -796,7 +873,8 @@
         "experiencia digital agentica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "lrahimi24/applio-fp8",
@@ -807,7 +885,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "mays69426/oobabooga-webui",
@@ -822,7 +901,8 @@
         "interfaz web para llm"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "closure5573/facefusion-fp8",
@@ -833,7 +913,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Did Anthropic's AI Just Break Cryptography? 21 Experts Won't Say Yet",
@@ -846,7 +927,8 @@
         "criptografia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
@@ -859,7 +941,8 @@
         "suministro de gpu"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Creerle al vendedor de IA es como preguntarle a Coca-Cola #ia",
@@ -872,7 +955,8 @@
         "buenas practicas de ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "People must remain in control of the future",
@@ -886,7 +970,8 @@
         "control humano"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
@@ -901,7 +986,8 @@
         "ciberseguridad para pymes"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
@@ -916,7 +1002,10 @@
         "ingenieria de software con ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": [
+        "roles"
+      ]
     },
     {
       "title": "Claude and I found a dwarf planet candidate",
@@ -931,7 +1020,8 @@
         "astronomia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Post-quantum encryption adoption",
@@ -944,7 +1034,8 @@
         "criptografia poscuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
@@ -957,7 +1048,8 @@
         "criptografia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Microplastics in household dust",
@@ -968,7 +1060,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
@@ -984,7 +1077,8 @@
         "seguridad de modelos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     },
     {
       "title": "Get a Cable Modem Go to Jail (1999)",
@@ -995,7 +1089,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-01T01:13:30.675Z"
+      "taggedAt": "2026-12-01T01:13:30.675Z",
+      "trabajo": []
     }
   ]
 }

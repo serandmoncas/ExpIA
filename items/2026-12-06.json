@@ -15,7 +15,11 @@
         "revision de codigo con ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "revision",
+        "delegacion"
+      ]
     },
     {
       "title": "Google acaba de Cambiar TODO en Antigravity: Y esto puedes hacer 🔥",
@@ -28,7 +32,8 @@
         "antigravity"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
@@ -42,7 +47,8 @@
         "articulos de investigacion"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Por qué otro modelo debería revisar tu código",
@@ -57,7 +63,10 @@
         "revision de codigo con ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Temporal In System Design Interviews",
@@ -71,7 +80,8 @@
         "diseno de sistemas"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "I Made a Game in One Night. Now It Needs Heroes",
@@ -86,7 +96,8 @@
         "game jam"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "¿Tu navegador está protegido con criptografía post-cuántica?",
@@ -99,7 +110,8 @@
         "criptografia post-cuantica"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
@@ -114,7 +126,8 @@
         "asistente de investigacion matematica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "HomeView's First Boot Sounds Like Mac OS X",
@@ -125,7 +138,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "How a bug created energy out of nowhere",
@@ -138,7 +152,8 @@
         "encapsulamiento"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Did AI Just Break Your App? Stop Guessing",
@@ -155,7 +170,10 @@
         "integracion continua"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Your AI Agents Are Team Members (The Secret Factory)",
@@ -171,7 +189,10 @@
         "fabricas de software"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
@@ -184,7 +205,8 @@
         "ingresos publicitarios"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Should I Vibe Code My Own Notion?",
@@ -197,7 +219,8 @@
         "vibe coding"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Así usan la IA los ingenieros de Google y SpaceX",
@@ -212,7 +235,8 @@
         "uso de ia en empresas"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
@@ -229,7 +253,8 @@
         "cache de prefijos"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
@@ -242,7 +267,8 @@
         "empresa basada en ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Unlimited SVG - OCR Learns to Draw",
@@ -258,7 +284,8 @@
         "ocr"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Gentle Shell ya tiene app de escritorio: nativa, gratis y open source",
@@ -272,7 +299,8 @@
         "codigo abierto"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "LLM UI Smells and How to Avoid Them",
@@ -287,7 +315,8 @@
         "interfaces de usuario para llm"
       ],
       "eje": "interfaces",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "DevTalles 283 - Low Sun - Desarrollando un video juego",
@@ -300,7 +329,8 @@
         "desarrollo de videojuegos"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Did AI Just Break Encryption?",
@@ -313,7 +343,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Intel confirms Hyper-Threading flaw in several CPUs",
@@ -326,7 +357,8 @@
         "fallo de seguridad"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
@@ -339,7 +371,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
@@ -353,7 +386,8 @@
         "articulos de investigacion"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "HKUDS/Game-Anything",
@@ -366,7 +400,8 @@
         "videojuegos con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
@@ -381,7 +416,8 @@
         "conferencia de ingenieria de ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "The bitter lesson for agent memory",
@@ -396,7 +432,10 @@
         "memoria de agentes"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -413,7 +452,8 @@
         "analisis de datos"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "I gave Claude a $100 drone and some instructions",
@@ -428,7 +468,8 @@
         "robotica"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "datasette-llm 0.2a0",
@@ -444,7 +485,8 @@
         "sqlite"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "I Almost Dropped My iPhone Duo on Launch Day",
@@ -455,7 +497,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "AI Engineer Sydney 2026 Keynote Livestream | Day 1",
@@ -470,7 +513,8 @@
         "conferencia de ingenieria de ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "¿Quién responde a las 3 a.m.?",
@@ -483,7 +527,10 @@
         "fabricas de software"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "Cryptography rumors are getting more specific",
@@ -496,7 +543,8 @@
         "criptografia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
@@ -512,7 +560,10 @@
         "orquestacion"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Your prompts should feel delusional",
@@ -528,7 +579,10 @@
         "agentes de ia"
       ],
       "eje": "interfaces",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": [
+        "delegacion"
+      ]
     },
     {
       "title": "The need for at least a third mobile OS option",
@@ -541,7 +595,8 @@
         "sistemas operativos moviles"
       ],
       "eje": null,
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -556,7 +611,8 @@
         "agente de codigo"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "Why not rewrite ESLint in Rust?",
@@ -570,7 +626,8 @@
         "rust"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     },
     {
       "title": "What broke when I enabled PQC for Git and SSH",
@@ -584,7 +641,8 @@
         "git"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-06T19:55:55.949Z"
+      "taggedAt": "2026-12-06T19:55:55.949Z",
+      "trabajo": []
     }
   ]
 }

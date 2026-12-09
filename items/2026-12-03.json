@@ -16,7 +16,8 @@
         "agente de programacion minimalista"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Neon + el nuevo Antigravity: Google ha creado una BESTIA (y así se usa)",
@@ -31,7 +32,8 @@
         "antigravity"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "What Will You Build When AI Is 10x Faster? — Natalie Serrino, Gimlet Labs",
@@ -48,7 +50,10 @@
         "inferencia heterogenea"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "desgaste"
+      ]
     },
     {
       "title": "El supuesto sabotaje de Claude",
@@ -64,7 +69,8 @@
         "destilacion de modelos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "OpenAI Just Turned MCP Servers Into Folders. Is Bash All Your Agent Needs?",
@@ -80,7 +86,8 @@
         "mcpfs"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Tienes que aprender Pi ahora!",
@@ -96,7 +103,8 @@
         "pi agente de programacion"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Free training labels hiding in your chat history",
@@ -111,7 +119,8 @@
         "datos de entrenamiento"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Claude's Cryptography AI: Things Got Out of Control",
@@ -126,7 +135,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
@@ -139,7 +149,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Quoting Matthew Prince",
@@ -152,7 +163,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -167,7 +179,8 @@
         "modelos de vision en dispositivo"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Agent harnesses need their eBPF",
@@ -183,7 +196,10 @@
         "ebpf"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
@@ -196,7 +212,8 @@
         "descubrimiento cientifico con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
@@ -209,7 +226,8 @@
         "descubrimiento cientifico con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "OpenCode + Ollama: agente de código en 25 minutos",
@@ -225,7 +243,8 @@
         "opencode"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "From Filesystems to Databases — Joe Zein, Soal Labs",
@@ -241,7 +260,8 @@
         "postgres"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Your AI Prompts Should Feel a Little Delusional (Apparently)",
@@ -254,7 +274,8 @@
       ],
       "terms": [],
       "eje": "interfaces",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "MIT Gave Claude an Empty Computer and It Taught Itself",
@@ -270,7 +291,8 @@
         "auto-mejora de agentes"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Context Retrieval: Memory for Agents | LangChain Academy",
@@ -286,7 +308,8 @@
         "memoria de agentes"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "CharlaDev: Charla, Programación y Novedades de IA",
@@ -297,7 +320,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Datasette Charts: Datasette Advent Day 2",
@@ -310,7 +334,8 @@
         "datasette"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "🚨 ¡AVISO PARA TODA LA COMUNIDAD! 🚨",
@@ -321,7 +346,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "The Cost of Making My Game With AI",
@@ -334,7 +360,8 @@
         "desarrollo de videojuegos con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "I Told My Mic I'd Steal Factory's UI. It Typed It All",
@@ -345,7 +372,8 @@
       "topics": [],
       "terms": [],
       "eje": "interfaces",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "What Happens When You Remove The Images From A Vision Benchmark?",
@@ -359,7 +387,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "How Many Agents Should My AI Product Have?",
@@ -373,7 +402,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "La escala de Dan Shapiro",
@@ -387,7 +417,10 @@
         "dark factory"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "¿Por qué la IA siempre te da la razón en todo? 🔴 Platzi Live",
@@ -400,7 +433,8 @@
         "sicofancia en modelos"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "datasette 1.0a47",
@@ -413,7 +447,8 @@
         "datasette"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "I Don't Like Shipping Giant PRs",
@@ -428,7 +463,11 @@
         "pull requests pequenos"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "delegacion",
+        "revision"
+      ]
     },
     {
       "title": "Closing the Agentic Loop — Kent C. Dodds",
@@ -445,7 +484,11 @@
         "registros de decisiones de arquitectura"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "harness",
+        "revision"
+      ]
     },
     {
       "title": "The demand for frontier intelligence",
@@ -460,7 +503,8 @@
         "uso empresarial de ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
@@ -471,7 +515,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Por qué Nvidia es el banco central de la inteligencia artificial",
@@ -484,7 +529,8 @@
         "nvidia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "I Interviewed 40 Of The Best Software Engineering Minds, They All Agreed On This",
@@ -497,7 +543,8 @@
         "ingenieria de software"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Zig gets improved float parser/formatter",
@@ -508,7 +555,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "¿Quién revisa el código que escribe la IA?",
@@ -521,7 +569,10 @@
         "revision de codigo con ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
@@ -534,7 +585,8 @@
         "juegos con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Spring Boot 4 Crash Course",
@@ -547,7 +599,8 @@
         "spring boot"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Laravel Go",
@@ -560,7 +613,8 @@
         "laravel"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "wrong-nebula/forma",
@@ -575,7 +629,8 @@
         "blender"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "I Don't Know Windows. My AI Agents Do.",
@@ -589,7 +644,10 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "no-programadores"
+      ]
     },
     {
       "title": "Add voice without rebuilding the whole pipeline | Andrew Ng #deeplearningai #aiagents #vocalbridge",
@@ -604,7 +662,8 @@
         "agentes de voz"
       ],
       "eje": "interfaces",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "24 cursos gratis en Platzi",
@@ -615,7 +674,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Filtrado el código fuente de Portal 2",
@@ -626,7 +686,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Deja de hacer clones de apps",
@@ -639,7 +700,8 @@
         "portafolio de programador"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "OmniWM: window manager en Mac sin desactivar el SIP",
@@ -650,7 +712,8 @@
       "topics": [],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Split fine-tuning data by date to stop leakage",
@@ -666,7 +729,8 @@
         "fuga de datos"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "How Ramp builds with AI",
@@ -681,7 +745,10 @@
         "router de modelos"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
@@ -692,7 +759,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Claude Projects llegó a Team y Enterprise",
@@ -705,7 +773,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Dive Radio: AI Video & Motion Editing",
@@ -718,7 +787,8 @@
         "edicion de video con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Dive Radio: AI Video & Motion Editing",
@@ -731,7 +801,8 @@
         "edicion de video con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Mistral, Take My Money",
@@ -744,7 +815,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "5 cosas que no sabías que puedes hacer en Canva",
@@ -755,7 +827,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
@@ -771,7 +844,8 @@
         "agentes web visuales"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -786,7 +860,8 @@
         "benchmarks multilingues"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "¡GTA 6 en PC ya es jugable!",
@@ -797,7 +872,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "The Hermes Agent Mistake Almost Everyone Makes",
@@ -812,7 +888,8 @@
         "hermes agent"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "The Hidden Truth Inside Hermes Agent: Just 3 Things",
@@ -828,7 +905,10 @@
         "hermes agent"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Qué es un harness de agentes de IA",
@@ -842,7 +922,10 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "This Photo Came From a 10 Year Old iPhone",
@@ -853,7 +936,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Nemotron Labs Image: An LLM That Draws Token by Token",
@@ -869,7 +953,8 @@
         "generacion de imagenes token a token"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath",
@@ -884,7 +969,8 @@
         "automatizacion robotica de procesos"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Calibration is not Jev AI's moat #JevAI",
@@ -897,7 +983,8 @@
         "calibracion de modelos"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Hermes Agent: Everything You Need to Know (Full Guide)",
@@ -912,7 +999,8 @@
         "hermes agent"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "You Can Build Literally Anything (Alchemy)",
@@ -925,7 +1013,10 @@
         "infraestructura como codigo"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Google Cut Agent Tokens by 80%. Are Your Skill Files Too Long?",
@@ -941,7 +1032,8 @@
         "eficiencia de tokens"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Joint statement on transition to post-quantum cryptography",
@@ -954,7 +1046,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "TinyGo 0.45.0",
@@ -967,7 +1060,8 @@
         "tinygo"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "matheusmongarde/zapflow",
@@ -980,7 +1074,8 @@
         "crm para whatsapp"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
@@ -993,7 +1088,8 @@
         "plugins"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
@@ -1006,7 +1102,8 @@
         "seguridad con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Momentic builds software tests that adapt as products change",
@@ -1022,7 +1119,10 @@
         "pruebas de software con agentes"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": [
+        "delegacion"
+      ]
     },
     {
       "title": "Bringing dots to more people in ChatGPT",
@@ -1037,7 +1137,8 @@
         "asistente proactivo"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -1052,7 +1153,8 @@
         "reconocimiento de voz"
       ],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Warren Buffett has died",
@@ -1063,7 +1165,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Backblaze sending the names of files on B2 to an ad tracker again",
@@ -1074,7 +1177,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Ask HN: Who is hiring? (December 2026)",
@@ -1085,7 +1189,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     },
     {
       "title": "Cryptopocalypse",
@@ -1098,7 +1203,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-03T14:36:23.269Z"
+      "taggedAt": "2026-12-03T14:36:23.269Z",
+      "trabajo": []
     }
   ]
 }

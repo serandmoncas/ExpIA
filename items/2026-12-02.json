@@ -10,7 +10,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "DeepMind's New AI Just Changed Weather Forecasting Forever",
@@ -23,7 +24,8 @@
         "prediccion meteorologica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "69 - ¿Para qué aprender inglés si la IA ya traduce todo?",
@@ -34,7 +36,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Learn What's New in Spring Boot 4 (Course Trailer)",
@@ -47,7 +50,8 @@
         "spring boot"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
@@ -62,7 +66,8 @@
         "pesos abiertos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -75,7 +80,8 @@
         "datasette"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Cierra el año programando en Gemini de la mano de Código Facilito 🎄",
@@ -90,7 +96,8 @@
         "programacion con ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "datasette 1.0a46",
@@ -103,7 +110,8 @@
         "datasette"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Cómo funcionan los embeddings en AI",
@@ -116,7 +124,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "ty 1.0",
@@ -129,7 +138,8 @@
         "type checker python"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Is It Okay To Waste Tokens?",
@@ -143,7 +153,10 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "So about Antigravity...",
@@ -156,7 +169,8 @@
         "antigravity"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Las pruebas ya no son opcionales",
@@ -171,7 +185,10 @@
         "pruebas de software"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "GTA 6 and the weaponization of copyright",
@@ -182,7 +199,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Threat of Superintelligent AI | Lex Fridman Podcast #506",
@@ -195,7 +213,8 @@
         "superinteligencia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "AT Protocol: The Spaces Public Beta is Now Live",
@@ -208,7 +227,8 @@
         "at protocol"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Context Compaction Is Last Year's Problem",
@@ -224,7 +244,10 @@
         "compactacion de contexto"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
@@ -240,7 +263,8 @@
         "ingenieria de software con ia"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
@@ -253,7 +277,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco",
@@ -268,7 +293,8 @@
         "agente de ventas"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
@@ -279,7 +305,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Una IA encontró un error en la criptografía del futuro",
@@ -292,7 +319,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "I Moved the Calculator. The AI Put It Back.",
@@ -307,7 +335,8 @@
         "agente de escritorio"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Así se usa la IA en 2027 (15 usos SALVAJES que nadie te cuenta)",
@@ -318,7 +347,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -331,7 +361,8 @@
         "modelos biologicos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Context Retrieval and Memory for Agents",
@@ -348,7 +379,8 @@
         "memoria de agentes"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "One model call or two? What I measured",
@@ -363,7 +395,8 @@
         "enrutador de modelos"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Accurate scientific data curation and citation verification with Google Antigravity",
@@ -376,7 +409,8 @@
         "antigravity"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "¿Google banea tu cuenta por usar mal Antigravity? Qué pasó y qué evitar",
@@ -389,7 +423,8 @@
         "antigravity"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -404,7 +439,8 @@
         "alianza openai aws"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "¿Un modelo de IA rompió la criptografía?",
@@ -417,7 +453,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
@@ -433,7 +470,8 @@
         "cache de prompts"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "A season on the farm with AI",
@@ -446,7 +484,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Quoting Josh Dunsterville",
@@ -461,7 +500,8 @@
         "grok build"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Ex-Apple Engineer Says Don't Post Bugs Publicly",
@@ -472,7 +512,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
@@ -487,7 +528,8 @@
         "agente de investigacion profunda"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -501,7 +543,10 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "How to update an agent harness from traces, with a human in the loop",
@@ -516,7 +561,11 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": [
+        "harness",
+        "revision"
+      ]
     },
     {
       "title": "How AI is being used in medical research",
@@ -531,7 +580,8 @@
         "investigacion biomedica"
       ],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "OpenAI y Anthropic en apuros: La verdad sobre sus nuevos modelos",
@@ -544,7 +594,8 @@
         "seguridad de modelos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Jared Erondu - What makes a great early stage designer",
@@ -555,7 +606,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Describe tu stack en una frase y tu IA te dibuja toda tu arquitectura 🤯 ¿Cómo? Con la skill de Sta",
@@ -568,7 +620,8 @@
         "skills para agentes"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
@@ -584,7 +637,8 @@
         "observabilidad"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Tiling window manager en Mac: por qué me quedé con OmniWM",
@@ -595,7 +649,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "I Can't Take My iPhone Duo to the Beach",
@@ -606,7 +661,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
@@ -622,7 +678,10 @@
         "dbt"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": [
+        "roles"
+      ]
     },
     {
       "title": "Caveling-2-Mini: Half the Inkling Thinking, Twice as Fast",
@@ -636,7 +695,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Platzi te regala 24 cursos para cerrar el año aprendiendo",
@@ -647,7 +707,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Dropping 50M parameters from GLiNER that we never use",
@@ -660,7 +721,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
@@ -671,7 +733,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "datasette 1.0a45",
@@ -684,7 +749,8 @@
         "datasette"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
@@ -697,7 +763,8 @@
         "algoritmos cuanticos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
@@ -712,7 +779,8 @@
         "cifrado homomorfico"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "Writing a paper is no longer a signal",
@@ -723,7 +791,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
@@ -737,7 +806,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     },
     {
       "title": "AI is now smarter than me",
@@ -748,7 +818,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-02T10:15:14.007Z"
+      "taggedAt": "2026-12-02T10:15:14.007Z",
+      "trabajo": []
     }
   ]
 }

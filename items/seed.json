@@ -15,7 +15,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "¿Por qué usar IA gratis puede salirte caro?",
@@ -30,7 +31,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
@@ -45,7 +47,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -61,7 +64,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Como Dots, Grok Bot o Duet... Pero N8N lo hizo TODO GRATIS con Nod",
@@ -76,7 +80,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -91,7 +96,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
@@ -107,7 +113,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "The matrix multiplication exponent is nine fourths [pdf]",
@@ -122,7 +129,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Three LLM inflection points in twelve months",
@@ -138,7 +146,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "delegacion"
+      ]
     },
     {
       "title": "Agents that learn while they're idle #deeplearningai #aiagents #oracle",
@@ -153,7 +164,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
@@ -168,7 +180,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "How to build and maintain an agentic evaluation",
@@ -183,7 +196,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
@@ -198,7 +214,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
@@ -213,7 +230,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Perplexity and Intelligence",
@@ -228,7 +246,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-27T12:10:42.870Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
@@ -244,7 +263,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Introducing ChatGPT Wallet",
@@ -259,7 +279,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Introducing Gemini 4 Hydrogen",
@@ -274,7 +295,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Build composable, interoperable multi-agent systems with A2A on AWS",
@@ -290,7 +312,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "From prototype to production: Engineering agents with Agent DLC",
@@ -305,7 +328,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Gemini Decisions API",
@@ -321,7 +347,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Quoting Prompting Claude Fable 5.2",
@@ -338,7 +365,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)",
@@ -355,7 +383,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Gemini 4 Carbon is now available",
@@ -371,7 +400,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Decision Models in Hugging Face",
@@ -386,7 +416,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
@@ -402,7 +433,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "confianza"
+      ]
     },
     {
       "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
@@ -417,7 +451,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
@@ -433,7 +470,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Socratic Tutor",
@@ -448,7 +486,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "llm-anthropic 0.31",
@@ -464,7 +503,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-13T20:24:35.722Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Extend Claude Code to remote sessions on Amazon Bedrock AgentCore with security controls",
@@ -480,7 +520,11 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision",
+        "confianza"
+      ]
     },
     {
       "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
@@ -496,7 +540,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Local AI 301: Quantization",
@@ -512,7 +559,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
@@ -527,7 +575,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Four layers of context engineering for production AI agents: How Deep Insight applies them in working code",
@@ -543,7 +592,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Stop guessing how to fix your agent",
@@ -558,7 +610,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
@@ -573,7 +628,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
@@ -589,7 +645,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "⚡️ The 2026 Software Factory Infra Stack — Zach Lloyd, Warp.dev",
@@ -605,7 +662,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "Astra can read and write weights to improve Qwen",
@@ -621,7 +681,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
@@ -636,7 +697,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-11-06T19:54:15.011Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
@@ -652,7 +716,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
@@ -668,7 +733,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "How MoEngage turned over 400 APIs into agent tools with AgentCore Gateway",
@@ -684,7 +750,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "How we detect frontier model misalignment",
@@ -699,7 +766,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "confianza"
+      ]
     },
     {
       "title": "Gemini 4 Carbon: Our next frontier model",
@@ -715,7 +785,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Kimi K3.1 Pro, el modelo abierto... ¿al nivel de Opus?",
@@ -730,7 +801,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Agents on longer tasks need more than one loop",
@@ -745,7 +817,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "delegacion"
+      ]
     },
     {
       "title": "The October inflection point for vibe game development",
@@ -760,7 +835,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "delegacion"
+      ]
     },
     {
       "title": "How Anthropic ships the #1 LLM in the World safely: Separating the Brain from the Hands",
@@ -777,7 +855,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Coding From the Himalayas With an Offline AI Agent",
@@ -792,7 +871,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Genie 4: A new generation of world simulation",
@@ -806,7 +886,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Fix evaluation bias to unlock better models on Amazon Bedrock",
@@ -821,7 +902,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "GPT-6.1 Terra",
@@ -838,7 +922,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Sebastian Raschka's from-scratch video course on building reasoning models",
@@ -854,7 +939,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Groundhog Day for AI agents: Prompt caching patterns for using OpenAI models on Amazon Bedrock",
@@ -870,7 +956,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-30T18:29:23.476Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "AI Is Getting Good at Math. Here’s Why.",
@@ -885,7 +972,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Donating Agent Skills to the Agentic AI Foundation",
@@ -901,7 +989,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "LLMs are making formal software verification feasible at a much larger scale",
@@ -916,7 +1005,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
@@ -931,7 +1023,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "I Turned Structured Output Into a Game 🎮",
@@ -946,7 +1039,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Using LLM for confidence scoring is a bad idea",
@@ -961,7 +1055,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "5 production challenges in multi-agent systems and how Deep Insight solved them",
@@ -976,7 +1073,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Anthropic revela el SECRETO para hacer tu IA 10x más ÚTIL",
@@ -992,7 +1090,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Learn to build better AI Agents through better context",
@@ -1008,7 +1107,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "How To Use Decision Models for Evals",
@@ -1023,7 +1125,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "DeepInfer: High-performance inference framework for DeepSeek models",
@@ -1038,7 +1143,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Fine-tuning GPT-OSS-20B for multilingual reasoning on Amazon SageMaker HyperPod",
@@ -1053,7 +1159,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "30 Months on the Exponential (in Charts)",
@@ -1070,7 +1177,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Mercury 3: Diffusion at scale",
@@ -1085,7 +1193,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "How abliterated models can get you pwned",
@@ -1100,7 +1209,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-23T17:48:04.043Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Introducing Reflection Beam: an open-weight model for agentic coding on AWS",
@@ -1116,7 +1226,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "How the Claude Code team does code review",
@@ -1192,7 +1303,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "AI is mass decompiling games. That's both awesome and scary.",
@@ -1207,7 +1319,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Local AI 202: Get Massive Speed-ups with Speculative Decoding",
@@ -1222,7 +1335,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Gemini 4 Argon: Built to solve your hardest problems",
@@ -1239,7 +1353,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "[AINews] Meta Muse Wonder & Wonder Full: MSL’s Claude 5.5-tier Frontier Model",
@@ -1253,7 +1368,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
@@ -1269,7 +1385,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "Quoting Geoffrey Huntley",
@@ -1284,7 +1401,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "How to Build Your Own AI Agent (Like PewDiePie)",
@@ -1300,7 +1420,8 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": []
     },
     {
       "title": "AI coding agents generate more code, but not more software",
@@ -1316,7 +1437,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "How Anthropic’s Dynamic Workflows Coordinate Claude Agents (Updated with video!)",
@@ -1332,7 +1456,10 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-10-17T16:10:19.158Z",
-      "seeded": true
+      "seeded": true,
+      "trabajo": [
+        "fabricas"
+      ]
     }
   ]
 }

@@ -10,7 +10,8 @@
       "topics": [],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "I Give Each AI Agent Its Own Machine",
@@ -23,7 +24,10 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Todo lo que necesitas saber del nuevo Claude en 20 minutos",
@@ -37,7 +41,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "¿Y ahora qué?",
@@ -50,7 +55,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "⚡️Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
@@ -66,7 +72,8 @@
         "computadora dentro de un llm"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "I'd Pick the MacBook Over My iPhone Duo",
@@ -77,7 +84,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "UI optimista y rollback: qué pasa cuando no hay milanesa",
@@ -91,7 +99,8 @@
         "local-first"
       ],
       "eje": "interfaces",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "The True Cost of AI Coding — Scott Tolinski, Syntax",
@@ -104,7 +113,10 @@
         "programacion asistida por ia"
       ],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "desgaste"
+      ]
     },
     {
       "title": "uguetes con IA prohibidos en Nueva York",
@@ -115,7 +127,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "My Cloud Machine Cost $2.37 for the Whole Session",
@@ -128,7 +141,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Probé la IA SIN CENSURA… y parece ILEGAL: Así la usé GRATIS",
@@ -141,7 +155,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "How I built a fine-tuning dataset from 23,000 chat messages",
@@ -154,7 +169,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Siguen llegando PRs a Claude Code Templates",
@@ -167,7 +183,10 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Cuando tu hijo prefiere aprender",
@@ -178,7 +197,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "I Want to Watch AI Labs Prompt Live",
@@ -191,7 +211,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Tipos de personas usando IA",
@@ -202,7 +223,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "My iPhone Photo Glows on This Screen",
@@ -213,7 +235,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Google account banned due to Gemini usage?",
@@ -226,7 +249,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "SenseNova Loop-9B: The In-Between Looped Model",
@@ -240,7 +264,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
@@ -254,7 +279,10 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "confianza"
+      ]
     },
     {
       "title": "Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan",
@@ -269,7 +297,11 @@
         "fabricas de software"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "fabricas",
+        "revision"
+      ]
     },
     {
       "title": "Le instalé linux y cambió completamente...",
@@ -282,7 +314,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "DevTalles 282 - Software factories: ¿fábricas de software sin humanos?",
@@ -297,7 +330,10 @@
         "fabricas de software"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "Why calibrated AI decisions matter to engineers #JevAI",
@@ -310,7 +346,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Qué hacen dos programadores con la IA cuando nadie los ve",
@@ -323,7 +360,11 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "delegacion",
+        "revision"
+      ]
     },
     {
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
@@ -336,7 +377,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Watch My AI Software Factory Ship Your Ideas LIVE",
@@ -351,7 +393,11 @@
         "fabricas de software"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "fabricas",
+        "delegacion"
+      ]
     },
     {
       "title": "Aprende a hacer rewind con Claude",
@@ -364,7 +410,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Cómo hablarle a IA según tu personalidad",
@@ -377,7 +424,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "La IA es un clonador con esteroides #ia",
@@ -388,7 +436,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "I Almost Cussed on Stream Over This Screen",
@@ -399,7 +448,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Aprende a dirigir a Claude",
@@ -413,7 +463,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "PocketBase has moved off GitHub",
@@ -424,7 +475,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Pregúntale el porqué a la IA",
@@ -435,7 +487,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "aprendizaje"
+      ]
     },
     {
       "title": "About to Get Eaten by This Leopard",
@@ -446,7 +501,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "¡Qué crédito le darías a Claude?",
@@ -457,7 +513,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Show HN: I made a tiny live replica of SFO",
@@ -468,7 +525,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday",
@@ -483,7 +541,8 @@
         "autocompletado de acciones"
       ],
       "eje": "interfaces",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "\"This message has been on the screen for almost two hours now.\"",
@@ -494,7 +553,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Cómo hacer proyectos CREATIVOS con Claude (de meses a horas)",
@@ -507,7 +567,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Las mejores skills y prompts",
@@ -521,7 +582,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "I Couldn't Find the Shutdown Button on HomeView",
@@ -532,7 +594,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -545,7 +608,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "La IA escribió el fix, pero el que aprueba soy yo",
@@ -556,7 +620,10 @@
       "topics": [],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Fine-tuning a model that beats Jev AI was surprisingly easy #JevAI",
@@ -569,7 +636,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "De Anthropic a OpenAI: ¿quién más se va?",
@@ -580,7 +648,8 @@
       "topics": [],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "An increasing in design work?",
@@ -591,7 +660,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "roles"
+      ]
     },
     {
       "title": "Your AI Agents Are Paying Twice to Read the Same Thing",
@@ -605,7 +677,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Why CarPlay Knows Who's Calling on a Locked iPhone",
@@ -616,7 +689,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "What makes a productive engineer now",
@@ -627,7 +701,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "roles"
+      ]
     },
     {
       "title": "Noche Tech con Carlos Haro",
@@ -638,7 +715,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Usa shortcuts en Claude code",
@@ -651,7 +729,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Por qué Nvidia es la empresa más importante del mundo",
@@ -662,7 +741,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "¡GTA VI para PC es una realidad! 🤯 Pero no es oficial de Rockstar... Varios programadores han cons",
@@ -673,7 +753,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "I Bought an iPhone Duo for One App",
@@ -684,7 +765,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo",
@@ -699,7 +781,10 @@
         "llm como juez"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "HARU-4B - Live Voice AI You Can Run Locally",
@@ -714,7 +799,8 @@
         "ia de voz"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "The two questions an AI agent router has to answer",
@@ -728,7 +814,8 @@
       ],
       "terms": [],
       "eje": "arquitectura",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -741,7 +828,8 @@
         "modelos gguf maliciosos"
       ],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Farewell",
@@ -752,7 +840,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
@@ -765,7 +854,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Uriel y Alex responden tus preguntas en el cierre de BLACK FRIDAY",
@@ -776,7 +866,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Así TRABAJO con IA: mis herramientas, mi nuevo sitio y el taller 2027 ¡abre Inscripciones! | EN VIVO",
@@ -787,7 +878,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Ingeniería de Datos asistida por agentes - Curso en vivo",
@@ -800,7 +894,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "datasette-charts-pie 0.1a0",
@@ -811,7 +906,8 @@
       "topics": [],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "[AINews] Inside the exploding Coding Data Market",
@@ -824,7 +920,8 @@
         "datos de entrenamiento"
       ],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
@@ -837,7 +934,8 @@
         "datos de entrenamiento"
       ],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "datasette-charts 0.5a0",
@@ -848,7 +946,8 @@
       "topics": [],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "RAG y búsqueda vectorial con Azure Database for PostgreSQL",
@@ -863,7 +962,8 @@
       ],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "Tidal: elimina 29 millones de canciones con IA",
@@ -874,7 +974,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     },
     {
       "title": "2 cosas antes de mandar tu pull request #programacion",
@@ -885,7 +986,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "datasette-charts 0.4a0",
@@ -896,7 +1000,8 @@
       "topics": [],
       "terms": [],
       "eje": "herramientas",
-      "taggedAt": "2026-11-29T23:31:43.774Z"
+      "taggedAt": "2026-11-29T23:31:43.774Z",
+      "trabajo": []
     }
   ]
 }

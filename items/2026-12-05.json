@@ -10,7 +10,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Quoting Joint statement from OpenAI and Anthropic",
@@ -23,7 +24,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Cada vez le dejamos más cosas a la IA: el código, los tests, los commits… y hasta decidir cómo resol",
@@ -36,7 +38,11 @@
         "atrofia cognitiva"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "delegacion",
+        "desgaste"
+      ]
     },
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -49,7 +55,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "El precio por token no te dice cuánto cuesta la tarea",
@@ -64,7 +71,8 @@
         "costo por tarea"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Anthropic Just Open Sourced Knowledge Wiki: Haiku Within a Point of Sonnet at 1/15 the Cost",
@@ -80,7 +88,8 @@
         "base de conocimiento para agentes"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Este skill revisa si tu proyecto está listo para la criptografía post-cuántica",
@@ -95,7 +104,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Por qué el temor cuántico de la criptografía",
@@ -108,7 +118,8 @@
         "criptografia post-cuantica"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Paid, owned y earned media",
@@ -119,7 +130,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Fingerprints on My HomeView Already (Day One)",
@@ -130,7 +142,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Is your code a cheese shop or a supermarket?",
@@ -141,7 +154,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "¿Qué pasó en las noticias de IA y tech esta semana?",
@@ -152,7 +166,8 @@
       "topics": [],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Should You Panic About Post-Quantum Encryption? | PTFW Ep. 3",
@@ -165,7 +180,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Amazon lanza Ergo, su IA abierta para programar: ¿mejor que Opus 5.5?",
@@ -181,7 +197,8 @@
         "modelos de pesos abiertos"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "The SQLite Mistake That Kills Your Vercel Deploy",
@@ -196,7 +213,8 @@
         "serverless"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "2 Files That Finally Make Claude Code Follow Rules",
@@ -212,7 +230,10 @@
         "archivos de instrucciones para agentes"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "I Don't Mind Using Notion to Run My Business",
@@ -223,7 +244,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Why adopting AI is not like adopting React",
@@ -236,7 +258,8 @@
         "adopcion de ia en empresas"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
@@ -251,7 +274,10 @@
         "diseno de producto con ia"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "roles"
+      ]
     },
     {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
@@ -262,7 +288,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "I Want to Win $25,000 With This Game",
@@ -273,7 +300,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "no-programadores"
+      ]
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -286,7 +316,8 @@
         "criptografia post-cuantica"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Quoting Lawrence Lessig",
@@ -297,7 +328,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "FreeHand",
@@ -308,7 +340,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Your MCP Server Is Why Your Agent Keeps Failing",
@@ -324,7 +357,8 @@
         "argumentos de herramientas"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
@@ -337,7 +371,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -350,7 +385,8 @@
         "conjetura de poincare"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Hello, Wrap! (my AI-first video recorder for MacOS)",
@@ -363,7 +399,8 @@
         "grabador de video con ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
@@ -378,7 +415,11 @@
         "data warehouse"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "harness",
+        "roles"
+      ]
     },
     {
       "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
@@ -389,7 +430,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Conoce los nuevos modelos de Gemini 4 (Hydrogen, Argon, Carbon y Neon) 🧪🚀 y aprende a usarlos para",
@@ -402,7 +444,8 @@
       ],
       "terms": [],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
@@ -415,7 +458,8 @@
         "webassembly"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Agentic RAG runs up a token bill on every question",
@@ -431,7 +475,8 @@
         "ejecucion local de modelos"
       ],
       "eje": "arquitectura",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Best platform for production RAG across documents, tables, and images",
@@ -447,7 +492,8 @@
         "plataforma de datos para ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "¡Arrancamos! 12 días de Gemini - Construyendo con IA",
@@ -460,7 +506,8 @@
       ],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Why Models Played A 3D Game Best As JSON",
@@ -476,7 +523,8 @@
         "formato de entrada"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
@@ -487,7 +535,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
@@ -498,7 +547,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "A billion deployments every four months #ai #shipfast #vercel",
@@ -509,7 +559,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Are Evals Worth Learning For Your Career?",
@@ -524,7 +575,11 @@
         "ingeniero desplegado en el cliente"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "roles",
+        "revision"
+      ]
     },
     {
       "title": "The 3D revolution is here",
@@ -535,7 +590,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "¿Qué es una dark factory?",
@@ -548,7 +604,11 @@
         "dark factory"
       ],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "fabricas",
+        "revision"
+      ]
     },
     {
       "title": "Build Your First AI Agent Team in Java with Spring AI Agent",
@@ -564,7 +624,8 @@
         "spring ai"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Claude still falls for old jailbreak exploits",
@@ -580,7 +641,8 @@
         "jailbreak"
       ],
       "eje": "novedades",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Rare books destroyed in truck crash, upending Oakland man's future",
@@ -591,7 +653,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Into which trinitarian heresy hath ye fallen?",
@@ -602,7 +665,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -613,7 +677,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "okimesem1983/blender-ai-mcp-addon",
@@ -629,7 +694,8 @@
         "blender"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "rinbayconra1977/mit-institute-free-ai-api",
@@ -645,7 +711,8 @@
         "api de modelos gratuita"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": []
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -658,7 +725,10 @@
         "plataforma interna de ia"
       ],
       "eje": "herramientas",
-      "taggedAt": "2026-12-05T19:56:31.756Z"
+      "taggedAt": "2026-12-05T19:56:31.756Z",
+      "trabajo": [
+        "delegacion"
+      ]
     }
   ]
 }
