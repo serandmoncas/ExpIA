@@ -13,6 +13,9 @@ export default function RadarPage() {
         <p className="text-muted-foreground">
           Cada semana, un agente revisa fuentes curadas y propone lo que vale la pena conocer. Una persona revisa cada informe antes de publicarlo.
         </p>
+        <p className="text-sm">
+          <Link href="/radar/trabajo" className="underline underline-offset-4">El trabajo con IA: la conversación semana a semana →</Link>
+        </p>
       </header>
       {reports.length === 0 ? (
         <p className="text-muted-foreground">Aún no hay informes.</p>

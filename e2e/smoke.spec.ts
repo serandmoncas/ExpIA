@@ -165,3 +165,16 @@ test('un informe con tendencias muestra la tarjeta y Para aprender', async ({ pa
   await expect(page.getByTestId('trend-card').first()).toBeVisible()
   await expect(page.getByTestId('trend-learn').first()).toContainText('Para aprender')
 })
+
+test('/radar/trabajo muestra el aviso de que mide la conversación, no el mercado laboral', async ({ page }) => {
+  await page.goto('/radar/trabajo')
+  await expect(page.getByRole('heading', { name: 'El trabajo con IA', level: 1 })).toBeVisible()
+  await expect(page.getByTestId('trabajo-aviso')).toContainText('no el mercado laboral')
+  await expect(page.getByText('Aún no hay semanas con sección de trabajo.')).toBeVisible()
+})
+
+test('/radar enlaza a /radar/trabajo', async ({ page }) => {
+  await page.goto('/radar')
+  await page.getByRole('link', { name: /El trabajo con IA/ }).click()
+  await expect(page).toHaveURL(/\/radar\/trabajo$/)
+})

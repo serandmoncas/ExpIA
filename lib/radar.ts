@@ -68,3 +68,8 @@ export function weeksSince(week: string, since: string): number {
   const days = (Date.parse(`${week}T00:00:00Z`) - Date.parse(`${since}T00:00:00Z`)) / 86_400_000
   return Math.floor(days / 7) + 1
 }
+
+/** Informes con sección «El trabajo con IA», del más nuevo al más viejo. */
+export function reportsWithTrabajo(reports: Report[]): Report[] {
+  return reports.filter((r) => r.trabajo).sort((a, b) => b.week.localeCompare(a.week))
+}
