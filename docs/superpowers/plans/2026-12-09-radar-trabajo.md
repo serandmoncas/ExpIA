@@ -37,7 +37,7 @@
 
 ---
 
-### Tarea 1: Subtemas y etiquetado de trabajo
+### Task 1: Subtemas y etiquetado de trabajo
 
 **Archivos:**
 - Modificar: `lib/content/enums.ts` (junto a `EJES`, línea 34)
@@ -69,7 +69,7 @@
 - [ ] **Paso 4:** `npx vitest run tests/radar-tag.test.ts`. Esperado: PASAN. Después corre `npm test`: tiene que quedar todo en verde.
 - [ ] **Paso 5: commit** `feat(radar): subtemas de trabajo en el etiquetador`.
 
-### Tarea 2: Reetiquetado diario y script de una sola vez
+### Task 2: Reetiquetado diario y script de una sola vez
 
 **Archivos:**
 - Modificar: `scripts/radar/daily.ts` (bucle `pending`, líneas ~58–65)
@@ -93,7 +93,7 @@
 - [ ] **Paso 4:** los mismos tests y `npm test`. Esperado: PASAN.
 - [ ] **Paso 5: commit** `feat(radar): reetiquetado de trabajo diario y backfill manual`.
 
-### Tarea 3: Conteos y candidatos de trabajo
+### Task 3: Conteos y candidatos de trabajo
 
 **Archivos:**
 - Crear: `scripts/radar/trabajo.ts`
@@ -122,7 +122,7 @@
 - [ ] **Paso 4:** el mismo comando y `npm test`. Esperado: PASAN.
 - [ ] **Paso 5: commit** `feat(radar): conteos y candidatos de trabajo`.
 
-### Tarea 4: Juez, validación, esquema y pipeline
+### Task 4: Juez, validación, esquema y pipeline
 
 **Archivos:**
 - Modificar: `scripts/radar/judge.ts` (esquema, `EMPTY_JUDGEMENT`, `JudgeInput`, `SYSTEM_PROMPT`, `buildUserMessage`)
@@ -167,7 +167,7 @@
 - [ ] **Paso 4:** los mismos tests, `npm test` y `npx tsc --noEmit`. Esperado: PASAN.
 - [ ] **Paso 5: commit** `feat(radar): sección semanal de trabajo en el juez y el informe`.
 
-### Tarea 5: Sección en el informe y página `/radar/trabajo`
+### Task 5: Sección en el informe y página `/radar/trabajo`
 
 **Archivos:**
 - Crear: `components/trabajo-section.tsx`, `components/trabajo-series.tsx`, `app/radar/trabajo/page.tsx`
@@ -201,7 +201,7 @@
 - [ ] **Paso 4:** los mismos comandos y `npm test`. Esperado: PASAN.
 - [ ] **Paso 5: commit** `feat(radar): página del trabajo con IA y sección en el informe`.
 
-### Tarea 6: Fuentes sobre trabajo
+### Task 6: Fuentes sobre trabajo
 
 **Archivos:**
 - Modificar: `content/sources.yaml` (personas como `content/people/<id>.mdx` con `feeds.rss`, si el esquema de personas lo pide)
