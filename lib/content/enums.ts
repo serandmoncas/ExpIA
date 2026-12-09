@@ -32,6 +32,22 @@ export type ProposalType = (typeof PROPOSAL_TYPES)[number]
 export type SourceKind = (typeof SOURCE_KINDS)[number]
 
 export const EJES = ['arquitectura', 'herramientas', 'novedades', 'interfaces'] as const
+// Subtemas del lente «trabajo con IA»: 0 a 2 por pieza. No es un eje.
+export const TRABAJO_SUBTEMAS = ['delegacion', 'revision', 'harness', 'fabricas', 'roles', 'aprendizaje', 'desgaste', 'no-programadores', 'confianza'] as const
+export type TrabajoSubtema = (typeof TRABAJO_SUBTEMAS)[number]
+
+export const TRABAJO_INFO: Record<TrabajoSubtema, { label: string; definicion: string }> = {
+  delegacion: { label: 'Delegar en agentes', definicion: 'Cómo las personas pasan de pedir respuestas a encargar tareas completas a agentes, y cómo las supervisan' },
+  revision: { label: 'Revisión y verificación', definicion: 'Cómo se revisa, aprueba o verifica el trabajo hecho por IA: code review, evals del trabajo, riesgo de fusión' },
+  harness: { label: 'El entorno del agente', definicion: 'Cómo se configura el entorno de trabajo del agente: harness, AGENTS.md, skills, permisos, contexto como práctica de trabajo' },
+  fabricas: { label: 'Fábricas y equipos de agentes', definicion: 'Procesos donde agentes toman tickets y producen cambios con poca intervención humana; agentes como compañeros de equipo' },
+  roles: { label: 'Roles y empleo', definicion: 'Cómo cambian los puestos, las habilidades valoradas, la contratación, los despidos y los oficios nuevos' },
+  aprendizaje: { label: 'Juniors y formación', definicion: 'Cómo se aprende el oficio y cómo se forma a quien empieza cuando la IA hace el trabajo de entrada' },
+  desgaste: { label: 'Costo humano', definicion: 'Estrés, agotamiento, pérdida de flujo, ansiedad o satisfacción de trabajar con IA' },
+  'no-programadores': { label: 'Construir sin programar', definicion: 'Personas de otros oficios que construyen software o automatizan su trabajo con IA' },
+  confianza: { label: 'Confianza y control', definicion: 'Autonomía de los agentes, control humano, seguridad del trabajo con agentes y regulación del uso en el trabajo' },
+}
+
 // semana = arranque en frío ("tema de la semana")
 export const TREND_KINDS = ['nueva', 'sube', 'semana'] as const
 

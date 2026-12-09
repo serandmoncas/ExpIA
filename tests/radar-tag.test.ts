@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest'
-import { normalizeTerm, tagItems, TAG_MODEL } from '@/scripts/radar/tag'
+import { normalizeTerm, tagItems, needsTagging, TAG_MODEL } from '@/scripts/radar/tag'
+import { TRABAJO_INFO, TRABAJO_SUBTEMAS } from '@/lib/content/enums'
 import type { ArchivedItem } from '@/scripts/radar/archive'
 import type { JudgeClient } from '@/scripts/radar/judge'
 
@@ -8,7 +9,7 @@ const mk = (n: number): ArchivedItem => ({
   title: `t${n}`, url: `https://x.example/${n}`, source: 's', publishedAt: '2026-11-27T00:00:00.000Z', excerpt: '',
   topics: [], terms: [], eje: null, taggedAt: null,
 })
-type Tagged = { url: string; topics: string[]; terms: string[]; eje: string | null }
+type Tagged = { url: string; topics: string[]; terms: string[]; eje: string | null; trabajo?: string[] }
 
 function fake(handler: (params: Record<string, unknown>, call: number) => { stop_reason?: string; parsed_output: { items: Tagged[] } | null }) {
   const calls: Record<string, unknown>[] = []
@@ -69,5 +70,40 @@ describe('tagItems', () => {
     await tagItems(client, [mk(1)], ['a'], NOW)
     expect(calls[0].model).toBe(TAG_MODEL)
     expect(TAG_MODEL).toBe('claude-haiku-5-5')
+  })
+})
+
+describe('trabajo', () => {
+  it('pide trabajo con las definiciones en el prompt', async () => {
+    const { client, calls } = fake(() => ({ parsed_output: { items: [] } }))
+    await tagItems(client, [mk(1)], ['a'], NOW)
+    for (const id of TRABAJO_SUBTEMAS) expect(calls[0].system as string).toContain(TRABAJO_INFO[id].definicion)
+  })
+  it('guarda hasta 2 subtemas válidos y descarta los desconocidos', async () => {
+    const { client } = fake(() => ({ parsed_output: { items: [{ url: mk(1).url, topics: [], terms: [], eje: null, trabajo: ['revision', 'inventado', 'roles', 'desgaste'] }] } }))
+    expect((await tagItems(client, [mk(1)], [], NOW))[0].trabajo).toEqual(['revision', 'roles'])
+  })
+  it('lista vacía cuando el modelo dice que no trata de trabajo', async () => {
+    const { client } = fake(() => ({ parsed_output: { items: [{ url: mk(1).url, topics: [], terms: [], eje: null, trabajo: [] }] } }))
+    expect((await tagItems(client, [mk(1)], [], NOW))[0].trabajo).toEqual([])
+  })
+  it('si el lote falla, trabajo queda ausente', async () => {
+    const { client } = fake(() => ({ parsed_output: null }))
+    const [r] = await tagItems(client, [mk(1)], [], NOW)
+    expect('trabajo' in r).toBe(false)
+  })
+  it('solo agrega trabajo a una pieza ya etiquetada', async () => {
+    const prev: ArchivedItem = { ...mk(1), topics: ['agents'], eje: 'herramientas', taggedAt: '2026-12-01T00:00:00.000Z' }
+    const { client } = fake(() => ({ parsed_output: { items: [{ url: prev.url, topics: ['otro'], terms: ['x'], eje: 'novedades', trabajo: ['delegacion'] }] } }))
+    const [r] = await tagItems(client, [prev], ['agents', 'otro'], NOW)
+    expect(r.topics).toEqual(['agents'])
+    expect(r.eje).toBe('herramientas')
+    expect(r.taggedAt).toBe('2026-12-01T00:00:00.000Z')
+    expect(r.trabajo).toEqual(['delegacion'])
+  })
+  it('needsTagging', () => {
+    expect(needsTagging(mk(1))).toBe(true)
+    expect(needsTagging({ ...mk(1), taggedAt: 'x' })).toBe(true)
+    expect(needsTagging({ ...mk(1), taggedAt: 'x', trabajo: [] })).toBe(false)
   })
 })

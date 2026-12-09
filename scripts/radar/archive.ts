@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import type { Eje } from '@/lib/content/enums'
+import type { Eje, TrabajoSubtema } from '@/lib/content/enums'
 import type { Report } from '@/lib/content/types'
 import { normalizeUrl, type RawItem } from './collect'
 
@@ -9,6 +9,8 @@ export interface ArchivedItem extends RawItem {
   terms: string[]
   eje: Eje | null
   taggedAt: string | null
+  // ausente = sin etiquetar para trabajo; [] = no trata del trabajo
+  trabajo?: TrabajoSubtema[]
   seeded?: true
 }
 
