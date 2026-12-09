@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import {
   KINDS, AUDIENCES, LEVELS, STATUSES, LICENSES, PRICINGS, LANGUAGES, PERSON_KINDS, HIGHLIGHT_FORMATS,
-  RELEVANCES, PROPOSAL_TYPES, GENERATORS, EJES, TREND_KINDS,
+  RELEVANCES, PROPOSAL_TYPES, GENERATORS, EJES, TREND_KINDS, TRABAJO_SUBTEMAS,
 } from './enums'
 import { parseReleased } from '@/lib/dates'
 
@@ -192,6 +192,37 @@ const followUpSchema = z
   })
   .strict()
 
+// Sección «El trabajo con IA»: piezas elegidas por el juez y cifras que calcula el código
+export const trabajoSectionSchema = z
+  .object({
+    lectura: z.string().min(1).max(400),
+    items: z
+      .array(
+        z
+          .object({
+            title: z.string().min(1),
+            url,
+            source: id,
+            publishedAt: added,
+            subtema: z.enum(TRABAJO_SUBTEMAS),
+            summary: z.string().min(1).max(280),
+          })
+          .strict(),
+      )
+      .min(2)
+      .max(5),
+    conteos: z
+      .object({
+        subtemas: z
+          .object(Object.fromEntries(TRABAJO_SUBTEMAS.map((k) => [k, z.object({ piezas: mentionsSchema, fuentes: mentionsSchema }).strict()])) as Record<(typeof TRABAJO_SUBTEMAS)[number], z.ZodObject<{ piezas: typeof mentionsSchema; fuentes: typeof mentionsSchema }, 'strict'>>)
+          .strict(),
+        total: mentionsSchema,
+        history: z.number().int().min(0).max(8),
+      })
+      .strict(),
+  })
+  .strict()
+
 export const radarFrontmatterSchema = z
   .object({
     week: added,
@@ -204,6 +235,7 @@ export const radarFrontmatterSchema = z
     cooled: z.array(followUpSchema).default([]),
     // semanas de historial del archivo; solo lo escribe el radar con archivo
     history: z.number().int().min(0).max(8).optional(),
+    trabajo: trabajoSectionSchema.optional(),
     generated: z.object({ by: z.enum(GENERATORS), model: z.string().optional(), at: z.string().min(1) }).strict(),
   })
   .strict()
@@ -212,5 +244,6 @@ export type Source = z.infer<typeof sourceSchema>
 export type RadarFrontmatter = z.infer<typeof radarFrontmatterSchema>
 export type ReportItem = RadarFrontmatter['items'][number]
 export type Proposal = RadarFrontmatter['proposals'][number]
+export type TrabajoSection = z.infer<typeof trabajoSectionSchema>
 export type TrendEntry = z.infer<typeof trendSchema>
 export type FollowUp = z.infer<typeof followUpSchema>

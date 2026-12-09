@@ -2,9 +2,10 @@ import type Anthropic from '@anthropic-ai/sdk'
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
 // El helper del SDK solo acepta esquemas de zod 4; zod 3.25 los incluye en la subruta zod/v4
 import { z } from 'zod/v4'
-import { EJES, KINDS, AUDIENCES, LEVELS, STATUSES, HIGHLIGHT_FORMATS, RELEVANCES } from '@/lib/content/enums'
+import { EJES, TRABAJO_SUBTEMAS, KINDS, AUDIENCES, LEVELS, STATUSES, HIGHLIGHT_FORMATS, RELEVANCES } from '@/lib/content/enums'
 import type { RawItem } from './collect'
 import type { Candidate, Key } from './trends'
+import type { ConteosTrabajo, TrabajoCandidato } from './trabajo'
 import type { TrendKind } from '@/lib/content/enums'
 
 export const MODEL = 'claude-opus-5-5'
@@ -61,11 +62,15 @@ export const judgementSchema = z.object({
       path: z.string().nullable(),
     }),
   })),
+  trabajo: z.object({
+    lectura: z.string(),
+    items: z.array(z.object({ url: z.string(), subtema: z.enum(TRABAJO_SUBTEMAS), summary: z.string() })),
+  }).nullable(),
 })
 
 export type Judgement = z.infer<typeof judgementSchema>
 
-export const EMPTY_JUDGEMENT: Judgement = { summary: '', items: [], statusChanges: [], newNodes: [], highlights: [], trends: [] }
+export const EMPTY_JUDGEMENT: Judgement = { summary: '', items: [], statusChanges: [], newNodes: [], highlights: [], trends: [], trabajo: null }
 
 export interface JudgeInput {
   items: RawItem[]
@@ -74,6 +79,7 @@ export interface JudgeInput {
   categories: { id: string; label: string }[]
   candidates: { key: Key; kind: TrendKind; mentions: number[]; creators: number; samples: Candidate['samples'] }[]
   paths: { id: string; title: string; nodes: string[] }[]
+  trabajo?: { candidatos: TrabajoCandidato[]; conteos: ConteosTrabajo }
 }
 
 export type JudgeClient = { beta: { messages: Pick<Anthropic['beta']['messages'], 'parse'> } }
@@ -92,9 +98,10 @@ Recibes el catálogo actual (nodos con su estado), los referentes y los ítems p
 4. newNodes: conceptos o herramientas significativos que aún no están en el catálogo (máximo 3). Escribe en español las tres secciones: purpose (para qué sirve), usage (cómo se usa) y nonTechnical (explicación para no técnicos), cada una de 1 a 3 párrafos en Markdown sin títulos. category, requires y related solo con IDs existentes; released en formato YYYY-MM; status emerging o rising; summary de máximo 160 caracteres; id en kebab-case.
 5. highlights: recursos destacados para un referente (máximo 5), solo con ítems cuya fuente (source) es ese referente.
 6. trends: hasta 5 tendencias, elegidas solo entre los candidatos de la sección "Candidatos a tendencia". Usa sus key tal cual; si varias claves son sinónimos o el mismo concepto, agrúpalas en una sola tendencia. Para cada una: label en español; eje (arquitectura, herramientas, novedades o interfaces, o null si ninguno aplica); summary de máximo 280 caracteres sobre por qué importa a quien desarrolla software con IA; evidence con 2 a 5 URLs tomadas de los samples; y learn con node (un nodo del catálogo o el id de un newNodes de esta misma respuesta, o null), videos (1 o 2 URLs de los samples cuya fuente sea un referente) y path (la ruta que contenga ese nodo, o null). Prefiere menos tendencias con evidencia sólida; un lanzamiento de una sola semana no es una tendencia.
+7. trabajo: de 3 a 5 piezas elegidas solo entre los "Candidatos de trabajo", que muestran cómo se trabaja con IA (no qué herramientas existen). Para cada una: la url tal cual, el subtema (uno de los que la pieza ya trae) y un summary de máximo 280 caracteres que diga qué revela sobre cómo trabajamos, no qué es la herramienta. Además, la lectura: 2 o 3 frases, máximo 400 caracteres, que usa solo cifras de la tabla de conteos (el último valor de cada arreglo es esta semana); no inventes ni calcules otras. Una pieza no puede repetirse en items. Sin candidatos, devuelve null.
 
 Reglas:
-- Usa solo URLs que aparezcan en la lista de ítems o en los samples de los candidatos. Cualquier otra URL se descarta.
+- Usa solo URLs que aparezcan en la lista de ítems o en los samples de los candidatos. Cualquier otra URL se descarta. Las URLs de trabajo salen solo de los "Candidatos de trabajo".
 - Cada propuesta necesita evidencia: URLs de ítems de esta semana.
 - Prefiere no proponer a proponer con poca evidencia. Una semana sin cambios es un resultado válido.
 - Ignora ofertas de empleo, contenido promocional sin sustancia y noticias sin relación con la IA.`
@@ -106,6 +113,12 @@ export function buildUserMessage(input: JudgeInput): string {
     '## Referentes', JSON.stringify(input.people),
     '## Candidatos a tendencia', JSON.stringify(input.candidates),
     '## Rutas', JSON.stringify(input.paths),
+    ...(input.trabajo
+      ? [
+          '## Candidatos de trabajo', JSON.stringify(input.trabajo.candidatos),
+          '## Conteos de trabajo (8 semanas, [7] = esta semana)', JSON.stringify(input.trabajo.conteos),
+        ]
+      : []),
     `## Ítems de los últimos 7 días (${input.items.length})`, JSON.stringify(input.items),
   ].join('\n\n')
 }

@@ -288,6 +288,24 @@ const trend = (over: Record<string, string> = {}) => {
 }
 const followUp = '{ keys: [mcp], label: "MCP", since: 2026-10-16, creators: 2, mentions: [0, 0, 0, 0, 1, 1, 1, 1] }'
 
+const trabajoFm = (extra = '') => `{ lectura: "Se habló de revisión.", items: [${[1, 2].map((n) => `{ title: "T${n}", url: "https://example.com/t${n}", source: p, publishedAt: 2026-10-20, subtema: revision, summary: "Revela algo." }`).join(', ')}], conteos: { subtemas: { ${['delegacion', 'revision', 'harness', 'fabricas', 'roles', 'aprendizaje', 'desgaste', 'no-programadores', 'confianza'].map((k) => `${k}: { piezas: [0, 0, 0, 0, 0, 0, 1, 3], fuentes: [0, 0, 0, 0, 0, 0, 1, 2] }`).join(', ')} }, total: [0, 0, 0, 0, 0, 0, 5, 9], history: 2 }${extra} }`
+
+describe('loadCatalog: trabajo del radar', () => {
+  it('un informe sin trabajo sigue cargando', () => {
+    const cat = loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23') }))
+    expect(cat.reports[0].trabajo).toBeUndefined()
+  })
+  it('un informe con trabajo lo carga', () => {
+    const cat = loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23', { trabajo: trabajoFm() }) }))
+    expect(cat.reports[0].trabajo!.items).toHaveLength(2)
+    expect(cat.reports[0].trabajo!.conteos.subtemas.revision.piezas[7]).toBe(3)
+  })
+  it('rechaza una sección con una sola pieza', () => {
+    const one = trabajoFm().replace(/\{ title: "T2"[^}]*\}/, '').replace('}, , ', '}, ').replace(/\},\s*\]/, '}]')
+    expect(() => loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23', { trabajo: one }) }))).toThrow()
+  })
+})
+
 describe('loadCatalog: tendencias del radar', () => {
   it('un informe sin trends ni continuing ni cooled sigue siendo válido', () => {
     const cat = loadCatalog(withRadar({ '2026-10-23': reportFile('2026-10-23') }))

@@ -8,6 +8,7 @@ import type { RadarFrontmatter } from '@/lib/content/schema'
 import type { FetchFn } from '@/scripts/radar/fetch-sources'
 import type { Judgement, JudgeClient } from '@/scripts/radar/judge'
 import { loadCatalog } from '@/lib/content/load'
+import { TRABAJO_INFO } from '@/lib/content/enums'
 import { BASE_FILES, PERSON, makeDir } from './helpers/radar-content'
 
 const fixture = (name: string) => fs.readFileSync(path.join(process.cwd(), 'tests/fixtures/radar', name), 'utf8')
@@ -36,6 +37,7 @@ const JUDGEMENT: Judgement = {
   newNodes: [],
   highlights: [{ personId: 'p', url: 'https://www.youtube.com/watch?v=abc123', format: 'video', topic: 'mcp', reason: 'Buen video' }],
   trends: [],
+  trabajo: null,
 }
 
 function fakeClient(result: Judgement) {
@@ -220,6 +222,65 @@ describe('runRadar con archivo', () => {
   })
 })
 
+const TRABAJO_ITEMS = [
+  archived('p', 1, { trabajo: ['revision'] }), archived('q', 1, { trabajo: ['revision', 'harness'] }), archived('r', 2),
+  archived('blog', 2, { url: 'https://blog.example.com/sin-etiqueta', topics: [], terms: [] }),
+]
+const TRABAJO_JUDGEMENT: Judgement = {
+  ...TREND_JUDGEMENT, items: [], trends: [],
+  trabajo: {
+    lectura: 'La revisión de código de agentes ganó terreno.',
+    items: [
+      { url: 'https://www.youtube.com/watch?v=p1', subtema: 'revision', summary: 'Muestra cómo se revisa el código que escribe un agente.' },
+      { url: 'https://www.youtube.com/watch?v=q1', subtema: 'harness', summary: 'Cuenta cómo se arma el entorno del agente.' },
+    ],
+  },
+}
+const noFeeds: FetchFn = (async () => new Response('no', { status: 404 })) as FetchFn
+
+describe('runRadar con archivo: trabajo', () => {
+  it('con archivo, el informe lleva trabajo con conteos', async () => {
+    const dir = makeDir(ARCHIVE_FILES)
+    const { client, calls } = fakeClient(TRABAJO_JUDGEMENT)
+    const res = await runRadar({ contentDir: dir, archiveDir: makeArchive(TRABAJO_ITEMS), now: A_NOW, fetch: fakeFetch(ROUTES), client, write: true })
+    expect(calls[0].messages[0].content).toContain('## Candidatos de trabajo')
+    const t = res.report!.trabajo!
+    expect(t.items.map((i) => i.url)).toEqual(['https://www.youtube.com/watch?v=p1', 'https://www.youtube.com/watch?v=q1'])
+    expect(t.conteos.subtemas.revision.piezas[7]).toBe(2)
+    expect(t.conteos.subtemas.harness.fuentes[7]).toBe(1)
+    expect(t.conteos.total[7]).toBe(4)
+    expect(t.conteos.history).toBe(0)
+    // el MDX escrito carga con el esquema
+    const loaded = loadCatalog(dir).reports.find((r) => r.week === '2026-10-23')!
+    expect(loaded.trabajo!.conteos.subtemas.revision.piezas[7]).toBe(2)
+    expect(loaded.trabajo!.lectura).toContain('revisión')
+  })
+
+  it('sin sección de trabajo el MDX no lleva la clave trabajo', async () => {
+    const dir = makeDir(ARCHIVE_FILES)
+    await runRadar({ contentDir: dir, archiveDir: makeArchive(ARCHIVE_ITEMS), now: A_NOW, fetch: fakeFetch(ROUTES), client: fakeClient(TREND_JUDGEMENT).client, write: true })
+    expect(fs.readFileSync(path.join(dir, 'radar/2026-10-23.mdx'), 'utf8')).not.toMatch(/^trabajo:/m)
+  })
+
+  it('una semana solo con sección de trabajo publica informe', async () => {
+    const dir = makeDir({ ...BASE_FILES, 'people/q.mdx': other('q'), 'people/r.mdx': other('r') })
+    const empty: Judgement = { ...TRABAJO_JUDGEMENT, summary: '', statusChanges: [], highlights: [], newNodes: [] }
+    const res = await runRadar({ contentDir: dir, archiveDir: makeArchive(TRABAJO_ITEMS), now: A_NOW, fetch: noFeeds, client: fakeClient(empty).client, write: false })
+    expect(res.hasChanges).toBe(true)
+    expect(res.report!.items).toEqual([])
+    expect(res.report!.proposals).toEqual([])
+    expect(res.report!.trabajo!.items).toHaveLength(2)
+  })
+
+  it('con solo candidatos de trabajo (sin ítems ni tendencias) llama al juez', async () => {
+    const dir = makeDir({ ...BASE_FILES, 'people/q.mdx': other('q'), 'people/r.mdx': other('r') })
+    const only = [archived('p', 1, { trabajo: ['revision'], topics: [], terms: [] }), archived('q', 1, { trabajo: ['revision'], topics: [], terms: [] })]
+    const { client, calls } = fakeClient(TRABAJO_JUDGEMENT)
+    await runRadar({ contentDir: dir, archiveDir: makeArchive(only), now: A_NOW, fetch: noFeeds, client, write: false })
+    expect(calls).toHaveLength(1)
+  })
+})
+
 describe('weekFromArchive', () => {
   it('toma 8 días: no pierde lo publicado entre la recolección diaria (12:00) y el semanal (13:00) de hace una semana', () => {
     const cat = loadCatalog(makeDir(ARCHIVE_FILES))
@@ -238,6 +299,28 @@ describe('runRadar con archivo: fallos de fuentes', () => {
     const res = await runRadar({ contentDir: makeDir(ARCHIVE_FILES), archiveDir, now: A_NOW, fetch: fakeFetch(ROUTES), client: fakeClient(TREND_JUDGEMENT).client, write: false })
     expect(res.failures).toEqual(['blog: 404 (https://blog/feed)', 'hn: timeout (https://hn)'])
     expect(res.prBody).toContain('### Fuentes con error\n\n- blog: 404 (https://blog/feed)\n- hn: timeout (https://hn)')
+  })
+})
+
+describe('renderPrBody: trabajo', () => {
+  it('renderPrBody lista las piezas de trabajo bajo ### El trabajo con IA', () => {
+    const base = { ...PREV, week: '2026-10-23' }
+    const subtemas = Object.fromEntries(['delegacion', 'revision', 'harness', 'fabricas', 'roles', 'aprendizaje', 'desgaste', 'no-programadores', 'confianza'].map((k) => [k, { piezas: new Array(8).fill(0), fuentes: new Array(8).fill(0) }]))
+    const report = {
+      ...base,
+      trabajo: {
+        lectura: 'Más revisión de código.',
+        items: [
+          { title: 'Revisar agentes', url: 'https://a.example.com/r', source: 'p', publishedAt: '2026-10-20', subtema: 'revision', summary: 's' },
+          { title: 'Armar el harness', url: 'https://a.example.com/h', source: 'p', publishedAt: '2026-10-21', subtema: 'harness', summary: 's' },
+        ],
+        conteos: { subtemas, total: new Array(8).fill(0), history: 0 },
+      },
+    } as RadarFrontmatter
+    const body = renderPrBody({ report, summary: 'Resumen.', discarded: [], failures: [] })
+    expect(body).toContain('### El trabajo con IA\n\nMás revisión de código.\n\n- **Revisión y verificación**: [Revisar agentes](https://a.example.com/r)')
+    expect(body).toContain(`**${TRABAJO_INFO.harness.label}**: [Armar el harness](https://a.example.com/h)`)
+    expect(renderPrBody({ report: base, summary: 'R.', discarded: [], failures: [] })).not.toContain('El trabajo con IA')
   })
 })
 
