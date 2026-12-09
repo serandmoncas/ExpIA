@@ -61,7 +61,10 @@ export function candidatosTrabajo(archive: ArchivedItem[], seen: Set<string>, no
   }
   const bySource = new Map<string, TrabajoCandidato[]>()
   for (const c of byUrl.values()) bySource.set(c.source, [...(bySource.get(c.source) ?? []), c])
-  const queues = [...bySource.values()].map((q) => q.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)))
+  // fuentes con la pieza más nueva primero: el tope de max favorece lo reciente
+  const queues = [...bySource.values()]
+    .map((q) => q.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)))
+    .sort((a, b) => b[0].publishedAt.localeCompare(a[0].publishedAt))
   const out: TrabajoCandidato[] = []
   for (let round = 0; out.length < max; round++) {
     let any = false

@@ -10,11 +10,15 @@ export function TrabajoSeries({ conteos }: { conteos: TrabajoSection['conteos'] 
     <ul data-testid="trabajo-series" className="space-y-2">
       {rows.map((k) => {
         const { piezas, fuentes } = conteos.subtemas[k]
+        // proporción sobre todas las piezas de cada semana: el crecimiento del archivo no debe verse como auge
+        const proporcion = piezas.map((n, i) => (conteos.total[i] > 0 ? n / conteos.total[i] : 0))
+        const total = conteos.total[7]
+        const pct = total > 0 ? ` (${Math.round((piezas[7] / total) * 100)} %)` : ''
         return (
           <li key={k} data-testid="trabajo-fila" className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm">
             <span className="w-56 font-medium">{TRABAJO_INFO[k].label}</span>
-            <span aria-label={`Piezas en 8 semanas: ${piezas.join(', ')}`} role="img" className="font-mono">{sparkline(piezas)}</span>
-            <span className="text-xs text-muted-foreground">{plural(piezas[7], 'pieza', 'piezas')} · {plural(fuentes[7], 'fuente', 'fuentes')} esta semana</span>
+            <span aria-label={`Piezas en 8 semanas: ${piezas.join(', ')}`} role="img" className="font-mono">{sparkline(proporcion)}</span>
+            <span className="text-xs text-muted-foreground">{plural(piezas[7], 'pieza', 'piezas')}{pct} · {plural(fuentes[7], 'fuente', 'fuentes')} esta semana</span>
           </li>
         )
       })}

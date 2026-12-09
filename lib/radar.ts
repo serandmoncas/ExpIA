@@ -69,6 +69,11 @@ export function weeksSince(week: string, since: string): number {
   return Math.floor(days / 7) + 1
 }
 
+/** Nota que acompaña la serie de «El trabajo con IA» mientras falta historial (informe y página de la serie). */
+export function trabajoHistoryNote(history: number): string | null {
+  return history < MIN_HISTORY_WEEKS ? `Acumulando historial (${history} de ${MIN_HISTORY_WEEKS} semanas)` : null
+}
+
 /** Informes con sección «El trabajo con IA», del más nuevo al más viejo. */
 export function reportsWithTrabajo(reports: Report[]): Report[] {
   return reports.filter((r) => r.trabajo).sort((a, b) => b.week.localeCompare(a.week))

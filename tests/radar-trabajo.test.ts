@@ -53,6 +53,12 @@ describe('candidatosTrabajo', () => {
     expect(out.map((c) => c.url)).toEqual([ok.url])
     expect(out[0].subtemas).toEqual(['roles'])
   })
+  it('candidatos: con tope, las fuentes se ordenan por su pieza más nueva', () => {
+    const vieja = mk('a', 5, ['roles'])
+    const nueva = mk('b', 1, ['roles'])
+    const out = candidatosTrabajo([vieja, nueva], new Set(), NOW, 1)
+    expect(out.map((c) => c.url)).toEqual([nueva.url])
+  })
   it('candidatos: con más de max, alterna fuentes', () => {
     const items = ['a', 'b', 'c'].flatMap((s, si) => Array.from({ length: 20 }, (_, i) => mk(s, 1 + si * 0.01 + i * 0.05, ['harness'])))
     const out = candidatosTrabajo(items, new Set(), NOW)

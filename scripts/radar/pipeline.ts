@@ -3,7 +3,7 @@ import { LABELS, TRABAJO_INFO } from '@/lib/content/enums'
 import type { Proposal, RadarFrontmatter } from '@/lib/content/schema'
 import type { Catalog } from '@/lib/content/types'
 import { formatWeek } from '@/lib/radar'
-import { collectItems, normalizeUrl, seenUrls, type RawItem } from './collect'
+import { collectItems, normalizeUrl, seenRadarUrls, seenUrls, type RawItem } from './collect'
 import { buildRequests, fetchAll, type FetchFn } from './fetch-sources'
 import { resolveMissingFeeds } from './resolve-feeds'
 import { judge, EMPTY_JUDGEMENT, MODEL, type JudgeClient, type JudgeInput } from './judge'
@@ -77,7 +77,7 @@ const isTagged = (i: ArchivedItem) => i.topics.length > 0 || i.terms.length > 0
 
 /** Ítems de la semana desde el archivo: sin sembrados ni URLs ya informadas; primero los etiquetados, luego los más recientes. */
 export function weekFromArchive(archive: ArchivedItem[], catalog: Catalog, now: Date): RawItem[] {
-  const seen = seenUrls(catalog.reports)
+  const seen = seenRadarUrls(catalog.reports)
   const byUrl = new Map<string, ArchivedItem>()
   for (const item of archive) {
     const url = normalizeUrl(item.url)
@@ -99,7 +99,7 @@ export function toReportProposals(p: Proposals): Proposal[] {
   ]
 }
 
-export function renderPrBody({ report, summary, discarded, failures }: { report: RadarFrontmatter; summary: string; discarded: string[]; failures: string[] }): string {
+export function renderPrBody({ report, summary, discarded, failures, pendientesTrabajo = 0 }: { report: RadarFrontmatter; summary: string; discarded: string[]; failures: string[]; pendientesTrabajo?: number }): string {
   const lines = [
     `## Radar IA: semana del ${formatWeek(report.week)}`, '',
     summary, '',
@@ -119,6 +119,9 @@ export function renderPrBody({ report, summary, discarded, failures }: { report:
   lines.push(
     `**Ítems:** ${report.items.length} · **Fuentes consultadas:** ${report.sourcesChecked}`, '',
   )
+  if (pendientesTrabajo > 0) {
+    lines.push(`**Pendientes de etiquetar para trabajo:** ${pendientesTrabajo} piezas de la semana (corre radar-backfill-trabajo si son muchas)`, '')
+  }
   if (report.proposals.length) {
     lines.push('### Cambios aplicados', '')
     for (const p of report.proposals) {
@@ -163,6 +166,7 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   let archiveUrls = new Set<string>()
   let history: number | undefined
   let trabajoInput: JudgeInput['trabajo']
+  let pendientesTrabajo = 0
   if (useArchive) {
     // El archivo ya trae lo que leyó la recolección diaria: no se vuelven a pedir los feeds
     const feeds = await resolveMissingFeeds(catalog.people, deps.fetch)
@@ -181,8 +185,11 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
     candidates = pickCandidates(stats, built.historyWeeks, archive, follow.excluded, deps.now)
     archiveUrls = new Set(archive.filter((i) => inWindow(i, deps.now, 14)).map((i) => normalizeUrl(i.url) ?? i.url))
     const conteos = contarTrabajo(archive, deps.now)
-    const candidatos = candidatosTrabajo(archive, new Set([...seenUrls(catalog.reports), ...catalog.reports.flatMap((r) => (r.trabajo?.items ?? []).map((i) => normalizeUrl(i.url) ?? i.url))]), deps.now)
+    const candidatos = candidatosTrabajo(archive, seenRadarUrls(catalog.reports), deps.now)
     trabajoInput = { candidatos, conteos }
+    const sinEtiquetar = new Set(archive.filter((i) => inWindow(i, deps.now, WEEK_ITEMS_DAYS) && i.trabajo === undefined).map((i) => normalizeUrl(i.url) ?? i.url))
+    pendientesTrabajo = sinEtiquetar.size
+    if (pendientesTrabajo > 0) log(`${pendientesTrabajo} piezas de la semana sin etiquetar para trabajo`)
     log(`${items.length} ítems del archivo de ${sourcesChecked} fuentes; ${candidates.length} candidatos a tendencia; ${candidatos.length} de trabajo`)
   } else {
     ;({ items, resolved, failures, sourcesChecked } = await collectWeek(catalog, deps))
@@ -235,5 +242,5 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
   const summary = validated.summary || 'Sin novedades destacadas esta semana.'
   if (deps.write) changed.push(writeReport(deps.contentDir, compactReport(report), summary))
   const discarded = [...validated.discarded, ...skipped]
-  return { week, hasChanges: true, report, changed, discarded, failures, prBody: renderPrBody({ report, summary, discarded, failures }) }
+  return { week, hasChanges: true, report, changed, discarded, failures, prBody: renderPrBody({ report, summary, discarded, failures, pendientesTrabajo }) }
 }

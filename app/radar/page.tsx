@@ -24,7 +24,7 @@ export default function RadarPage() {
           {reports.map((r) => (
             <li key={r.week} data-testid="report-link" className="rounded-lg border p-4">
               <Link href={`/radar/${r.week}`} className="font-semibold hover:underline">Semana del {formatWeek(r.week)}</Link>
-              <p className="text-xs text-muted-foreground">{r.items.length} ítems · {r.proposals.length} cambios</p>
+              <p className="text-xs text-muted-foreground">{r.items.length} ítems · {r.proposals.length} cambios{r.trabajo ? ' · sección de trabajo' : ''}</p>
               <p className="mt-1 line-clamp-2 text-sm text-muted-foreground">{r.summary}</p>
             </li>
           ))}

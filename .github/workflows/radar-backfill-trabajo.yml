@@ -1,5 +1,7 @@
 name: Radar IA backfill de trabajo
 
+# Lanzar fuera de 11:30–13:30 UTC: comparte el grupo de concurrencia `radar` con la corrida diaria (12:00 UTC)
+# y la semanal del viernes; una corrida en cola cancela a la pendiente anterior.
 # Una sola vez: etiqueta con subtemas de trabajo todo el archivo de datos/radar
 on:
   workflow_dispatch:

@@ -108,6 +108,12 @@ export function seenUrls(reports: { items: { url: string }[] }[]): Set<string> {
   return new Set(reports.flatMap((r) => r.items.map((i) => normalizeUrl(i.url) ?? i.url)))
 }
 
+/** URLs ya informadas: ítems técnicos y piezas de «El trabajo con IA» de informes anteriores. */
+export function seenRadarUrls(reports: { items: { url: string }[]; trabajo?: { items: { url: string }[] } }[]): Set<string> {
+  const trabajo = reports.flatMap((r) => (r.trabajo?.items ?? []).map((i) => normalizeUrl(i.url) ?? i.url))
+  return new Set([...seenUrls(reports), ...trabajo])
+}
+
 export interface CollectOptions {
   now: Date
   seen: Set<string>

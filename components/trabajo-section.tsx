@@ -1,9 +1,11 @@
 import { TRABAJO_INFO } from '@/lib/content/enums'
 import type { TrabajoSection } from '@/lib/content/schema'
 import { Badge } from '@/components/ui/badge'
+import { trabajoHistoryNote } from '@/lib/radar'
 import { TrabajoSeries } from '@/components/trabajo-series'
 
 export function TrabajoReportSection({ trabajo, sourceName }: { trabajo: TrabajoSection; sourceName: (id: string) => string }) {
+  const nota = trabajoHistoryNote(trabajo.conteos.history)
   return (
     <section id="trabajo" className="space-y-3">
       <h2 className="text-xl font-semibold">El trabajo con IA</h2>
@@ -22,6 +24,7 @@ export function TrabajoReportSection({ trabajo, sourceName }: { trabajo: Trabajo
           </article>
         ))}
       </div>
+      {nota && <p data-testid="trabajo-history" className="text-sm text-muted-foreground">{nota}</p>}
       <TrabajoSeries conteos={trabajo.conteos} />
     </section>
   )

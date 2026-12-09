@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { getCatalog } from '@/lib/content/load'
-import { MIN_HISTORY_WEEKS, formatWeek, reportsWithTrabajo } from '@/lib/radar'
+import { formatWeek, reportsWithTrabajo, trabajoHistoryNote } from '@/lib/radar'
 import { TrabajoSeries } from '@/components/trabajo-series'
 
 export const metadata = { title: 'El trabajo con IA' }
@@ -23,8 +23,8 @@ export default function TrabajoPage() {
         <p className="text-muted-foreground">Aún no hay semanas con sección de trabajo.</p>
       ) : (
         <>
-          {conteos.history < MIN_HISTORY_WEEKS && (
-            <p data-testid="trabajo-history" className="text-sm text-muted-foreground">Acumulando historial ({conteos.history} de {MIN_HISTORY_WEEKS} semanas)</p>
+          {trabajoHistoryNote(conteos.history) && (
+            <p data-testid="trabajo-history" className="text-sm text-muted-foreground">{trabajoHistoryNote(conteos.history)}</p>
           )}
           <TrabajoSeries conteos={conteos} />
           <section className="space-y-3">

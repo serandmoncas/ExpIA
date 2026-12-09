@@ -301,6 +301,37 @@ describe('runRadar con archivo: trabajo no se repite entre informes', () => {
   })
 })
 
+describe('weekFromArchive: trabajo de informes anteriores', () => {
+  it('una pieza que ya salió como trabajo en un informe anterior no se manda como ítem técnico', () => {
+    const prev = { ...PREV, trends: [], trabajo: {
+      lectura: 'Antes.',
+      items: [
+        { title: 'Ya', url: 'https://www.youtube.com/watch?v=p1', source: 'p', publishedAt: '2026-10-16', subtema: 'revision' as const, summary: 's' },
+        { title: 'Ya 2', url: 'https://www.youtube.com/watch?v=z9', source: 'z', publishedAt: '2026-10-16', subtema: 'revision' as const, summary: 's' },
+      ],
+      conteos: { subtemas: Object.fromEntries(['delegacion', 'revision', 'harness', 'fabricas', 'roles', 'aprendizaje', 'desgaste', 'no-programadores', 'confianza'].map((k) => [k, { piezas: new Array(8).fill(0), fuentes: new Array(8).fill(0) }])), total: new Array(8).fill(0), history: 0 },
+    } } as unknown as RadarFrontmatter
+    const cat = loadCatalog(makeDir({ ...ARCHIVE_FILES, 'radar/2026-10-16.mdx': renderReport(prev, 'Anterior.') }))
+    const urls = weekFromArchive([archived('p', 1), archived('q', 1)], cat, A_NOW).map((i) => i.url)
+    expect(urls).toEqual(['https://www.youtube.com/watch?v=q1'])
+  })
+})
+
+describe('runRadar con archivo: piezas pendientes de etiquetar para trabajo', () => {
+  it('avisa en el PR cuántas piezas de la semana no tienen la etiqueta de trabajo', async () => {
+    const dir = makeDir(ARCHIVE_FILES)
+    const res = await runRadar({ contentDir: dir, archiveDir: makeArchive(TRABAJO_ITEMS), now: A_NOW, fetch: noFeeds, client: fakeClient(TRABAJO_JUDGEMENT).client, write: false })
+    // r2 y la del blog no traen `trabajo`; p1 y q1 sí
+    expect(res.prBody).toContain('**Pendientes de etiquetar para trabajo:** 2 piezas de la semana (corre radar-backfill-trabajo si son muchas)')
+  })
+  it('sin pendientes no agrega la línea', async () => {
+    const dir = makeDir(ARCHIVE_FILES)
+    const all = TRABAJO_ITEMS.map((i) => ({ ...i, trabajo: i.trabajo ?? [] }))
+    const res = await runRadar({ contentDir: dir, archiveDir: makeArchive(all), now: A_NOW, fetch: noFeeds, client: fakeClient(TRABAJO_JUDGEMENT).client, write: false })
+    expect(res.prBody).not.toContain('Pendientes de etiquetar')
+  })
+})
+
 describe('weekFromArchive', () => {
   it('toma 8 días: no pierde lo publicado entre la recolección diaria (12:00) y el semanal (13:00) de hace una semana', () => {
     const cat = loadCatalog(makeDir(ARCHIVE_FILES))
