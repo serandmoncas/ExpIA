@@ -44,6 +44,7 @@ describe('SYSTEM_PROMPT: trabajo', () => {
     expect(SYSTEM_PROMPT).toMatch(/máximo 400 caracteres/)
     expect(SYSTEM_PROMPT).toMatch(/solo cifras de la tabla de conteos/)
     expect(SYSTEM_PROMPT).toContain('Candidatos de trabajo')
+    expect(SYSTEM_PROMPT).toContain('ningún otro número: ni años ni versiones de modelos')
   })
 })
 

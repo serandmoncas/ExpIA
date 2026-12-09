@@ -217,7 +217,8 @@ export function validateTrabajo(t: Judgement['trabajo'], ctx: TrabajoContext): {
 
   const lectura = t.lectura.trim()
   if (!lectura || lectura.length > 400) { drop('sección de trabajo', 'lectura vacía o de más de 400 caracteres'); return none() }
-  const allowed = new Set<number>([...ctx.conteos.total, ctx.conteos.history])
+  // el encabezado del mensaje dice «8 semanas»: el largo de la ventana también es una cifra válida
+  const allowed = new Set<number>([...ctx.conteos.total, ctx.conteos.history, ctx.conteos.total.length])
   for (const s of Object.values(ctx.conteos.subtemas)) for (const n of [...s.piezas, ...s.fuentes]) allowed.add(n)
   const stray = (lectura.match(/\d+/g) ?? []).find((n) => !allowed.has(Number(n)))
   if (stray !== undefined) { drop('sección de trabajo', `la lectura cita ${stray}, que no está en los conteos`); return none() }

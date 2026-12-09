@@ -108,6 +108,11 @@ describe('validateTrabajo', () => {
     const ok = validateTrabajo(t([pieza(1), pieza(2)], 'Revisión sumó 14 piezas.'), ctx())
     expect(ok.section).not.toBeNull()
   })
+  it('el largo de la ventana (8 semanas) es una cifra válida aunque history sea menor', () => {
+    const r = validateTrabajo(t([pieza(1), pieza(2)], 'En las últimas 8 semanas creció la revisión.'), ctx())
+    expect(r.section).not.toBeNull()
+    expect(conteos().history).toBeLessThan(8)
+  })
   it('lectura > 400 descarta la sección', () => {
     const r = validateTrabajo(t([pieza(1), pieza(2)], 'a'.repeat(401)), ctx())
     expect(r.section).toBeNull()

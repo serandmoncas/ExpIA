@@ -281,6 +281,26 @@ describe('runRadar con archivo: trabajo', () => {
   })
 })
 
+describe('runRadar con archivo: trabajo no se repite entre informes', () => {
+  it('una pieza de trabajo del informe anterior no es candidata esta semana', async () => {
+    const prev = { ...PREV, trends: [], trabajo: {
+      lectura: 'Antes.',
+      items: [
+        { title: 'Ya', url: 'https://www.youtube.com/watch?v=p1', source: 'p', publishedAt: '2026-10-16', subtema: 'revision' as const, summary: 's' },
+        { title: 'Ya 2', url: 'https://www.youtube.com/watch?v=q1', source: 'q', publishedAt: '2026-10-16', subtema: 'revision' as const, summary: 's' },
+      ],
+      conteos: { subtemas: Object.fromEntries(['delegacion', 'revision', 'harness', 'fabricas', 'roles', 'aprendizaje', 'desgaste', 'no-programadores', 'confianza'].map((k) => [k, { piezas: new Array(8).fill(0), fuentes: new Array(8).fill(0) }])), total: new Array(8).fill(0), history: 0 },
+    } } as unknown as RadarFrontmatter
+    const dir = makeDir({ ...ARCHIVE_FILES, 'radar/2026-10-16.mdx': renderReport(prev, 'Anterior.') })
+    const { client, calls } = fakeClient(TRABAJO_JUDGEMENT)
+    await runRadar({ contentDir: dir, archiveDir: makeArchive(TRABAJO_ITEMS), now: A_NOW, fetch: noFeeds, client, write: false })
+    const msg = calls[0].messages[0].content
+    const cands = JSON.parse(msg.split('## Candidatos de trabajo\n\n')[1].split('\n\n')[0]) as { url: string }[]
+    expect(cands.map((c) => c.url)).not.toContain('https://www.youtube.com/watch?v=p1')
+    expect(cands.map((c) => c.url)).not.toContain('https://www.youtube.com/watch?v=q1')
+  })
+})
+
 describe('weekFromArchive', () => {
   it('toma 8 días: no pierde lo publicado entre la recolección diaria (12:00) y el semanal (13:00) de hace una semana', () => {
     const cat = loadCatalog(makeDir(ARCHIVE_FILES))

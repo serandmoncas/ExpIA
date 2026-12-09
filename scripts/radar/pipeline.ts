@@ -181,7 +181,7 @@ export async function runRadar(deps: RadarDeps): Promise<RadarResult> {
     candidates = pickCandidates(stats, built.historyWeeks, archive, follow.excluded, deps.now)
     archiveUrls = new Set(archive.filter((i) => inWindow(i, deps.now, 14)).map((i) => normalizeUrl(i.url) ?? i.url))
     const conteos = contarTrabajo(archive, deps.now)
-    const candidatos = candidatosTrabajo(archive, seenUrls(catalog.reports), deps.now)
+    const candidatos = candidatosTrabajo(archive, new Set([...seenUrls(catalog.reports), ...catalog.reports.flatMap((r) => (r.trabajo?.items ?? []).map((i) => normalizeUrl(i.url) ?? i.url))]), deps.now)
     trabajoInput = { candidatos, conteos }
     log(`${items.length} ítems del archivo de ${sourcesChecked} fuentes; ${candidates.length} candidatos a tendencia; ${candidatos.length} de trabajo`)
   } else {
