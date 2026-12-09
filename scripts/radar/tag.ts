@@ -65,12 +65,13 @@ async function tagBatch(client: JudgeClient, batch: ArchivedItem[], nodeIds: str
     return batch.map((item) => {
       const r = byUrl.get(item.url)
       if (!r) return item
-      const trabajo = [...new Set((r.trabajo ?? []).filter((t): t is TrabajoSubtema => (TRABAJO_SUBTEMAS as readonly string[]).includes(t)))].slice(0, MAX_TRABAJO)
+      // sin trabajo (ausente o no es arreglo): el campo queda ausente para que se reintente
+      const trabajo = Array.isArray(r.trabajo) ? [...new Set(r.trabajo.filter((t): t is TrabajoSubtema => (TRABAJO_SUBTEMAS as readonly string[]).includes(t)))].slice(0, MAX_TRABAJO) : undefined
       // pieza ya etiquetada: solo se agrega trabajo
-      if (item.taggedAt !== null) return { ...item, trabajo }
+      if (item.taggedAt !== null) return trabajo ? { ...item, trabajo } : item
       const terms = [...new Set(r.terms.map(normalizeTerm).filter(Boolean))].slice(0, MAX_TERMS)
       const eje: Eje | null = (EJES as readonly string[]).includes(r.eje ?? '') ? r.eje : null
-      return { ...item, topics: [...new Set(r.topics.filter((t) => known.has(t)))].slice(0, MAX_TOPICS), terms, eje, taggedAt: now.toISOString(), trabajo }
+      return { ...item, topics: [...new Set(r.topics.filter((t) => known.has(t)))].slice(0, MAX_TOPICS), terms, eje, taggedAt: now.toISOString(), ...(trabajo ? { trabajo } : {}) }
     })
   } catch {
     return batch

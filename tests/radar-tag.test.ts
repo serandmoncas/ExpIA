@@ -101,6 +101,18 @@ describe('trabajo', () => {
     expect(r.taggedAt).toBe('2026-12-01T00:00:00.000Z')
     expect(r.trabajo).toEqual(['delegacion'])
   })
+  it('si el modelo omite trabajo, el campo queda ausente', async () => {
+    const { client } = fake(() => ({ parsed_output: { items: [{ url: mk(1).url, topics: ['a'], terms: [], eje: null }] } }))
+    const [r] = await tagItems(client, [mk(1)], ['a'], NOW)
+    expect('trabajo' in r).toBe(false)
+    expect(r.topics).toEqual(['a'])
+    expect(needsTagging(r)).toBe(true)
+    const prev: ArchivedItem = { ...mk(2), topics: ['a'], eje: 'herramientas', taggedAt: '2026-12-01T00:00:00.000Z' }
+    const { client: c2 } = fake(() => ({ parsed_output: { items: [{ url: prev.url, topics: ['b'], terms: [], eje: null }] } }))
+    const [p2] = await tagItems(c2, [prev], ['a', 'b'], NOW)
+    expect(p2).toEqual(prev)
+    expect('trabajo' in p2).toBe(false)
+  })
   it('needsTagging', () => {
     expect(needsTagging(mk(1))).toBe(true)
     expect(needsTagging({ ...mk(1), taggedAt: 'x' })).toBe(true)
