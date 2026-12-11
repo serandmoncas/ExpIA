@@ -1,0 +1,1268 @@
+{
+  "day": "2026-12-11",
+  "items": [
+    {
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "source": "microsoft-research-blog",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "excerpt": "Each December, NeurIPS brings the machine learning community together to share the ideas that will carry the field forward. Microsoft's AI is at work across businesses, governments, and communities around the world. Research is happening across the company on nearly every area of AI, where new idea…",
+      "topics": [],
+      "terms": [
+        "investigacion en ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "What If Other Civilizations Are a Billion Years Ahead of Us? - Martin Rees",
+      "url": "https://www.youtube.com/watch?v=naFxg3eiiaY",
+      "source": "jon-hernandez",
+      "publishedAt": "2026-12-11T01:00:15.000Z",
+      "excerpt": "► Guest · Martin Rees ► Business inquiries Sponsorships, collaborations and partnerships: iban@jonhernandez.education Talks and events: hola@jonhernandez.education ► Subscribe and turn on notifications here: https://www.youtube.com/@JonhernandezAI ___________________________ ▷ Timestamps: 00:00 Int…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Descubre qué tipo de estudiante eres con Rewind en la web y en la app de Platz",
+      "url": "https://www.youtube.com/shorts/-hRnUhNtYYI",
+      "source": "platzi",
+      "publishedAt": "2026-12-11T00:42:56.000Z",
+      "excerpt": "¿Comemundos, Ninja, Fantasma, Marciano o Scout? Tu 2026 en Platzi ya tiene carta 🃏 Descubre qué tipo de estudiante eres con Rewind en la web y en la app de Platzi, y compártela en tus historias ✨",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "I Made AI Speedrun My Game to See Where It Gets Stuck",
+      "url": "https://www.youtube.com/watch?v=3VgIeE9dW1M",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-11T00:12:08.000Z",
+      "excerpt": "Want to learn more about AI? check out my course: https://agenticjumpstart.com/ My FPS game: https://survivethenightgame.com/",
+      "topics": [],
+      "terms": [
+        "desarrollo de videojuegos"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "El verdadero regalo que te gusta, te lo compras tú. 🎁",
+      "url": "https://www.youtube.com/shorts/_aEDLsxoYvg",
+      "source": "codigofacilito",
+      "publishedAt": "2026-12-10T23:39:47.000Z",
+      "excerpt": "El verdadero regalo que te gusta, te lo compras tú. 🎁",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-10T23:29:13.000Z",
+      "excerpt": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the …",
+      "topics": [],
+      "terms": [
+        "migraciones de esquema"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Creamos un juego con Phaser4 y/o canvas (Javascript)",
+      "url": "https://www.youtube.com/watch?v=9Z1EcE1aUo4",
+      "source": "manzdev",
+      "publishedAt": "2026-12-10T23:24:20.000Z",
+      "excerpt": "Vamos a implementar un juego con el chat. Usaremos Phaser4, modelos de IA y algo de IA local ¿Te apuntas?",
+      "topics": [],
+      "terms": [
+        "desarrollo de juegos con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-10T23:17:18.000Z",
+      "excerpt": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures…",
+      "topics": [],
+      "terms": [
+        "migraciones de esquema"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T22:29:27.000Z",
+      "excerpt": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the multi-tenant security …",
+      "topics": [
+        "agents",
+        "tool-use"
+      ],
+      "terms": [
+        "seguridad multiinquilino"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Hablando de Inteligencia Artificial y Programación: La funa a Alva Majo, Dario Amodei contra Jensen",
+      "url": "https://www.youtube.com/watch?v=gCLkgpsOwiw",
+      "source": "midudev",
+      "publishedAt": "2026-12-10T21:54:48.000Z",
+      "excerpt": "Suscríbete para no perderte noticias de Programación, IA y tecnología: http://midu.tube/",
+      "topics": [],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-10T21:51:50.000Z",
+      "excerpt": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "vibe coding",
+        "fabricas de software"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "fabricas"
+      ]
+    },
+    {
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "source": "latent-space",
+      "publishedAt": "2026-12-10T21:50:44.000Z",
+      "excerpt": "If 100 coding agents try to build the same app, how do you pick a winner? A compiler can tell you which versions build. Which one gets a paying customer? Lovable cofounder and CTO Fabian Hedin joins Latent Space and Scott Tolinski of Syntax at AI Engineer CODE. Fabian walks us through why Lovable’s…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "vibe coding",
+        "fabricas de software"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "fabricas"
+      ]
+    },
+    {
+      "title": "Has A Graph Database Ever Made My Evals Better?",
+      "url": "https://www.youtube.com/shorts/D7llDgQ0pmg",
+      "source": "hamel-husain",
+      "publishedAt": "2026-12-10T21:30:44.000Z",
+      "excerpt": "In three years of client work, I haven't seen a graph database beat the simple version once. Every time I've ripped one out and gone back to something plain, the team started iterating faster. If you still want to try it, keep your old eval scores next to the new ones, the graph has to earn its spo…",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "bases de datos de grafos"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T21:29:28.000Z",
+      "excerpt": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low-latency, real-time…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agentes de voz"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Un prompt no hace un juego",
+      "url": "https://www.youtube.com/shorts/ikzs77UvKbY",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-10T21:05:02.000Z",
+      "excerpt": "Con un solo prompt puedes sacar una tech demo que se ve bonita, pero eso no es un juego. Episodio completo: https://youtu.be/mQA2AEJnB8w #devtalles #ia #gamedev #programacion",
+      "topics": [
+        "prompting"
+      ],
+      "terms": [
+        "desarrollo de juegos"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-10T20:13:06.000Z",
+      "excerpt": "",
+      "topics": [
+        "guardrails"
+      ],
+      "terms": [
+        "inyeccion de prompts"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T20:12:17.000Z",
+      "excerpt": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after launching to every user.",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "memoria de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "¿Te muestran cuánto ganan con IA? Sospecha #programacion",
+      "url": "https://www.youtube.com/shorts/6XyocDwsOB0",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-10T20:05:48.000Z",
+      "excerpt": "Rutinas mágicas, workflows con IA y capturas de ingresos enormes. Pero cambiar esa cifra es un clic derecho. Episodio completo de Café entre líneas #70 \"Entre tanta IA, ¿cuándo nos tomamos un descanso?\" en YouTube: https://youtu.be/TyluXhrjNw0 #programacion #ia #developer #inteligenciaartificial #t…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches — Jeffrey Pinner, Exa",
+      "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-10T20:00:36.000Z",
+      "excerpt": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa’s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval…",
+      "topics": [
+        "semantic-search",
+        "agents"
+      ],
+      "terms": [
+        "busqueda para agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Claude Duet: Work has a new rhythm",
+      "url": "https://www.youtube.com/shorts/Gydc63v6a5I",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-10T19:52:32.000Z",
+      "excerpt": "Claude Duet is a proactive agent for work. It checks connected tools like your email and calendar, picks up important work without waiting to be asked, and keeps working while you're away. Follow Karan, who works on the product team at Anthropic, through a day with Claude Duet: a morning brief that…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agente proactivo"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "¡Laravel da el salto a Rust y Go! 🤯 Después de 15 años ligado a PHP, el popular framework se expan",
+      "url": "https://www.youtube.com/shorts/2SoiC4hFZZg",
+      "source": "midudev",
+      "publishedAt": "2026-12-10T19:25:30.000Z",
+      "excerpt": "¡Laravel da el salto a Rust y Go! 🤯 Después de 15 años ligado a PHP, el popular framework se expande a dos nuevos lenguajes de programación. Pero, ¡ojo! Laravel NO abandona PHP. Su versión original seguirá recibiendo actualizaciones, mejoras y nuevas funcionalidades. ¿Con cuál te quedas? ¿PHP, Rus…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Unfathomable intricacy arising from simple expressions",
+      "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
+      "source": "3blue1brown",
+      "publishedAt": "2026-12-10T19:22:53.000Z",
+      "excerpt": "A few musings prompted by staring at my coffee mug while working on a new video.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "datos abiertos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T19:11:01.000Z",
+      "excerpt": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt, tool, or model change fi…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "monitorizacion de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T18:52:09.000Z",
+      "excerpt": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
+      "topics": [],
+      "terms": [
+        "catalogo de modelos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "La IA ya no quiere responderte, quiere trabajar por ti",
+      "url": "https://www.youtube.com/watch?v=t1Pfe9jI_Qs",
+      "source": "midudev",
+      "publishedAt": "2026-12-10T18:30:27.000Z",
+      "excerpt": "La guerra de los agentes de inteligencia artificial acaba de empezar. OpenAI amplía el acceso a Dots, Google responde con Gemini Tasks, Claude llega al Apple Watch y Meta lanza Mus en Europa. Analizamos sus novedades, limitaciones y quién está mejor posicionado para convertirse en tu próximo asiste…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "asistentes proactivos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Claude Duet: Work has a new rhythm",
+      "url": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-10T18:08:09.000Z",
+      "excerpt": "Claude Duet is a proactive agent for work. It checks connected tools like your email and calendar, picks up important work without waiting to be asked, and keeps working while you're away. Follow Karan, who works on the product team at Anthropic, through a day with Claude Duet: a morning brief that…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agente proactivo"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "My Game Was Blobs. Now It's Kind of Scary",
+      "url": "https://www.youtube.com/shorts/gn2qaWjKPZ0",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-10T18:04:18.000Z",
+      "excerpt": "We basically went from the blobs to like a full-on character now. I have no clue if it's even gonna work at all, because I'm literally playing it live with you. I don't want to get chipped. Oh, this person has a chip and they're trying to get me, so we have to stay together as humans. I've been dow…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "De cero a tu primer Agente Proactivo de IA en 25 minutos (sin programar)",
+      "url": "https://www.youtube.com/watch?v=xRc3-9G5Boo",
+      "source": "alejavi-rivera",
+      "publishedAt": "2026-12-10T18:00:22.000Z",
+      "excerpt": "Llegaron los agentes IA proactivos capaces de hacer las tareas por nosotros 24/7. Creamos nuestro primer agente proactivo IA con un sistema escalable y sin programación Integra tu agente al hosting con: https://www.hostg.xyz/SHJsH - Usa el código ALEJAVI para más descuento 💣 Conoce NoticIArtificia…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agente proactivo"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "no-programadores"
+      ]
+    },
+    {
+      "title": "No Dumb Questions: What is local AI? Isn&#x27;t ChatGPT already on my laptop?",
+      "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "excerpt": "Welcome back to No Dumb Questions, a column where our least technical writer asks technical experts the simple, basic tech questions people are afraid to ask. In this installment, Parth Sareen, a member of technical staff at Ollama, teaches Phoebe the basics of local AI and why running models offli…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "ia local"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-10T17:36:16.000Z",
+      "excerpt": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "modelos abiertos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Google Fixed Your Antigravity Sub (Kinda)",
+      "url": "https://www.youtube.com/watch?v=2cVnzx6ztJo",
+      "source": "theo-t3gg",
+      "publishedAt": "2026-12-10T17:30:39.000Z",
+      "excerpt": "Google came out and announced that they're allowing other services to connect and use their Gemini subs in eligible third-party coding tools and agents...kinda? Thank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith Want to sponsor a video? Learn more here: https://s…",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "suscripciones de ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-10T17:17:34.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "transcripcion de voz"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Opinión &#124; Enseñar a preguntar&#8230; para no responder",
+      "url": "https://observatorio.tec.mx/ensenar-a-preguntar-para-no-responder/",
+      "source": "observatorio-tec-educacion",
+      "publishedAt": "2026-12-10T17:14:36.000Z",
+      "excerpt": "En una cultura que privilegia las preguntas constantes, reflexionar sobre el valor de las respuestas implica reconocer aquello que sabemos, sentimos y evitamos asumir. Una invitación a repensar la curiosidad, la responsabilidad y el sentido de educar. The post Opinión | Enseñar a preguntar&#8230; p…",
+      "topics": [],
+      "terms": [
+        "curiosidad"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T17:09:29.000Z",
+      "excerpt": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and formatting, then fine-tu…",
+      "topics": [
+        "fine-tuning"
+      ],
+      "terms": [
+        "datos sinteticos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-10T17:06:40.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "transcripcion de voz"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T17:02:23.000Z",
+      "excerpt": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stop…",
+      "topics": [
+        "agents",
+        "guardrails"
+      ],
+      "terms": [
+        "gobernanza de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Skills de IA: cómo guardar una prueba que vas a repetir",
+      "url": "https://www.youtube.com/shorts/HICum8pUMZo",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-10T17:02:10.000Z",
+      "excerpt": "Si siempre revisás el mismo mostrador, guardá los pasos y cargalos cuando hagan falta. Video completo en el canal. https://youtu.be/JcmNuLGY0p4 #IA #Shorts #Skills #GentleShell #AgentesDeIA",
+      "topics": [
+        "agent-skills"
+      ],
+      "terms": [
+        "flujos guardados"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "Top 7 system design patterns",
+      "url": "https://www.youtube.com/shorts/91KHkjP4Crw",
+      "source": "hello-interview",
+      "publishedAt": "2026-12-10T17:01:18.000Z",
+      "excerpt": "System design is just about learning patterns, just like with DSA problems. Half the battle is building a toolkit of patterns so you're ready to go when the challenge arrives. We launched a collection of the top 7 patterns you should know. Watch the full System Design Patterns walkthrough: https://…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Qué son y cómo funcionan los modelos de extracción",
+      "url": "https://www.youtube.com/watch?v=2beEkix3nWQ",
+      "source": "codelytv",
+      "publishedAt": "2026-12-10T17:00:23.000Z",
+      "excerpt": "Los modelos de system one de extracción son un nuevo tipo de modelos enfocado a extraer datos de textos y de imágenes. Funcionan de forma muy rápida y barata. En el vídeo de hoy te explicamos qué son. Ir al curso de modelos de extracción → https://cdly.to/extraccion-curso ﹤🍍﹥ Codely ├ 🎥 Suscríbet…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "modelos de extraccion"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "excerpt": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "topics": [],
+      "terms": [
+        "marca de agua de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "excerpt": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "topics": [],
+      "terms": [
+        "juegos sin codigo"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "no-programadores"
+      ]
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "excerpt": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "busqueda por voz"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-10T16:52:43.000Z",
+      "excerpt": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, …",
+      "topics": [
+        "rag"
+      ],
+      "terms": [
+        "comercio electronico"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "github-ai",
+      "publishedAt": "2026-12-10T16:25:28.000Z",
+      "excerpt": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. (★ 2061)",
+      "topics": [
+        "ollama"
+      ],
+      "terms": [
+        "ia local"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Long Covid Took My Memory. I Made a Song in Suno",
+      "url": "https://www.youtube.com/shorts/aFOC3xMfVvo",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-10T16:03:56.000Z",
+      "excerpt": "Long Covid took my memory. I made a song in Suno, and it was the first song I played on my Apple HomeView. It's called The World Still Turns. It's kind of like a really crazy sad part of my life because I had long COVID, going through crazy brain fog, and I forgot people's names. This is a song I m…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "5 questions to ask before AI writes your code",
+      "url": "https://www.youtube.com/shorts/RWbWcSGIma8",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-10T16:00:04.000Z",
+      "excerpt": "Five questions, one for each design concept, to ask before you let AI generate hundreds of lines of code. Full video: https://youtu.be/RwSXwlyuIpI",
+      "topics": [],
+      "terms": [
+        "diseno de software"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "excerpt": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "I Threw Away My Game With 8 Days Left",
+      "url": "https://www.youtube.com/watch?v=qeTNujMNTjg",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-10T15:55:27.000Z",
+      "excerpt": "I threw away my game with 8 days left. It wasn't fun. Today I start a new one from a blank page: a side scroller, where you run sideways like Mario, built live with Google's Gemini, one small step at a time. First place in OpenGame's game jam is $25,000, and I'm going for first place. We have 8 day…",
+      "topics": [],
+      "terms": [
+        "desarrollo de juegos"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "La gran promesa de la IA",
+      "url": "https://www.youtube.com/watch?v=Tl1Uohc_Rfs",
+      "source": "midudev",
+      "publishedAt": "2026-12-10T15:30:11.000Z",
+      "excerpt": "¿La inteligencia artificial nos traerá abundancia y más tiempo libre o simplemente más trabajo y menos empleo? Analizamos las contradicciones del discurso de Silicon Valley, las declaraciones de Guillermo Rauch y Sam Altman, y el caso de JetBrains. ¿Quién se beneficiará realmente de la revolución d…",
+      "topics": [],
+      "terms": [
+        "empleo y ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "roles"
+      ]
+    },
+    {
+      "title": "🎄 Esta Navidad bajan los precios en Código Facilito 📉 Llévate 13 meses de acceso (1 mes de regalo)",
+      "url": "https://www.youtube.com/shorts/66jrkX5EQvE",
+      "source": "codigofacilito",
+      "publishedAt": "2026-12-10T15:12:14.000Z",
+      "excerpt": "🎄 Esta Navidad bajan los precios en Código Facilito 📉 Llévate 13 meses de acceso (1 mes de regalo) en los planes Premium ($97 USD) y MAX ($234 USD) para prepararte profesionalmente rumbo al 2027 🚀 Aprovecha la promo aquí 👉 https://codigofacilito.com/navidad #Shorts #Programacion #CodigoFacilito…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-10T15:05:52.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "entrenamiento de modelos"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Can Free Qwen 4 Spot the 9 Hidden Traps in My Lease?",
+      "url": "https://www.youtube.com/shorts/iMD0ikI5tiM",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-10T15:00:30.000Z",
+      "excerpt": "I planted nine issues in a five-year restaurant lease, then had Qwen 4 review it privately in Ollama on my own PC, with nothing sent to OpenAI or Anthropic. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI coding cou…",
+      "topics": [
+        "ollama"
+      ],
+      "terms": [
+        "ia local"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Is Local AI Really Free? The Truth About Qwen 4",
+      "url": "https://www.youtube.com/shorts/ItrQc19VVmc",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-10T15:00:19.000Z",
+      "excerpt": "What you need to run Qwen 4 on your own computer with Ollama: about 24 GB of VRAM, or 16 GB with 32 GB of RAM, or about 48 GB on a Mac. So is it really free? 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI coding co…",
+      "topics": [
+        "ollama"
+      ],
+      "terms": [
+        "ia local"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "openai-news",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "excerpt": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Mismo dato, dos gráficos: en el de pie no sabes qué grupo predomina, en el de barras lo ves al insta",
+      "url": "https://www.youtube.com/shorts/W9KHH1lRJ-c",
+      "source": "platzi",
+      "publishedAt": "2026-12-10T14:36:45.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Nano Banana 3: Edit One Part Without Changing the Rest",
+      "url": "https://www.youtube.com/watch?v=WP0mTztX9lI",
+      "source": "dan-vega",
+      "publishedAt": "2026-12-10T14:35:16.000Z",
+      "excerpt": "I'll show you how I use Nano Banana 3 to edit parts of an image without changing the rest. We'll build a thumbnail by hand, automate the process with Claude Code, and use the layers in interactive websites. I start with the release and a few examples, then build a thumbnail in Google AI Studio with…",
+      "topics": [
+        "multimodal-models"
+      ],
+      "terms": [
+        "edicion de imagenes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Gentle Shell para no programadores: curso completo desde cero",
+      "url": "https://www.youtube.com/watch?v=8BlaMKSXvoo",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-10T14:32:39.000Z",
+      "excerpt": "Gentle Shell para no programadores | En este curso completo vas a aprender a instalarlo, pedirle un cambio en español y revisar qué hizo. Si nunca abriste una terminal, arrancamos juntos: instalás Gentle Shell y en la primera charla le pedís que te explique una carpeta sin tocar nada. Con la página…",
+      "topics": [],
+      "terms": [
+        "terminal para no programadores"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "The Mac Mini Trick That Stops Bot Blocks",
+      "url": "https://www.youtube.com/shorts/i4zwlnC-gKI",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-10T14:03:48.000Z",
+      "excerpt": "Websites keep blocking AI bots, and Alex Volkov's fix is a Mac mini at home. Matt Palmer (developer experience at SpaceXSI) on the Tailscale plugin for Grok Bot: it lets you host an MCP server on your own network, like a Mac mini at home. Then Alex Volkov on why bots get blocked: many sites use Clo…",
+      "topics": [
+        "mcp"
+      ],
+      "terms": [
+        "bloqueo de bots"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Building a Safe Software Factory — Andrew Finch, Sonar",
+      "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-10T14:00:23.000Z",
+      "excerpt": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can gui…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "fabricas de software"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "fabricas",
+        "revision"
+      ]
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "openai-news",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "excerpt": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "excerpt": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "topics": [
+        "decision-models",
+        "tool-use"
+      ],
+      "terms": [
+        "seguridad de llamadas a herramientas"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "topics": [],
+      "terms": [
+        "biologia estructural"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Claude Code Review, explained",
+      "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-10T13:19:45.000Z",
+      "excerpt": "Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system. Learn more about Code …",
+      "topics": [
+        "claude-code",
+        "evals"
+      ],
+      "terms": [
+        "revision de codigo"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "5 levels to AGENTIFY your business in 2027",
+      "url": "https://www.youtube.com/watch?v=CJCsSn6PF-8",
+      "source": "brian-casel",
+      "publishedAt": "2026-12-10T13:00:11.000Z",
+      "excerpt": "These are the 5 levels to agentify your business, from asking an agent questions to giving your agents jobs they run without your prompts, and what it takes to move up each level. 👇 Agent Reports https://agentreports.io - One place for your agents to report their work, and for you and your team to…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agentificacion de negocios"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-10T12:50:21.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-10T12:11:35.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Ollama + Qwen 4 Is a Really Good AI You Can Run for Free",
+      "url": "https://www.youtube.com/watch?v=7zcfc0TbCj8",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-10T12:00:29.000Z",
+      "excerpt": "Learn how to run Qwen 4 locally with Ollama, for free and fully private. This Ollama tutorial for beginners covers the hardware you need, setup, and speed tips like the context length, a custom Modelfile and reasoning effort. Then Qwen 4 does real work: a lease review, invoice photos, customer revi…",
+      "topics": [
+        "ollama"
+      ],
+      "terms": [
+        "ia local"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "What Does \"Breaking Encryption\" Actually Mean?",
+      "url": "https://www.youtube.com/watch?v=Fxb0Xq4wSyw",
+      "source": "syntax",
+      "publishedAt": "2026-12-10T12:00:17.000Z",
+      "excerpt": "Can AI break encryption? In this video, CJ breaks down 2,000 years of code makers vs code breakers, from the Caesar cipher and AES to RSA-2048, elliptic curves (ECC), and quantum computers, to explain how encryption and cryptography actually work. He covers Shor's algorithm, lattice-based post-quan…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "openai-news",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "excerpt": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "source": "two-minute-papers",
+      "publishedAt": "2026-12-10T09:22:15.000Z",
+      "excerpt": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/2130085353239261390 https://github.com/scottstts/NeDO-Web-Sim h…",
+      "topics": [],
+      "terms": [
+        "simulacion fisica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "excerpt": "",
+      "topics": [
+        "whisper"
+      ],
+      "terms": [
+        "reconocimiento de voz"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "openai-news",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "excerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "topics": [],
+      "terms": [
+        "biologia estructural"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-10T07:35:15.000Z",
+      "excerpt": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of t…",
+      "topics": [
+        "reasoning-models"
+      ],
+      "terms": [
+        "alineacion"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-10T04:44:23.000Z",
+      "excerpt": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "topics": [],
+      "terms": [
+        "superinteligencia personal"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-10T04:39:10.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-10T02:39:35.000Z",
+      "excerpt": "",
+      "topics": [
+        "neural-network"
+      ],
+      "terms": [
+        "codificador universal"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-10T01:39:20.000Z",
+      "excerpt": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make you…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-10T00:10:33.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "sintesis de voz"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "desarrollo con modelos abiertos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "excerpt": "",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "regulacion de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-09T21:03:04.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-09T19:05:35.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    },
+    {
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-09T18:22:51.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-11T05:24:37.855Z",
+      "trabajo": []
+    }
+  ]
+}
