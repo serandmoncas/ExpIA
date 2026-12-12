@@ -1,0 +1,10 @@
+{
+  "day": "2026-12-12",
+  "failures": [
+    "manzdev: HTTP 503 (https://www.youtube.com/feeds/videos.xml?channel_id=UCgZoKiTvvpEnr1zI6Kv_i7A)",
+    "ringa-tech: HTTP 503 (https://www.youtube.com/feeds/videos.xml?channel_id=UCm9QZ70KuIVShztZ7HmE4NQ)",
+    "saturdays-ai: HTTP 503 (https://www.youtube.com/feeds/videos.xml?channel_id=UCPsMstZvlGJ7dOxWiAaRurQ)",
+    "somosnlp: HTTP 503 (https://www.youtube.com/feeds/videos.xml?channel_id=UCnvcxysBFeTCofT-1r6SieQ)",
+    "web-reactiva: HTTP 503 (https://www.youtube.com/feeds/videos.xml?channel_id=UC9kkaPz4Nv5xVvc5uFSitng)"
+  ]
+}
