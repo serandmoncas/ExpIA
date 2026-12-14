@@ -9,8 +9,9 @@
       "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike …",
       "topics": [],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "datasette-auth-atproto 0.1",
@@ -20,8 +21,9 @@
       "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of usi…",
       "topics": [],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Unhobbling AI Agents in 10 Minutes",
@@ -29,10 +31,16 @@
       "source": "developers-digest",
       "publishedAt": "2026-12-12T23:02:28.000Z",
       "excerpt": "Three independent teams - Anthropic Engineering, Microsoft Research, and Hatchery - just converged on the same conclusion: deleting bloated system prompts, custom tool wrappers, and vector memory pipelines makes frontier AI agents both smarter and dramatically cheaper. In this breakdown, we walk th…",
-      "topics": [],
+      "topics": [
+        "agents",
+        "context-engineering"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "I Have 6 Days to Make My AI Fighting Game Good Enough for $25,000",
@@ -41,9 +49,12 @@
       "publishedAt": "2026-12-12T22:56:08.000Z",
       "excerpt": "I have 6 days to make my 3D fighting game good enough for first place in a $25,000 game contest. Rogue Chip started as a flat picture of my character Daisy. Now she fights a giant robot boss in San Francisco in the year 2100, right in your web browser. Today I get it ready to enter, live, coding wi…",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "videojuegos con ia"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Terminas el día... y le mandas un prompt más #programacion",
@@ -54,7 +65,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "desgaste"
+      ]
     },
     {
       "title": "I Scrapped My Game for a Fighter Set in 2100",
@@ -65,7 +79,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Is Astra 6.3 the Best AI Model Now?",
@@ -73,10 +88,14 @@
       "source": "web-dev-cody",
       "publishedAt": "2026-12-12T20:03:13.000Z",
       "excerpt": "Learn to Build with AI: https://agenticjumpstart.com/ My Shooter Game: https://survivethenightgame.com/",
-      "topics": [],
+      "topics": [
+        "llm",
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
@@ -84,10 +103,19 @@
       "source": "ai-engineer",
       "publishedAt": "2026-12-12T20:00:22.000Z",
       "excerpt": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defense…",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "multi-agent",
+        "agents"
+      ],
+      "terms": [
+        "enjambre de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "fabricas",
+        "confianza"
+      ]
     },
     {
       "title": "Tu asistente de IA en Google Cloud: Tutorial de Gemini Cloud Assist desde cero",
@@ -95,10 +123,13 @@
       "source": "codigofacilito",
       "publishedAt": "2026-12-12T19:47:02.000Z",
       "excerpt": "🚀 Descubre más en los 12 días con Gemini https://codigofacilito.com/gemini 🐊 Síguenos en: Twitter: https://twitter.com/codigofacilito Facebook: https://facebook.com/codigofacilito Instagram: https://instagram.com/codigofacilito TikTok: codigofacilito.oficial",
-      "topics": [],
+      "topics": [
+        "gemini"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "How to get the most out of Claude Duet",
@@ -106,10 +137,16 @@
       "source": "claude-anthropic",
       "publishedAt": "2026-12-12T19:16:06.000Z",
       "excerpt": "Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message. Now available on IOS, Android, Mac, and web in more than 150 countries. We're working to bring it to the EEA, the UK, and Switzerland next. Get the app at claude.com/claude-duet",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "claude",
+        "agents"
+      ],
+      "terms": [
+        "agente proactivo"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Nano Banana 3 Changed Her Hair and Nothing Else",
@@ -117,10 +154,13 @@
       "source": "ray-fernando",
       "publishedAt": "2026-12-12T18:32:22.000Z",
       "excerpt": "As soon as I tell it this, Nano Banana will apply this one change. So this is the character. You can just grab the hair and say: make the hair bright red. It takes the scene, and in usually like 21 seconds or so (my guess), it changes that specific thing. Compared to what we had before, that's purp…",
-      "topics": [],
+      "topics": [
+        "multimodal-models"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "The abc conjecture [pdf]",
@@ -129,9 +169,12 @@
       "publishedAt": "2026-12-12T18:11:14.000Z",
       "excerpt": "",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "conjetura abc"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
@@ -142,7 +185,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Pesos abiertos: qué descargás cuando bajás un modelo",
@@ -150,10 +194,15 @@
       "source": "gentleman-programming",
       "publishedAt": "2026-12-12T17:02:36.000Z",
       "excerpt": "Poder descargar los pesos no te dice si tu máquina se banca el modelo. Video completo en el canal. https://youtu.be/JcmNuLGY0p4 #IA #Shorts #PesosAbiertos #ModelosDeIA #ModelosLocales",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "pesos abiertos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Cómo AI sabe todo lo que dices",
@@ -161,10 +210,13 @@
       "source": "platzi",
       "publishedAt": "2026-12-12T16:23:16.000Z",
       "excerpt": "🎄 Un curso gratis cada día hasta Navidad y tu suscripción anual a precio especial en https://platzi.com/adviento 🔥 ------------------------------------ Curso de Fundamentos de LLMs: https://platzi.com/llm Curso de Inglés Básico A1 para Principiantes: https://platzi.com/cursos/ingles-a1-principian…",
-      "topics": [],
+      "topics": [
+        "llm"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "I Tested GPT-6.3 Astra vs Gemini 4 Neon (Full Breakdown Across 5 Use Cases)",
@@ -172,10 +224,14 @@
       "source": "peter-yang",
       "publishedAt": "2026-12-12T16:16:45.000Z",
       "excerpt": "Copy my best AI workflows to save time and automate busywork: https://www.behindthecraft.com/?utm_source=youtube&utm_medium=news 🤝 Subscribe to my practical AI newsletter read by 150K+ professionals: https://creatoreconomy.so GPT-6.3 Astra is a big step up from 6.2, but it's not the best at everyt…",
-      "topics": [],
+      "topics": [
+        "gemini",
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Killing It With These Fake Sponsorships",
@@ -186,7 +242,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Is Python becoming the new assembly language?",
@@ -197,7 +254,10 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "¿Sabías que los modelos de Claude te pueden sabotear? Se niegan a hacer cierto trabajo: por ejemplo",
@@ -205,10 +265,16 @@
       "source": "midudev",
       "publishedAt": "2026-12-12T15:25:00.000Z",
       "excerpt": "¿Sabías que los modelos de Claude te pueden sabotear? Se niegan a hacer cierto trabajo: por ejemplo, pasar por ti un examen. O preparar datos de entrenamiento para modelos de IA. A veces se pasa y te puede dejar tirado en un momento crítico. ¿Te ha pasado? #claudecode #programacion #informatica #pr…",
-      "topics": [],
+      "topics": [
+        "claude",
+        "claude-code"
+      ],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "confianza"
+      ]
     },
     {
       "title": "¿Tu computadora puede correr un LLM?",
@@ -216,10 +282,14 @@
       "source": "platzi",
       "publishedAt": "2026-12-12T14:53:51.000Z",
       "excerpt": "¿Tu computadora puede correr un LLM? Con 16 GB de RAM y un modelo cuantizado, probablemente sí 💻 El Curso de Fundamentos de LLMs es el regalo de hoy: tómalo gratis en Platzi 🎁",
-      "topics": [],
+      "topics": [
+        "quantization",
+        "llm"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Docs, Slides, Design and Dashboard in Claude",
@@ -227,10 +297,13 @@
       "source": "ray-fernando",
       "publishedAt": "2026-12-12T14:03:23.000Z",
       "excerpt": "Did you know Claude Design moved? It lives inside the Claude app now, right next to Docs and Slides. It's in Artifacts, next to Docs, Slides and a Dashboard that's in beta. My Claude Design projects were already there, like the blog redesign I've been working on. This is very fluid. Very well done.…",
-      "topics": [],
+      "topics": [
+        "claude"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
@@ -238,10 +311,17 @@
       "source": "ai-engineer",
       "publishedAt": "2026-12-12T14:00:33.000Z",
       "excerpt": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and va…",
-      "topics": [],
+      "topics": [
+        "agents",
+        "multi-agent"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "fabricas",
+        "confianza"
+      ]
     },
     {
       "title": "OpenAI GPT-6.3 in 60 Seconds #shorts",
@@ -249,10 +329,14 @@
       "source": "developers-digest",
       "publishedAt": "2026-12-12T13:47:24.000Z",
       "excerpt": "OpenAI just dropped GPT-6.3 Astra three weeks after 6.2, generated its own launch video, hit 67.3% on Terminal-Bench 4.1 at $4.40 per task vs Opus at $14.50, and doubles pricing to $16/$60 across the entire request past 272K tokens. Watch the full 6-minute breakdown: https://youtu.be/RKiZZzl6tYc #o…",
-      "topics": [],
+      "topics": [
+        "gpt",
+        "llm"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "OpenAI GPT-6.3 in 6 Minutes",
@@ -260,10 +344,14 @@
       "source": "developers-digest",
       "publishedAt": "2026-12-12T12:51:38.000Z",
       "excerpt": "OpenAI just shipped GPT-6.3 Astra (gpt-6.3-astra) roughly three weeks after GPT-6.2, and even Sam Altman opened with \"Please forgive us for the last model. We are so back.\" It generated its own launch video, hit 67.3% on Terminal-Bench 4.1 at roughly one-third of Claude Opus 5.5's task cost, added …",
-      "topics": [],
+      "topics": [
+        "gpt",
+        "llm"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "How US and Chinese LLMs Build on Each Other",
@@ -271,10 +359,14 @@
       "source": "sebastian-raschka",
       "publishedAt": "2026-12-12T12:21:28.000Z",
       "excerpt": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
-      "topics": [],
+      "topics": [
+        "transformer",
+        "llm"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Search smuggling: AI rigs its research to prove its point",
@@ -283,9 +375,12 @@
       "publishedAt": "2026-12-12T06:09:21.000Z",
       "excerpt": "",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "investigacion con ia"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "hejingzhouai/geminidock",
@@ -293,10 +388,14 @@
       "source": "github-ai",
       "publishedAt": "2026-12-12T03:51:51.000Z",
       "excerpt": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI (★ 518)",
-      "topics": [],
+      "topics": [
+        "mcp",
+        "agents"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Cosmopolitan v5.0",
@@ -307,7 +406,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "51bodila/awesome-chatgpt-trading",
@@ -315,10 +415,14 @@
       "source": "github-ai",
       "publishedAt": "2026-12-11T21:31:11.000Z",
       "excerpt": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex. (★ 884)",
-      "topics": [],
+      "topics": [
+        "agents",
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Lean is cool, but have you heard of Dafny?",
@@ -327,9 +431,12 @@
       "publishedAt": "2026-12-11T17:42:32.000Z",
       "excerpt": "",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "verificacion formal"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
@@ -337,10 +444,14 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T17:12:56.000Z",
       "excerpt": "",
-      "topics": [],
+      "topics": [
+        "fine-tuning",
+        "rlhf"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     }
   ]
 }

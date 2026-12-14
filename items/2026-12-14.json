@@ -1,0 +1,546 @@
+{
+  "day": "2026-12-14",
+  "items": [
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a se…",
+      "topics": [
+        "agents",
+        "tool-use"
+      ],
+      "terms": [
+        "shot-scraper"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Por qué el multitasking no funciona",
+      "url": "https://www.youtube.com/shorts/_Xi31HLf2KA",
+      "source": "platzi",
+      "publishedAt": "2026-12-13T22:53:19.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Nano Banana 3 Made My Flat Game Girl Look 3D",
+      "url": "https://www.youtube.com/shorts/g5n1Lok7peg",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-13T22:32:00.000Z",
+      "excerpt": "This is a little too flat, and I want the side scroll thing to feel like more 3D. One line in Nano Banana 3: \"Make this a fully immersive 3D character for a video game side scroller.\" Interesting. This is sort of cool. (The moving clip after it is a separate ask, a video, not the same picture.) We'…",
+      "topics": [
+        "multimodal-models",
+        "diffusion-models"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. …",
+      "topics": [
+        "gpt",
+        "multimodal-models"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+      "source": "latent-space",
+      "publishedAt": "2026-12-13T22:14:15.000Z",
+      "excerpt": "A startup lands a $3M order from an AI lab in two weeks. Multiply by 26 and you get $78M. What would convince you the lab will come back 25 more times? Jessy Huang (@goodhartproof) has a theory about Silicon Valley. Founders are the policy, VCs are the reward model, and ARR is the reward. So what h…",
+      "topics": [
+        "rlhf"
+      ],
+      "terms": [
+        "reward hacking"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Astra 6.3 MEGA COOK Games",
+      "url": "https://www.youtube.com/watch?v=gqwc79MCIf4",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-13T22:12:19.000Z",
+      "excerpt": "I gave my game to a team of AI helpers. There are 5 days left in a $25,000 game contest, I have two games and a long polish list, so today we mega cook it live with GPT-6.3 Astra and you watch what they finish. I made both games with AI. Moon Goons is a multiplayer space game I started with GPT-6.3…",
+      "topics": [
+        "gpt"
+      ],
+      "terms": [
+        "desarrollo de juegos con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "ChatGPT estrena su modo más BESTIA: Pruebo el modo PERSISTENTE",
+      "url": "https://www.youtube.com/watch?v=XykdAg2-mUg",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-12-13T21:22:06.000Z",
+      "excerpt": "👉 Prueba Magnific: https://www.magnific.com/app/ai-image-generator?utm_source=youtube&utm_medium=content&utm_campaign=mitjana --- MARCAS DE TIEMPO 00:00 Inicio 01:12 Cómo se activa 02:49 Mi prueba 08:15 Del 3D al vídeo 10:44 Monumentos enteros 12:39 Espacios para usar 14:09 Videojuegos 15:12 Vídeo…",
+      "topics": [
+        "gpt",
+        "multimodal-models"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "¿Sientes que desperdicias tu suscripción de IA? #programacion",
+      "url": "https://www.youtube.com/shorts/X_MsT1G9lEE",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-13T21:02:44.000Z",
+      "excerpt": "Si no le tiras requerimientos a la IA todo el día, sientes que pierdes tokens y tiempo. Mejor cuida tu hobby: puede ser tu salud mental. Episodio completo de Café entre líneas #70 \"Entre tanta IA, ¿cuándo nos tomamos un descanso?\" en YouTube: https://youtu.be/TyluXhrjNw0 #programacion #ia #develope…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "desgaste"
+      ]
+    },
+    {
+      "title": "She Big: the iPhone Duo Next to a Yeti Cup",
+      "url": "https://www.youtube.com/shorts/TyZuyWNb3G0",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-13T20:32:17.000Z",
+      "excerpt": "A Yeti cup next to the open iPhone Duo, and she big. If you have a Yeti cup and you want to figure out how big this display is, look at this. Next to my other iPhone with the case, they're literally almost the same height, side by side. It fits right there, almost snug, so you got a little room. I …",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Astra 6.3 is a Great Model",
+      "url": "https://www.youtube.com/watch?v=ONnkTM1Kcqo",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-13T20:27:30.000Z",
+      "excerpt": "learn more about agentic coding with my course: https://agenticjumpstart.com/ https://survivethenightgame.com/",
+      "topics": [
+        "gpt",
+        "agents"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-13T20:00:15.000Z",
+      "excerpt": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings acro…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "revision de codigo automatizada"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Q&A con una Google Developer Expert",
+      "url": "https://www.youtube.com/watch?v=MeQq_fEvhTU",
+      "source": "codigofacilito",
+      "publishedAt": "2026-12-13T19:39:03.000Z",
+      "excerpt": "En esta sesión tendremos una conversación especial con Yesi Díaz, Google Developer Expert, quien compartirá su experiencia, consejos y aprendizajes sobre el desarrollo de aplicaciones web con inteligencia artificial. Además, tendremos un espacio para resolver algunas preguntas de la audiencia y com…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "contenido generado por ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Por qué TODO se está reescribiendo en Rust (y la IA tiene la culpa)",
+      "url": "https://www.youtube.com/watch?v=nqq3bwDmJNk",
+      "source": "bettatech",
+      "publishedAt": "2026-12-13T19:00:15.000Z",
+      "excerpt": "► Mi Academia de Ciencias de la Computación: https://link.bettatech.net/academia Sígueme en https://www.instagram.com/betta_tech/ ✉️ CONTACTO PROFESIONAL: ► Respuesta no garantizada: bettatechyt@gmail.com 📚 LIBROS 📚 Design Patterns ► https://amzn.to/39XuQlq Head First Design Patterns ► https://am…",
+      "topics": [],
+      "terms": [
+        "rust"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "My AI Agents Took Over My Mac, So I Just Played",
+      "url": "https://www.youtube.com/shorts/ZNrWrJtxllw",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-13T18:03:33.000Z",
+      "excerpt": "My AI agents kept launching my game over my work, so I gave up and played. A viewer gave me the fix: add a rule that tests cannot launch games over your application or take mouse priority. Download SayRay on the App Store: https://rfer.me/sayray",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "permisos de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "Google acaba de Cambiar los VÍDEOS GRATIS con Antigravity",
+      "url": "https://www.youtube.com/watch?v=whXvNH1cXv4",
+      "source": "alejavi-rivera",
+      "publishedAt": "2026-12-13T18:00:04.000Z",
+      "excerpt": "Google Antigravity se acaba de convertir en un editor y creador de vídeos por IA. Ahora puede crear cualquier tipo de vídeo en automático. 🎅🏼 Prueba Gratis el agente Manus AI desde aquí: https://manus.im/redeem?c=AR024W26 💣 Conoce NoticIArtificial, donde podrás estar a la última en IA GRATIS: ht…",
+      "topics": [
+        "gemini",
+        "multimodal-models"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "4 Apache Flink concepts every engineer should know",
+      "url": "https://www.youtube.com/shorts/loo36fQmlj0",
+      "source": "hello-interview",
+      "publishedAt": "2026-12-13T17:03:09.000Z",
+      "excerpt": "Processing data in real time sounds simple until you have to deal with late events, system failures, and constantly changing state. Here are 4 key concepts that make Apache Flink so powerful: stateful operators, checkpoints, watermarks, and windows. Save this for your next system design interview \ud83d…",
+      "topics": [],
+      "terms": [
+        "apache flink"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "My 12 Days to Christmas Is a Game Jam",
+      "url": "https://www.youtube.com/shorts/QoKVzU-1uUg",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-13T16:03:11.000Z",
+      "excerpt": "My 12 days to Christmas is a game jam, and I'm trying to get that $25,000. OpenGame's game jam runs from November 18th through December 18th, so people had a leg up, and they're already submitting their games. We haven't even got that close yet. In less than 3 hours, we came up with a game mechanic…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Why not just code in English? Or better, Dutch",
+      "url": "https://www.youtube.com/shorts/FZ8juG-_Aw8",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-13T16:00:37.000Z",
+      "excerpt": "If we already tell AI what we want in plain language, why keep Python at all? I have a suggestion. Full video: https://youtu.be/3xVXpgFz02I",
+      "topics": [
+        "prompting"
+      ],
+      "terms": [
+        "lenguaje de programacion para ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Why GitHub Copilot had no response to Claude Code",
+      "url": "https://www.youtube.com/shorts/EUEYiNAKgDU",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-13T15:30:22.000Z",
+      "excerpt": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+      "topics": [
+        "github-copilot",
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-13T14:26:20.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "pesos abiertos"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "No One Thought About Grandma Using the Phone",
+      "url": "https://www.youtube.com/shorts/pHgAQz2KIjw",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-13T14:03:34.000Z",
+      "excerpt": "No one thought about the grandma who was gonna use the phone. She just sees the button, the physical button. Where that tends to fall apart with really brilliant engineers is they get a little too pedantic. Like a Dilbert cartoon: yes, we're gonna design a phone, and the customer is only gonna unlo…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "HARU-122B - Same Voice AI, 30x Bigger Brain",
+      "url": "https://www.youtube.com/watch?v=63vIoQjWhtM",
+      "source": "sam-witteveen",
+      "publishedAt": "2026-12-13T14:00:34.000Z",
+      "excerpt": "In this video I look at Haru 122B the much bigger sibling of the 4B Duplex Voice model I recently looked at on the channel Haru-122B Launch Page: https://www.higurashi.ai/haru122b/ HF: https://huggingface.co/higurashi-ai/ GitHub: https://github.com/higurashi-ai/Haru Haru-4B Blog Post: https://blog.…",
+      "topics": [
+        "llm",
+        "multimodal-models"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-13T14:00:29.000Z",
+      "excerpt": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the …",
+      "topics": [
+        "vllm",
+        "agents",
+        "tool-use"
+      ],
+      "terms": [
+        "inferencia propia"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "Linear CEO on Why Software Factories Miss the Point | Karri Saarinen",
+      "url": "https://www.youtube.com/watch?v=i2dEwBIu6-E",
+      "source": "peter-yang",
+      "publishedAt": "2026-12-13T14:00:16.000Z",
+      "excerpt": "Copy my best AI workflows to save time and automate busywork: https://www.behindthecraft.com/?utm_source=youtube&utm_medium=podcast The bottleneck for product development now isn't code, it's human attention. While everyone is bragging about shipping 1,000+ PRs and building software factories, Karr…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "fabricas de software"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "fabricas"
+      ]
+    },
+    {
+      "title": "AI went from 3 seconds to 16+ hours. What happens in 2027?",
+      "url": "https://www.youtube.com/shorts/QSuKh4JZWk0",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-13T13:38:29.000Z",
+      "excerpt": "Four years ago, GPT-3.5 could handle a 36-second software task 50% of the time. By April 2026, frontier models crossed 16+ hours on METR's task-completion time horizon and broke the benchmark's ceiling. If this exponential trend holds into 2027, autonomous AI task length moves from days into multip…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "horizonte de tareas"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "DevTalles 284 - Orca: dirigir una flota de agentes",
+      "url": "https://www.youtube.com/watch?v=kElVSn6qHso",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-13T13:00:27.000Z",
+      "excerpt": "Llevo una semana usando Orca, un IDE pensado para dirigir varios agentes de IA en paralelo, y me hizo replantearme cómo trabajo. En este episodio de DevTalles Podcast les comparto mis primeras impresiones: lo que me sorprendió, lo que no me gustó y para quién creo que vale la pena. Hablamos de por …",
+      "topics": [
+        "agents",
+        "multi-agent"
+      ],
+      "terms": [
+        "ide para agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "AI Agents in 2027, Explained in 8 Minutes",
+      "url": "https://www.youtube.com/watch?v=nOn2sztvVyo",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-13T12:10:50.000Z",
+      "excerpt": "Nobody has a crystal ball for 2027, so in this video we look directly at the data: METR task-horizon exponentials, collapsing inference costs on Epoch AI, open-weight vs frontier models on Artificial Analysis, the AI 2027 timeline, and why proactive 24/7 agents are set to replace the chatbox. We al…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Más lento con IA que los demás (esa es mi ventaja)",
+      "url": "https://www.youtube.com/watch?v=rJeaSNUD1Cg",
+      "source": "web-reactiva",
+      "publishedAt": "2026-12-13T11:30:12.000Z",
+      "excerpt": "Fernando López crea herramientas con IA para empresas que no quieren sacar sus datos fuera. En esta charla cuenta cómo trabaja: usa modelos abiertos que elige con un benchmark propio, los ata con respuestas deterministas y le pide a la IA que se lo explique todo para no perder el control de lo que …",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "modelos abiertos"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Si aún crees que la IA no va a cambiar el mundo, mira esto",
+      "url": "https://www.youtube.com/watch?v=mpXu2y2KnWk",
+      "source": "eric-risco",
+      "publishedAt": "2026-12-13T11:00:30.000Z",
+      "excerpt": "Un Jeep de 1994 no pasaba la inspección. Su dueño conectó un Arduino de 3 dólares y puso a Claude y a Codex a trabajar en la centralita. Y eso ni siquiera entra en mi top 5. Estas son las 20 locuras con IA que más me han sorprendido en 2026, con proyectos de Claude Code, Codex y GPT-6.3 Astra. ¿Qué…",
+      "topics": [
+        "claude-code",
+        "gpt"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Bienvenida EN VIVO al Taller de Desarrollo Minimalista con IA 2027 - jonmircha",
+      "url": "https://www.youtube.com/watch?v=UL9wL-gNLkc",
+      "source": "jonmircha",
+      "publishedAt": "2026-12-13T06:21:14.000Z",
+      "excerpt": "Te doy la bienvenida al Taller de Desarrollo Minimalista con IA, edición 2027. En una hora te muestro lo que he construido con este flujo, de una carpeta vacía a un proyecto publicado, y respondo tus preguntas. Es público y gratis. Al terminar abre la plataforma, y si ya te inscribiste, te llega tu…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-13T05:21:47.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-13T01:05:38.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-12T21:18:38.000Z",
+      "excerpt": "",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "seguridad de agentes"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-12T20:19:27.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    },
+    {
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-12T10:35:10.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
+    }
+  ]
+}

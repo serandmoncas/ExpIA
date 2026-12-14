@@ -7,10 +7,14 @@
       "source": "latent-space",
       "publishedAt": "2026-12-12T04:30:34.000Z",
       "excerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-      "topics": [],
+      "topics": [
+        "gpt",
+        "reasoning-models"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "[AINews] TRACE Act tracks Open Weights Downloads",
@@ -18,10 +22,15 @@
       "source": "latent-space",
       "publishedAt": "2026-12-12T01:57:00.000Z",
       "excerpt": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-      "topics": [],
-      "terms": [],
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "ley de pesos abiertos"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "De prototipo a producción y arranque del hackathon - Bootcamp Gratuito Fundamentos AWS",
@@ -30,9 +39,12 @@
       "publishedAt": "2026-12-12T00:09:40.000Z",
       "excerpt": "Aprende desde cero con expertos en AWS a usar los servicios de la nube: https://codigofacilito.com/aws",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "aws"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "¡OpenAI HA VUELTO! El nuevo Astra es un salto ALUCINANTE",
@@ -40,10 +52,13 @@
       "source": "xavier-mitjana",
       "publishedAt": "2026-12-11T23:59:25.000Z",
       "excerpt": "OpenAI presenta el nuevo Astra 6.3. Un modelo con características únicas que puede ser un antes y un después para muchos profesionales. --- 👉 Descarga GRATIS la guía de Claude: https://acumbamail.com/newform/web/XsIjg8yogJeW43falVneB2kTXlsGut5NTQCwfavcXvxNTppqzYJo3/64650/ --- MARCAS DE TIEMPO 0:00…",
-      "topics": [],
+      "topics": [
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -51,10 +66,14 @@
       "source": "simon-willison",
       "publishedAt": "2026-12-11T23:52:35.000Z",
       "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you…",
-      "topics": [],
+      "topics": [
+        "agents",
+        "tool-use"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Keep exploring. Keep discovering. Keep thinking.",
@@ -65,7 +84,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Why Would an AI Agent Need Its Own Computer?",
@@ -73,10 +93,17 @@
       "source": "ray-fernando",
       "publishedAt": "2026-12-11T22:39:10.000Z",
       "excerpt": "Why would an AI agent need its own computer? I'm picking up my Lapis One at the Pamir AI office, live, to find out. Pamir says it's a small computer made just for your AI agents, so they stop sharing your laptop. I meet Wayne, turn it on, and ask how it works. Come ask your questions in chat. What …",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "computadora para agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "GPT-6.3 Astra",
@@ -84,10 +111,13 @@
       "source": "simon-willison",
       "publishedAt": "2026-12-11T22:30:41.000Z",
       "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analy…",
-      "topics": [],
+      "topics": [
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "How to Improve AI Agents With User Feedback",
@@ -95,10 +125,16 @@
       "source": "hamel-husain",
       "publishedAt": "2026-12-11T22:30:23.000Z",
       "excerpt": "Join the next AI Evals cohort: https://maven.com/parlance-labs/evals?promoCode=yt-2026 Get the free AI evals guide: https://bit.ly/evals-guide Lotte Verheyden from Langfuse walks through how to use user signals to decide which traces to review during error analysis. She covers when to move past ran…",
-      "topics": [],
+      "topics": [
+        "evals",
+        "agents"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "GPT 6.3 Astra Release...Is My New AI Game Better Than the One I Threw Away?",
@@ -106,10 +142,13 @@
       "source": "ray-fernando",
       "publishedAt": "2026-12-11T22:18:07.000Z",
       "excerpt": "Is my new AI game better than the one I threw away? The old one wasn't fun, so my AI helpers built a new one. Today I play it for the first time, live. Come ask me anything in chat. A girl named Daisy against a giant robot boss, in San Francisco in the year 2100. First place in OpenGame's game jam …",
-      "topics": [],
+      "topics": [
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Noticias programación: Hackeo a HashiCorp, Qwen 4, Revisa mejor tus PRs #CaféCodely",
@@ -118,9 +157,12 @@
       "publishedAt": "2026-12-11T21:43:59.000Z",
       "excerpt": "Directo del Café con Codely con las noticias tech de la semana! ﹤🍍﹥ Codely ├ 🎥 Suscríbete: https://youtube.com/c/CodelyTV?sub_confirmation=1 ├ 🔖 Cursos: https://cdly.to/cursos └ 👋 Redes sociales: ├ https://twitter.com/CodelyTV ├ https://twitch.tv/CodelyTV ├ https://instagram.com/CodelyTV ├ http…",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "revision de pull requests"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Detecting unreported random number generation in scientific papers",
@@ -131,7 +173,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Is Software Engineering Dead Because Of One Benchmark?",
@@ -139,10 +182,17 @@
       "source": "hamel-husain",
       "publishedAt": "2026-12-11T21:30:31.000Z",
       "excerpt": "A high coding benchmark score tells you a model is good at that benchmark's kind of repo. Read a few of the tasks and you'll see how specific the setup is, the repo structure, the bug style, how much the prompt gives away. If your codebase looks different, test the model on your own issues before y…",
-      "topics": [],
-      "terms": [],
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "benchmarks de codigo"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "datasette-graphql 3.2a0",
@@ -150,10 +200,13 @@
       "source": "simon-willison",
       "publishedAt": "2026-12-11T21:16:05.000Z",
       "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-      "topics": [],
+      "topics": [
+        "agents"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
@@ -161,10 +214,14 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T21:12:51.000Z",
       "excerpt": "",
-      "topics": [],
+      "topics": [
+        "gpt",
+        "claude"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Un videojuego con TypeScript y Three.js",
@@ -175,7 +232,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Why Agents Get Worse Over Time and How Subagents Fix It",
@@ -183,10 +241,19 @@
       "source": "langchain-oficial",
       "publishedAt": "2026-12-11T20:10:15.000Z",
       "excerpt": "Give an agent ten companies to research and by company seven its context window is buried in notes from the first six. Deep Agents, LangChain's open-source agent harness, has subagents built in, so the main agent can hand each task to a separate agent with a fresh context window and get back only t…",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "agents",
+        "multi-agent",
+        "context-engineering"
+      ],
+      "terms": [
+        "subagentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Nadie lo sabe todo, ni la IA: el FOMO es real #programacion",
@@ -195,9 +262,14 @@
       "publishedAt": "2026-12-11T20:05:03.000Z",
       "excerpt": "Sentir que te quedas atrás con cada herramienta nueva tiene nombre. Y nadie, ni siquiera la IA, lo sabe todo. Episodio completo de Café entre líneas #70 \"Entre tanta IA, ¿cuándo nos tomamos un descanso?\" en YouTube: https://youtu.be/TyluXhrjNw0 #programacion #ia #developer #fomo #sindromedelimposto…",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "fomo"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "desgaste"
+      ]
     },
     {
       "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
@@ -205,10 +277,16 @@
       "source": "ai-engineer",
       "publishedAt": "2026-12-11T20:00:09.000Z",
       "excerpt": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agen…",
-      "topics": [],
+      "topics": [
+        "agents",
+        "evals"
+      ],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "holy sh*t, they're back",
@@ -216,10 +294,13 @@
       "source": "theo-t3gg",
       "publishedAt": "2026-12-11T19:21:30.000Z",
       "excerpt": "GPT 6.3.is actually insane, my god, they should have just called this GPT-7 instead. And I can't believe I'm saying it but OpenAI is back. Thanks to WorkOS for sponsoring! Check them out here: https://soydev.link/workos Check out my chaotic creations (like slopwater aka moonfall aka fishslop) at ht…",
-      "topics": [],
+      "topics": [
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
@@ -227,10 +308,18 @@
       "source": "cole-medin",
       "publishedAt": "2026-12-11T19:00:07.000Z",
       "excerpt": "Get started with Claude Code on the Max plan: https://clau.de/ColeMedin I built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I've shared a lot of ideas for building one, but I've never shown you exactly how mine works until now. So t…",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "claude-code",
+        "context-engineering"
+      ],
+      "terms": [
+        "segundo cerebro"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -238,10 +327,13 @@
       "source": "openai-news",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "topics": [],
+      "topics": [
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "GPT-6.3 Astra",
@@ -249,10 +341,13 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T18:57:48.000Z",
       "excerpt": "https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418",
-      "topics": [],
+      "topics": [
+        "gpt"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "novedades",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Build a Stateless MCP Server with Spring AI 2.1",
@@ -260,10 +355,14 @@
       "source": "dan-vega",
       "publishedAt": "2026-12-11T18:51:26.000Z",
       "excerpt": "I'll show you how to build an MCP server that asks users for more information with Spring AI 2.1. We'll use the MCP 2026-07-28 spec to collect coffee orders without keeping a session open. I start with what changed in the protocol, how stateless requests work, and when to choose modern over the old…",
-      "topics": [],
+      "topics": [
+        "mcp",
+        "tool-use"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "A new blender to video AI workflow",
@@ -271,10 +370,13 @@
       "source": "tommy-geoco",
       "publishedAt": "2026-12-11T18:22:20.000Z",
       "excerpt": "Video with code / AI is completely solved. Not 80%. Not “for quick cuts.” Not just video generation. Video for full post-production editing of narrative and motion graphics editing is completely capable now, and every major studio I talk to is using it. So are we on our documentaries. ​ ​And it’s n…",
-      "topics": [],
+      "topics": [
+        "multimodal-models"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "The holidays are busy, and so is your to-do list",
@@ -282,10 +384,14 @@
       "source": "claude-anthropic",
       "publishedAt": "2026-12-11T18:21:58.000Z",
       "excerpt": "Here are four Claude for Small Business skills that can take a few things off it, from checking your cash flow before payday to turning one video into a newsletter and a carousel.",
-      "topics": [],
+      "topics": [
+        "claude",
+        "agent-skills"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Crush v1.0",
@@ -293,10 +399,13 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T18:05:42.000Z",
       "excerpt": "https:&#x2F;&#x2F;github.com&#x2F;charmbracelet&#x2F;crush",
-      "topics": [],
+      "topics": [
+        "agents"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "UK police are using phone-extraction technology against activists",
@@ -307,7 +416,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Should Python be redesigned for AI agents?",
@@ -316,9 +426,12 @@
       "publishedAt": "2026-12-11T17:00:33.000Z",
       "excerpt": "I barely write code by hand anymore, so should programming languages be designed for AI agents instead of humans? I think a few features would make Python a lot better at it. Full video: https://youtu.be/3xVXpgFz02I",
       "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "terms": [
+        "lenguaje de programacion para agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Gemini ya vive en Gmail, Drive y Meet, sin instalar nada",
@@ -326,10 +439,13 @@
       "source": "platzi",
       "publishedAt": "2026-12-11T16:53:07.000Z",
       "excerpt": "¿Cuántas pestañas de Google tienes abiertas ahora? Gemini ya vive en Gmail, Drive y Meet, sin instalar nada 💡 Aprende a usarlo en el Curso de Gemini de Platzi 👉",
-      "topics": [],
+      "topics": [
+        "gemini"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Crea agentes de IA desde cero con TypeScript",
@@ -337,10 +453,15 @@
       "source": "midudev",
       "publishedAt": "2026-12-11T16:45:06.000Z",
       "excerpt": "Crea tu propio agente de IA desde cero con TypeScript: herramientas propias, MCP, multiagente y memoria persistente 🤖🏃‍♂️ En este video construimos un agente con Strands Agents SDK, el SDK de código abierto de AWS. Es una entrenadora de running que se conecta a mi reloj COROS por MCP para revisar…",
-      "topics": [],
+      "topics": [
+        "agents",
+        "mcp",
+        "multi-agent"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
@@ -348,10 +469,13 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T16:36:22.000Z",
       "excerpt": "",
-      "topics": [],
+      "topics": [
+        "claude"
+      ],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Anthropic got rid of coding interviews",
@@ -360,9 +484,14 @@
       "publishedAt": "2026-12-11T16:31:02.000Z",
       "excerpt": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
       "topics": [],
-      "terms": [],
+      "terms": [
+        "entrevistas tecnicas"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "roles"
+      ]
     },
     {
       "title": "GitHub Sponsors sigue creciendo en mi cuenta",
@@ -373,7 +502,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Dispatches from O&#x27;Reilly: The interfaces are arriving",
@@ -381,10 +511,14 @@
       "source": "stackoverflow-blog",
       "publishedAt": "2026-12-11T16:26:38.000Z",
       "excerpt": "What agent interoperability standards change.",
-      "topics": [],
+      "topics": [
+        "mcp",
+        "a2a"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
@@ -392,10 +526,15 @@
       "source": "aws-ml-blog",
       "publishedAt": "2026-12-11T16:12:47.000Z",
       "excerpt": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk …",
-      "topics": [],
+      "topics": [
+        "agents",
+        "claude",
+        "anthropic-api"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "What If Python Was Designed for AI Agents?",
@@ -403,10 +542,15 @@
       "source": "arjancodes",
       "publishedAt": "2026-12-11T16:00:13.000Z",
       "excerpt": "📬 The Friday Loop (free weekly newsletter): https://thefridayloop.com. Python was designed to make programming easier for humans. But if AI agents now write most of the code, should programming languages be redesigned for them instead? Do we need new syntax, a new language, or is natural language …",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "lenguaje de programacion para agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "No te faltan neuronas... Te falta práctica",
@@ -417,7 +561,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Ollama Too Slow? The Hidden Number That Shows Why",
@@ -425,10 +570,13 @@
       "source": "leon-van-zyl",
       "publishedAt": "2026-12-11T15:00:39.000Z",
       "excerpt": "Run your Ollama model with --verbose to see its real speed (the eval rate, 120 tokens per second here), then turn Qwen 4's reasoning effort down for quicker answers. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI c…",
-      "topics": [],
+      "topics": [
+        "ollama"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Qwen 4 Built an App That Runs on Qwen 4. For Free.",
@@ -436,10 +584,15 @@
       "source": "leon-van-zyl",
       "publishedAt": "2026-12-11T15:00:12.000Z",
       "excerpt": "Qwen 4 in Smol Coder builds an Invoice Checker that sends invoice photos to Qwen 4 in Ollama on my own PC, and it catches a $90 mismatch. No inference costs. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI coding co…",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "ollama"
+      ],
+      "terms": [
+        "qwen"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Easing power grid congestion",
@@ -450,7 +603,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Radius",
@@ -461,7 +615,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Clase 2: La correspondencia de Santa- conecta tu código con Gemini y convierte al modelo en Santa",
@@ -469,10 +624,14 @@
       "source": "codigofacilito",
       "publishedAt": "2026-12-11T14:56:58.000Z",
       "excerpt": "En esta sesión aprenderás a conectar tu código con un modelo de inteligencia artificial utilizando Gemini Enterprise Agent Platform y Google Gen AI SDK. A través de un ejercicio práctico de pregunta y respuesta, integraremos un modelo de lenguaje capaz de responder las cartas enviadas desde la inte…",
-      "topics": [],
+      "topics": [
+        "gemini",
+        "llm"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Aviso: crear subagentes con roles especializados y predefinidos es una mala práctica si usas modelos",
@@ -480,10 +639,14 @@
       "source": "midudev",
       "publishedAt": "2026-12-11T14:53:30.000Z",
       "excerpt": "Aviso: crear subagentes con roles especializados y predefinidos es una mala práctica si usas modelos frontera. Duplica trabajo, fragmenta contexto, aumenta costes y añade complejidad innecesaria. No lo digo yo, lo explica Anthropic en una guía completa en su web. ¿Y tú sigues usando sub-agentes con…",
-      "topics": [],
+      "topics": [
+        "multi-agent",
+        "agents"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "16 ants on a circle",
@@ -494,7 +657,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Claude Code Review, explained",
@@ -502,10 +666,18 @@
       "source": "claude-anthropic",
       "publishedAt": "2026-12-11T14:26:14.000Z",
       "excerpt": "Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what a good review looks like and made its findings worth trusting, with lessons you can apply to your own review system. Learn more about Code …",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "claude-code",
+        "evals"
+      ],
+      "terms": [
+        "revision de codigo automatizada"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro",
@@ -513,10 +685,17 @@
       "source": "ai-engineer",
       "publishedAt": "2026-12-11T14:00:16.000Z",
       "excerpt": "Faster coding agents can leave engineers stuck supervising more work. Doug Clauson shares how the Kiro Crew team moved from individual sessions to memory, schedules, pipelines and orchestration. He explains why tests, focused review gates and a clear review record matter as concurrency grows, then …",
-      "topics": [],
+      "topics": [
+        "agents",
+        "multi-agent"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "fabricas",
+        "revision"
+      ]
     },
     {
       "title": "We can't tell AI models apart anymore",
@@ -524,10 +703,13 @@
       "source": "syntax",
       "publishedAt": "2026-12-11T13:08:38.000Z",
       "excerpt": "Are web designers cooked? Scott, CJ are joined by special guest, Ryan Vogel to compete to see if they can tell which AI model created each web design 🔥 Be the ~19,500th person to join our super tasty newsletter https://bit.ly/syntax_snackpack Ryan on YouTube: @vogeldev Ryan on X: https://x.com/rya…",
-      "topics": [],
+      "topics": [
+        "llm"
+      ],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Estrategias docentes para las nuevas generaciones de estudiantes universitarios",
@@ -538,7 +720,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
@@ -546,10 +729,13 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T12:28:05.000Z",
       "excerpt": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50847856",
-      "topics": [],
+      "topics": [
+        "llm"
+      ],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Whoops We All Relied on Microsoft and Got Burned Again",
@@ -560,7 +746,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "NEW PODCAST 🔥| What if other civilisations are a billion years ahead of us? - Martin Rees",
@@ -571,7 +758,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "OpenFace – A permanent archive for open-source AI models",
@@ -582,7 +770,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Turning watts into tokens without melting the rack",
@@ -593,7 +782,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Unpatched critical vulnerabilities in orjson",
@@ -604,7 +794,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "How do AI agents behave when facing human and AI adversaries?",
@@ -612,10 +803,17 @@
       "source": "metr-blog",
       "publishedAt": "2026-12-11T08:00:00.000Z",
       "excerpt": "",
-      "topics": [],
-      "terms": [],
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "seguridad de agentes"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "confianza"
+      ]
     },
     {
       "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
@@ -623,10 +821,14 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T01:58:35.000Z",
       "excerpt": "https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre...",
-      "topics": [],
+      "topics": [
+        "claude",
+        "reasoning-models"
+      ],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Pretraining data can play a large role in misalignment",
@@ -634,10 +836,13 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-11T01:42:06.000Z",
       "excerpt": "",
-      "topics": [],
+      "topics": [
+        "llm"
+      ],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -645,10 +850,17 @@
       "source": "openai-news",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "excerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "gpt"
+      ],
+      "terms": [
+        "seguridad"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -656,10 +868,16 @@
       "source": "hugging-face",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "excerpt": "",
-      "topics": [],
+      "topics": [
+        "multi-agent",
+        "agents"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": [
+        "fabricas"
+      ]
     },
     {
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
@@ -670,7 +888,8 @@
       "topics": [],
       "terms": [],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     },
     {
       "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
@@ -678,10 +897,13 @@
       "source": "hackernews-ai",
       "publishedAt": "2026-12-10T08:34:00.000Z",
       "excerpt": "",
-      "topics": [],
+      "topics": [
+        "claude"
+      ],
       "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "eje": "herramientas",
+      "taggedAt": "2026-12-14T03:23:06.526Z",
+      "trabajo": []
     }
   ]
 }
