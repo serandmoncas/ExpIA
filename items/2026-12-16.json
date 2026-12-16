@@ -1,0 +1,768 @@
+{
+  "day": "2026-12-16",
+  "items": [
+    {
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "excerpt": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "topics": [
+        "gpt"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
+      "excerpt": "https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...",
+      "topics": [],
+      "terms": [
+        "pesos abiertos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-15T23:54:07.000Z",
+      "excerpt": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Dat…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "entorno de ejecucion aislado"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-15T22:58:14.000Z",
+      "excerpt": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "entorno de ejecucion aislado"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
+      "excerpt": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "entorno de ejecucion aislado"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-15T22:27:05.000Z",
+      "excerpt": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "topics": [],
+      "terms": [
+        "gestion de secretos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+      "url": "https://www.youtube.com/watch?v=doT2Ngir3KA",
+      "source": "cole-medin",
+      "publishedAt": "2026-12-15T22:23:26.000Z",
+      "excerpt": "Evals are just unit tests for your agents. That's the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing. (Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every on…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "ejecucion duradera"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "excerpt": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "modelo de decision"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "excerpt": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "topics": [
+        "evals",
+        "agents"
+      ],
+      "terms": [
+        "estandar de evaluacion de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Why Is Grading AI Harder Than Grading Exams?",
+      "url": "https://www.youtube.com/shorts/I3laWHC-G48",
+      "source": "hamel-husain",
+      "publishedAt": "2026-12-15T21:30:43.000Z",
+      "excerpt": "Grading is usually the hardest part of an eval to get right. A teacher can mark a stack of exams by hand, your grader has to make the same call thousands of times without drifting. Write down exactly what a pass looks like before you build it, then check its decisions against your own on a sample.",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "calificacion automatica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T21:02:43.000Z",
+      "excerpt": "Hacker News&#x27; speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there&#x27;s been a noticeable lag during navigation. I&#x27;m not sure if it&#x27;s my network, my user profile, or H…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Hill climbing with Claude Code",
+      "url": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-15T20:52:38.000Z",
+      "excerpt": "An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading. Article on evals, hill climbing and the Claude Code skill used in this video: …",
+      "topics": [
+        "evals",
+        "claude-code"
+      ],
+      "terms": [
+        "ascenso por colina"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-15T20:43:18.000Z",
+      "excerpt": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evalu…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "amazon bedrock"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-15T19:38:01.000Z",
+      "excerpt": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
+      "topics": [
+        "guardrails",
+        "agents"
+      ],
+      "terms": [
+        "politica de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-15T19:22:56.000Z",
+      "excerpt": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match productio…",
+      "topics": [
+        "evals",
+        "fine-tuning"
+      ],
+      "terms": [
+        "monitorizacion de modelos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "El «momento iPhone» de ChatGPT: probamos Skydive",
+      "url": "https://www.youtube.com/watch?v=U6xd70pabew",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-12-15T19:11:35.000Z",
+      "excerpt": "OpenAI revoluciona como usamos la tecnología con el nuevo skydive. Lo pongo a prueba en profundidad. 🦣 Prueba Mammouth AI (publi) : https://mammouth.ai --- MARCAS DE TIEMPO 00:00 Inicio 00:44 Qué es Skydive 02:41 Patrocinio: Mammouth 03:57 Cómo se usa 05:14 Nuestras pruebas 05:20 Prueba 1 06:38 Pr…",
+      "topics": [
+        "gpt"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "generacion de musica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "aprendizaje en contexto tabular"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "openai-news",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "topics": [],
+      "terms": [
+        "juicio humano"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "openai-news",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "topics": [
+        "gpt"
+      ],
+      "terms": [
+        "seguridad informatica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "excerpt": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "generacion de video"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "excerpt": "",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "investigacion cientifica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "One dev, a new language, three months: the story of Exact",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-15T17:37:25.000Z",
+      "excerpt": "The creator of Expo built a new &#8220;AI-native&#8221; language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "topics": [],
+      "terms": [
+        "lenguaje de programacion para ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "excerpt": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "investigacion cientifica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-15T16:39:10.000Z",
+      "excerpt": "Most teams start with a Q&amp;A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&amp;A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the economics sh…",
+      "topics": [
+        "agents",
+        "rag"
+      ],
+      "terms": [
+        "agentes de chat"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Harness engineering in practice: moving Deep Insight from development to production",
+      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-15T16:34:45.000Z",
+      "excerpt": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS Fargate, Amazon S3 as a …",
+      "topics": [
+        "agents",
+        "harness-engineering"
+      ],
+      "terms": [
+        "ejecucion de codigo en produccion"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-15T16:32:34.000Z",
+      "excerpt": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents, and the design decisio…",
+      "topics": [
+        "multi-agent",
+        "agents"
+      ],
+      "terms": [
+        "humano en el bucle"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T16:03:32.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Should Python have a built-in way to say why code exists?",
+      "url": "https://www.youtube.com/shorts/n5vvU2QQw5I",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-15T16:00:01.000Z",
+      "excerpt": "AI agents need the reason behind your code, and today it's scattered across docs, comments and chats. What if intent were part of the language? Full video: https://youtu.be/3xVXpgFz02I",
+      "topics": [
+        "context-engineering"
+      ],
+      "terms": [
+        "intencion en el codigo"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-15T15:58:40.000Z",
+      "excerpt": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphr…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "aprendizaje"
+      ]
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "robotica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T15:31:05.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T15:26:14.000Z",
+      "excerpt": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gen…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "aprendizaje"
+      ]
+    },
+    {
+      "title": "Boris Acket: Instruments in Everything",
+      "url": "https://www.youtube.com/watch?v=Aq1eIkQQNfk",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-15T15:25:35.000Z",
+      "excerpt": "EINDER is Boris’s ongoing series about the pull between control and surrender. Two vast sheets of ultralight fabric float overhead like an artificial sky, moved by 284 fans and a precisely programmed system. But what happens up there can never be fully controlled. Air currents collide; gravity pull…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "excerpt": "",
+      "topics": [
+        "transfer-learning"
+      ],
+      "terms": [
+        "modelos fundacionales tabulares"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "topics": [],
+      "terms": [
+        "uso cientifico de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "How much would my daily token usage cost in cloud APIs vs running it locally? #ASUS #ProArtP16",
+      "url": "https://www.youtube.com/shorts/hPB0bepJ-pg",
+      "source": "cole-medin",
+      "publishedAt": "2026-12-15T14:59:33.000Z",
+      "excerpt": "Running my local agent crew on the ASUS ProArt P16, powered by NVIDIA RTX Spark. 176 GitHub issues in a day: about $6.60 through a cloud API vs about $0.24 in electricity. ASUS ProArt P16: https://asus.click/h7607_cole_medin Full setup and results: https://github.com/coleam00/local-agent-crew #ad @…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "costo de tokens local"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T14:53:47.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "contribuciones generadas con ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "MiniCPM5-15B-A2.5B",
+      "url": "https://www.youtube.com/shorts/wowLtZcHH3Y",
+      "source": "sam-witteveen",
+      "publishedAt": "2026-12-15T14:15:29.000Z",
+      "excerpt": "Check out the full video for a break down of this vs Nanbiege4.3-3B",
+      "topics": [
+        "llm"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "excerpt": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "topics": [],
+      "terms": [
+        "uso de ia en ocupaciones"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "source": "two-minute-papers",
+      "publishedAt": "2026-12-15T12:39:27.000Z",
+      "excerpt": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astra https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf Sources: https://x.com/Dimillian/status/2131676819099361417 https://x.…",
+      "topics": [
+        "gpt"
+      ],
+      "terms": [
+        "seguridad de modelos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "excerpt": "",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "modelo de decision"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "openai-news",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "topics": [],
+      "terms": [
+        "revision de codigo con ia"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "source": "metr-blog",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "excerpt": "",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "monitorizacion de agentes"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "openai-news",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agentes empresariales"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T01:44:10.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "excerpt": "",
+      "topics": [
+        "diffusion-models"
+      ],
+      "terms": [
+        "generacion en navegador"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "texto a voz"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-14T17:25:06.000Z",
+      "excerpt": "for the last six months we&#x27;ve been training small open-weight models on anonymized llm traces from production environments, and they&#x27;ve been beating astra and fable on most narrowly scoped tasks we worked with. we&#x27;d already been reviewing traces every week for the last 2 years to imp…",
+      "topics": [
+        "fine-tuning"
+      ],
+      "terms": [
+        "post-entrenamiento"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    }
+  ]
+}
