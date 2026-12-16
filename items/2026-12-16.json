@@ -2,6 +2,811 @@
   "day": "2026-12-16",
   "items": [
     {
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-16T20:36:31.000Z",
+      "excerpt": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a…",
+      "topics": [
+        "agents",
+        "mcp"
+      ],
+      "terms": [
+        "investigacion de clientes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "El peor error de un programador antes de irse de vacaciones #programacion",
+      "url": "https://www.youtube.com/shorts/BPXPN_eAXfQ",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-16T20:05:51.000Z",
+      "excerpt": "Dejar la puerta abierta para que tu jefe te llame en vacaciones. Y si la empresa no respeta tu descanso, ¿por qué darías el extra? Episodio completo de Café entre líneas #71 \"Programador de vacaciones y novedades\" en YouTube: https://youtu.be/pFOEWblu8Aw #programacion #developer #vacaciones #burnou…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "excerpt": "",
+      "topics": [
+        "multimodal-models"
+      ],
+      "terms": [
+        "conversacion en tiempo real"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+      "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-16T20:00:29.000Z",
+      "excerpt": "Code can pass a review and still violate the behavior a business needs. Taylor demonstrates Gitar with three pull requests in a ticketing application, moving from an initial review to contextual rules and automated fixes. Ticket transfers, hidden fees and repeat scans show why intent matters alongs…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "revision de codigo con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "My Game Is Playable. I'm Not Blown Away",
+      "url": "https://www.youtube.com/watch?v=lLxnu2pFrZk",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T20:00:21.000Z",
+      "excerpt": "I'm not here to play. We're here to play for real, and I'm pulling out all the stops. Most people already had two weeks on me, and I'm going for first place in OpenGame's game jam. Day 4: the drawings and ideas we handed off the night before turned into a full, playable game. Fable, Opus 5.5 and Dr…",
+      "topics": [],
+      "terms": [
+        "game jam"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-16T19:53:32.000Z",
+      "excerpt": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to con…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "defensa cibernetica autonoma"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Este vídeo mete miedo al miedo. Un programador pidió a Skydive de OpenAI que clonase Apple Notes us",
+      "url": "https://www.youtube.com/shorts/QlDx8JtlNWM",
+      "source": "midudev",
+      "publishedAt": "2026-12-16T19:34:27.000Z",
+      "excerpt": "Este vídeo mete miedo al miedo. Un programador pidió a Skydive de OpenAI que clonase Apple Notes usando Claude Code y se fue a cocinar... 50 minutos después tenía una réplica casi idéntica. Sin intervención humana. Y encima con mejor rendimiento. Me ha volado la cabeza... ¿y tú qué opinas? #softwar…",
+      "topics": [
+        "claude-code",
+        "agents"
+      ],
+      "terms": [
+        "clonacion de software con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Migrating the Messages API from Python to Rust",
+      "url": "https://www.youtube.com/watch?v=fTWF6Z_CdyA",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-16T19:32:27.000Z",
+      "excerpt": "Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request Arvin Aminpour (Member of Technical Staff, Claude Platform) and Bharat Mediratta (Member of Technical Staff, Claude Platform) discuss how they directed Claude through this large scal…",
+      "topics": [
+        "claude",
+        "claude-code",
+        "anthropic-api"
+      ],
+      "terms": [
+        "migracion de codigo con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Can You Get ChatGPT Skydive? Where It Works, Launch Day",
+      "url": "https://www.youtube.com/shorts/lF81j7f8oCs",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T19:03:25.000Z",
+      "excerpt": "Can you get ChatGPT Skydive? Here's where it works on launch day (Dec 14), from OpenAI's own page and my stream. OpenAI's Availability section: \"We're rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Ki…",
+      "topics": [],
+      "terms": [
+        "skydive"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "If You Never Cared About Code Quality Before, AI Will Make You",
+      "url": "https://www.youtube.com/watch?v=pYuuttkx-NY",
+      "source": "modern-software-engineering",
+      "publishedAt": "2026-12-16T19:00:21.000Z",
+      "excerpt": "Does code quality still matter in the era of artificial intelligence? As software development shifts toward agentic AI, AI software factory models, and autonomous AI coding agents, many engineers wonder if we can stop reading code entirely. In this video on modern software engineering, Emily Bache …",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "calidad de codigo"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "El futuro de la IA está en buenas manos",
+      "url": "https://www.youtube.com/watch?v=5GQjVK2wR_I",
+      "source": "midudev",
+      "publishedAt": "2026-12-16T18:45:24.000Z",
+      "excerpt": "El CEO de Anthropic consulta sus decisiones con un caballo. Y sí, va en serio. Analizamos la entrevista de Dario Amodei con TIME, sus predicciones sobre la IA para 2027, el futuro del empleo y los riesgos para la humanidad. ¿Héroe o villano?",
+      "topics": [],
+      "terms": [
+        "riesgos de la ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "roles"
+      ]
+    },
+    {
+      "title": "A day with Claude Duet",
+      "url": "https://www.youtube.com/shorts/0vH2F5fSEbI",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-16T17:56:04.000Z",
+      "excerpt": "Claude Duet, a proactive agent for work, is out of research preview. Here’s one workday with it, message by message. Now available on iOS, Android, Mac, and web in more than 150 countries. We’re working to bring it to the EEA, the UK, and Switzerland next. Get the app at claude.com/claude-duet",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "agente proactivo"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Clase 3: La correspondencia de Santa - Guarda las cartas en una base de datos de Google Cloud",
+      "url": "https://www.youtube.com/watch?v=8v5SSiOtqus",
+      "source": "codigofacilito",
+      "publishedAt": "2026-12-16T17:37:48.000Z",
+      "excerpt": "En esta sesión aprenderás a conectar tu aplicación con una base de datos en Google Cloud para almacenar la información de los usuarios. A través de un ejercicio práctico, desarrollaremos junto con el agente la integración necesaria para guardar las cartas que los usuarios envían desde nuestra págin…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "base de datos en la nube"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "raven-1: A Model for Evaluating Agent Trajectories",
+      "url": "https://www.youtube.com/watch?v=65RiSOu0ZX0",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-16T17:35:06.000Z",
+      "excerpt": "raven-1 is a Trajectory Model from LangChain, a new type of model designed specifically to evaluate agent trajectories. It pushes the Pareto frontier on accuracy and cost, so it's cheap enough to use on every agent run, and it can analyze trajectories spanning millions of tokens. In this video, Ank…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "modelo de trayectorias"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "20+ Year Game Dev Explains How to Make AAA-Level Game Characters",
+      "url": "https://www.youtube.com/watch?v=9uHkJP1CA5w",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T17:26:48.000Z",
+      "excerpt": "Making a realistic person for a game is really hard, and you can't just prompt your way there. Avetis has 20+ years in game dev, and he used GPT 6.3 Astra to build Humanoit, a 3D human editor that runs in your browser. Then he open sourced it. Today he's showing me how it all works. Try Humanoit: h…",
+      "topics": [],
+      "terms": [
+        "modelado 3d"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "La ciberseguridad tiene más futuro que nunca con la IA",
+      "url": "https://www.youtube.com/shorts/aZ4NuwznCGg",
+      "source": "mouredev",
+      "publishedAt": "2026-12-16T17:13:06.000Z",
+      "excerpt": "¿La ciberseguridad tiene futuro con la IA? Tiene más futuro que nunca. Cada vez delegamos más en la IA y guardamos menos el control. Como ya nos escupe el código, asumimos que es correcto. El resultado es que cada vez hay más problemas de seguridad, y muchas empresas se callan cuando la lían. No ha…",
+      "topics": [],
+      "terms": [
+        "seguridad del codigo generado"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-16T17:06:32.000Z",
+      "excerpt": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "adopcion de ia en equipos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Con Claude Code puedes automatizar tareas repetitivas, resumir Slack o preparar una entrevista",
+      "url": "https://www.youtube.com/shorts/l2NTsMg9Aiw",
+      "source": "platzi",
+      "publishedAt": "2026-12-16T17:03:26.000Z",
+      "excerpt": "Con Claude Code puedes automatizar tareas repetitivas, resumir Slack o preparar una entrevista sin escribir una línea de código ⚡ El Curso de Claude Code para No Programadores es el regalo de hoy: tómalo gratis en Platzi 🎁",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [
+        "automatizacion sin codigo"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "no-programadores"
+      ]
+    },
+    {
+      "title": "5 ways queues solve system design problems",
+      "url": "https://www.youtube.com/shorts/HTjfmxnJH6U",
+      "source": "hello-interview",
+      "publishedAt": "2026-12-16T17:01:34.000Z",
+      "excerpt": "Imagine you’re processing ad clicks. You partition by advertiserId, so all of Nike’s clicks hash to the same Kafka partition. Then Nike launches a huge campaign. That one partition gets slammed while the others still have plenty of spare capacity. That’s a 𝐡𝐨𝐭 𝐩𝐚𝐫𝐭𝐢𝐭𝐢𝐨𝐧. Here are some c…",
+      "topics": [],
+      "terms": [
+        "colas de mensajes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://www.youtube.com/watch?v=ASQOSHacnS8",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-16T16:56:31.000Z",
+      "excerpt": "Almost all engineers at Block used AI – but it didn’t make shipping to production faster. How come? Today’s guest is Angie Jones, VP of Developer Experience at the Agentic AI Foundation, who’s also a Java Champion, and a maintainer of Goose, an open-source AI agent. At Block, she headed up AI educa…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "adopcion de ia en equipos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "The only agentic workflow you need today",
+      "url": "https://www.youtube.com/shorts/qGPQ3ia3jrE",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-16T16:52:31.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ Other things I'm building: https://survivethenightgame.com/",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "codificacion agentica"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "I'm Not a Game Developer. First Place Is $25,000",
+      "url": "https://www.youtube.com/shorts/GUv8a6uCQgM",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T16:47:06.000Z",
+      "excerpt": "$100,000 on the line in a new game contest, and I'm not a game developer. First place is $25,000, and right now I don't even know what the game is, but I have some type of idea. A chip inside of the brain. Then Opus 5.5 in Factory's Droid comes back with The Chip. Everyone spawns as a human, and a …",
+      "topics": [],
+      "terms": [
+        "game jam"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "no-programadores"
+      ]
+    },
+    {
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-16T16:43:51.000Z",
+      "excerpt": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you d…",
+      "topics": [
+        "agents",
+        "guardrails"
+      ],
+      "terms": [
+        "autonomia de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "The new kind of design tool in 2027",
+      "url": "https://www.youtube.com/shorts/dzCnpjTh15o",
+      "source": "tommy-geoco",
+      "publishedAt": "2026-12-16T16:35:33.000Z",
+      "excerpt": "I’ve spent years asking you guys what design tools you use. Today I get to ask you to try ours 🥹 Ridd and I just opened the beta for Inflight Studio, the shared space for making design decisions. Check it out",
+      "topics": [],
+      "terms": [
+        "herramienta de diseno"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Anthropic me mandó un regalo por revisar sus certificaciones",
+      "url": "https://www.youtube.com/shorts/nkNosF6Mn5w",
+      "source": "daniel-avila",
+      "publishedAt": "2026-12-16T16:29:09.000Z",
+      "excerpt": "Me llegó un regalo de Anthropic. Este es diferente del que me va a llegar del equipo de Claude Code. Fue por participar como experto en la revisión de las preguntas de sus próximas certificaciones. Dale like y comenta si quieres saber qué tipo de preguntas vienen. #Shorts #Anthropic #Claude #Certif…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "certificaciones de ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "ataques con ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "google-deepmind-blog",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "excerpt": "",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "ciberdefensa"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "AI agents don't care about saving keystrokes",
+      "url": "https://www.youtube.com/shorts/5dfrLQyVQ4Q",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-16T16:00:22.000Z",
+      "excerpt": "Short syntax like list comprehensions mattered when people typed every line. When AI writes the code, being explicit and easy to verify matters more. Full video: https://youtu.be/3xVXpgFz02I",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "codigo explicito"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "google-ai-blog",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [
+        "ciberdefensa"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "La IA eliminará estos TRABAJOS en 2027 (descubre cómo proteger el tuyo)",
+      "url": "https://www.youtube.com/watch?v=t4eCtczlOPY",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-12-16T15:59:10.000Z",
+      "excerpt": "👉 Descubre el CRM Smart de HubSpot (publi): https://clickhubspot.com/61365c --- 👉 Descarga GRATIS la guía de Claude: https://acumbamail.com/newform/web/XsIjg8yogJeW43falVneB2kTXlsGut5NTQCwfavcXvxNTppqzYJo3/64650/ --- MARCAS DE TIEMPO 0:00 Intro 0:45 El día de los despidos 1:51 «Es una excusa» 4:0…",
+      "topics": [],
+      "terms": [
+        "despidos por ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "roles"
+      ]
+    },
+    {
+      "title": "Alex Cornell - The Prototype That Became Muse",
+      "url": "https://www.youtube.com/watch?v=2SXW5PuvoiU",
+      "source": "dive-club",
+      "publishedAt": "2026-12-16T15:55:50.000Z",
+      "excerpt": "This week's episode is with Alex Cornell (https://www.alexcornell.com/) and we're doing a deep dive into the design of Muse (Meta's AI agent app - https://muse.ai/). Alex takes us on the journey from his initial prototype through the current state of the app, all while explaining the design decisio…",
+      "topics": [],
+      "terms": [
+        "diseno de agentes"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-16T15:54:59.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "modo ia de busqueda"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Public-Key Cryptography Explained With a Calculator",
+      "url": "https://www.youtube.com/shorts/3u02rH_uHtQ",
+      "source": "syntax",
+      "publishedAt": "2026-12-16T15:31:20.000Z",
+      "excerpt": "An excerpt from the full video explaining cryptography and encryption. https://www.youtube.com/watch?v=Fxb0Xq4wSyw ---------------------------------------------------------------------------- http://www.syntax.fm Brought to you by https://sentry.io/syntax #explainer #maths #programming #coding #enc…",
+      "topics": [],
+      "terms": [
+        "criptografia de clave publica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-16T15:19:06.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "alternativa de codigo abierto"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "You NEED to Stop Using One LLM for All Your AI Coding",
+      "url": "https://www.youtube.com/shorts/iUk8zzzqHkU",
+      "source": "cole-medin",
+      "publishedAt": "2026-12-16T14:56:28.000Z",
+      "excerpt": "You should never be using the same model for all of your AI coding anymore. In my testing, a big frontier model planning and reviewing with an open model like GLM writing the code came out about four times cheaper with basically the same results. Tirion, a new free coding agent from Sonar, makes mi…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "modelo abierto para codigo"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Can ChatGPT Skydive Teach My Kids How Google Works?",
+      "url": "https://www.youtube.com/shorts/AMKtiwDEw1E",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T14:32:46.000Z",
+      "excerpt": "Can ChatGPT Skydive teach kids how Google works? OpenAI Skydive had just come out, so I asked it for a quick explainer drawing at a fifth grade level, so a fifth grader could explain it to a third grader. \"I'm trying to teach my kids to be engineers. I don't think they know visually what's actually…",
+      "topics": [],
+      "terms": [
+        "skydive"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "El terrible delito de Alva Majo",
+      "url": "https://www.youtube.com/watch?v=G08EfRjMtC4",
+      "source": "midudev",
+      "publishedAt": "2026-12-16T14:30:12.000Z",
+      "excerpt": "Alva Majo ha cometido el terrible \"delito\" de utilizar Claude Code para desarrollar su último videojuego. Analizamos la polémica, las críticas y el rechazo que sigue generando la inteligencia artificial en el mundo de la programación. ¿Usar IA te hace peor desarrollador? Articulo analizado: https:/…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [
+        "rechazo a la ia en programacion"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "aprendizaje"
+      ]
+    },
+    {
+      "title": "What 2 Billion Codex Tokens Gets You: A Zombie Game",
+      "url": "https://www.youtube.com/watch?v=0UktUvk8eUE",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-16T14:29:24.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ Other things I'm building: https://survivethenightgame.com/",
+      "topics": [],
+      "terms": [
+        "codex"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "71 Café entre líneas - Las vacaciones de un desarrollador",
+      "url": "https://www.youtube.com/watch?v=pFOEWblu8Aw",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-16T14:04:50.000Z",
+      "excerpt": "¿Te puedes ir de vacaciones sin que tu jefe te llame? En este episodio de Café entre líneas, hablamos de lo que pasa cuando el programador se va de vacaciones: los errores más comunes antes de irte, qué dejar listo y documentado, por qué no hacer deploy a producción justo antes de salir y por qué u…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-16T14:00:25.000Z",
+      "excerpt": "Chat is not always the right interface for an agent’s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how t…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "interfaz para agentes"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "fabricas",
+        "revision"
+      ]
+    },
+    {
+      "title": "The Last Model Tier List of 2026 (I hope)",
+      "url": "https://www.youtube.com/watch?v=B8VvqTBBnYE",
+      "source": "theo-t3gg",
+      "publishedAt": "2026-12-16T13:00:17.000Z",
+      "excerpt": "It's December so it's time for another round of \"which model should you actually be using today\" so lets get into it, cause Astra 6.3 shook things up a bunch. Thank you Blacksmith for sponsoring! Check them out at: https://soydev.link/blacksmith Want to sponsor a video? Learn more here: https://soy…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "ranking de modelos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "excerpt": "",
+      "topics": [
+        "hugging-face"
+      ],
+      "terms": [
+        "seguridad de modelos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Poteto's secret to quality AI Code",
+      "url": "https://www.youtube.com/watch?v=oUxt3qG3QvE",
+      "source": "syntax",
+      "publishedAt": "2026-12-16T12:00:17.000Z",
+      "excerpt": "Scott and CJ sit down with Lauren Tan (aka Poteto) of Grok Bot to talk about shipping 3,000 PRs a month without drowning in slop. They dig into hardening your agent's environment, banning code comments, context in file names, formal verification with TLA+ and Lean, and AI-first programming language…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "verificacion formal"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "harness",
+        "revision"
+      ]
+    },
+    {
+      "title": "How to Stop Wasting Tokens on AI Agents",
+      "url": "https://www.youtube.com/watch?v=SuNJeh0vvZI",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T11:57:06.000Z",
+      "excerpt": "Theo Luan and Luke Alvoeiro, engineers at Factory, share how to stop wasting tokens on AI agents (starts at 4:30) This stream is sponsored by Factory. I'm building live with Factory Workstreams. https://rfer.me/workstreams2026 Going fast with AI is the easy part. I've seen a lot of people burn a to…",
+      "topics": [
+        "agents",
+        "context-engineering"
+      ],
+      "terms": [
+        "consumo de tokens"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-16T11:02:32.000Z",
+      "excerpt": "",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "radiologia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "source": "two-minute-papers",
+      "publishedAt": "2026-12-16T10:26:22.000Z",
+      "excerpt": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/ Sources: https://x.com/stevibe/status/2132463675219091664 https://x.com/Dav338876/status/2132498350578581585 https://x.com/Super_Nius/statu…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "modelos chinos abiertos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "How I Run a Team of AI Agents With Factory Workstreams",
+      "url": "https://www.youtube.com/watch?v=tYp_xDWNZ28",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T10:20:09.000Z",
+      "excerpt": "This stream is sponsored by Factory. I'm building live with Factory Workstreams. https://rfer.me/workstreams2026 Going fast with AI is the easy part. I've seen a lot of people burn a ton of tokens and never get something good. I'm at Factory's office to show you how I work now, with a team of AI ag…",
+      "topics": [
+        "agents",
+        "multi-agent"
+      ],
+      "terms": [
+        "flujos de trabajo con agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "fabricas",
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Adapting Teamwork for AI-Assisted Software Development",
+      "url": "https://www.youtube.com/watch?v=vyxYLmHUIj0",
+      "source": "deeplearning-ai",
+      "publishedAt": "2026-12-16T09:00:15.000Z",
+      "excerpt": "Learn More: https://bit.ly/3YhYZtP AI has made implementing code much faster, but teams that have not adapted their development process have not fully benefited. More code needs to be integrated, tested, and merged; team members need to coordinate better; and decisions about what to build next need…",
+      "topics": [],
+      "terms": [
+        "proceso de equipo con ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Cómo crear un producto usando una Software Factory: Yarrtube #laFunción 11x03",
+      "url": "https://www.youtube.com/watch?v=Z3QJjVkY13s",
+      "source": "codelytv",
+      "publishedAt": "2026-12-16T06:08:14.000Z",
+      "excerpt": "Estamos con Sergi en directo analizando cómo usa su Software Factory para crear Yarrtube. Sigue a Sergi → https://www.linkedin.com/feed/update/urn:li:activity:7512878578292727809/ Interés en Software Factories → https://cdly.to/interes-factories ﹤🍍﹥ Codely ├ 🎥 Suscríbete: https://youtube.com/c/Co…",
+      "topics": [],
+      "terms": [
+        "fabricas de software"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "fabricas"
+      ]
+    },
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explore…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "source": "latent-space",
@@ -13,6 +818,58 @@
       "terms": [],
       "eje": "novedades",
       "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-16T04:54:00.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-16T03:48:24.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "I'm Building My Own Opus Clip From Scratch With Astra 6.3",
+      "url": "https://www.youtube.com/watch?v=oNTBh5mZA9w",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-16T03:19:22.000Z",
+      "excerpt": "This stream is sponsored by Factory. I'm building live with Factory Workstreams. https://rfer.me/workstreams2026 Editing video is hard, and it takes forever. So I'm building my own Opus Clip from scratch, an app that goes through your long videos with Astra 6.3, finds the clips, and lets you review…",
+      "topics": [],
+      "terms": [
+        "edicion de video con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Brutal Ducks: Clon de Worms con (Phaser4+Javascript) #3",
+      "url": "https://www.youtube.com/watch?v=wjrqGB5PnvM",
+      "source": "manzdev",
+      "publishedAt": "2026-12-16T00:46:51.000Z",
+      "excerpt": "Continuamos con nuestro juego hecho en Phaser4, utilizando modelos de IA y algo de IA local ¿Te apuntas?",
+      "topics": [],
+      "terms": [
+        "phaser"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
       "trabajo": []
     },
     {
@@ -30,6 +887,68 @@
       "trabajo": []
     },
     {
+      "title": "You're Using the Wrong AI to Design Websites",
+      "url": "https://www.youtube.com/shorts/bIVWoalsF8o",
+      "source": "kole-jain",
+      "publishedAt": "2026-12-16T00:32:54.000Z",
+      "excerpt": "Try Linen: https://linen.ai Why do so many AI-generated websites look the same? Instead of relying on traditional chat models to design websites, try using diffusion models to generate more creative designs, then let your favourite AI coding tool bring them to life. #ad #webdesign #ai #uidesign",
+      "topics": [
+        "diffusion-models"
+      ],
+      "terms": [
+        "diseno web con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "openai-news",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "excerpt": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "topics": [
+        "openai-api"
+      ],
+      "terms": [
+        "traduccion en tiempo real"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "openai-news",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "topics": [],
+      "terms": [
+        "revision de seguridad"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "hugging-face",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "excerpt": "",
+      "topics": [
+        "tokenization"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
       "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "source": "simon-willison",
@@ -44,6 +963,24 @@
       "eje": "herramientas",
       "taggedAt": "2026-12-16T05:37:41.669Z",
       "trabajo": []
+    },
+    {
+      "title": "AI Assistant Lock-In",
+      "url": "https://www.youtube.com/watch?v=8Hwe0s1oPxo",
+      "source": "kent-c-dodds",
+      "publishedAt": "2026-12-15T23:07:16.000Z",
+      "excerpt": "Every agent wants to keep you in its ecosystem, and the deeper you go, the better it gets. But as soon as you try to leave, you're cooked. Here's how I treat my agents like employees, so when I fire one, the work it did for me stays with me. Better with Kent - durable skills for people who ship sof…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "portabilidad de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "harness"
+      ]
     },
     {
       "title": "datasette-agent-sandbox-sprites 0.1a0",
@@ -111,6 +1048,20 @@
       ]
     },
     {
+      "title": "My Viewers Shot Me Down in the Game I Built With AI",
+      "url": "https://www.youtube.com/shorts/C0C-7wZC5WM",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-15T22:16:57.000Z",
+      "excerpt": "I'm racing for $25K first place in OpenGame's game jam with Moon Goons, the multiplayer space game I built with AI. On my stream, my viewers play it against me. Double kill, triple kill: \"I'm unstoppable right now.\" Then a viewer, Nova, shot me down. \"Am I still number one?\" The round ended on VICT…",
+      "topics": [],
+      "terms": [
+        "game jam"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "hackernews-ai",
@@ -146,6 +1097,25 @@
       ]
     },
     {
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+      "source": "latent-space",
+      "publishedAt": "2026-12-15T21:45:59.000Z",
+      "excerpt": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to b…",
+      "topics": [
+        "agents",
+        "evals"
+      ],
+      "terms": [
+        "benchmarks de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
       "title": "Why Is Grading AI Harder Than Grading Exams?",
       "url": "https://www.youtube.com/shorts/I3laWHC-G48",
       "source": "hamel-husain",
@@ -164,6 +1134,22 @@
       ]
     },
     {
+      "title": "Cuatro agentes, la misma tarea",
+      "url": "https://www.youtube.com/shorts/9ntm9yL7K5A",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-15T21:03:23.000Z",
+      "excerpt": "Lancé cuatro agentes con la misma tarea para ver cuál la resolvía mejor, y cómo Orca simplifica trabajar con worktrees. Episodio completo: https://youtu.be/kElVSn6qHso #agentesdeia #orca #worktrees #programacion #shorts",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "worktrees"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
       "title": "Ask HN: Is Hacker News getting slower?",
       "url": "https://news.ycombinator.com/item?id=50910683",
       "source": "hackernews-ai",
@@ -173,6 +1159,18 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Si 0÷0 fuera igual a 1, con un par de igualdades podrías demostrar que 1 = 2",
+      "url": "https://www.youtube.com/shorts/aihgq1BrA1w",
+      "source": "platzi",
+      "publishedAt": "2026-12-15T20:55:19.000Z",
+      "excerpt": "Si 0÷0 fuera igual a 1, con un par de igualdades podrías demostrar que 1 = 2 🤯 El Curso de Fundamentos de Matemáticas es el regalo de hoy: tómalo gratis en Platzi 🎁",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
       "trabajo": []
     },
     {
@@ -208,6 +1206,39 @@
       "eje": "arquitectura",
       "taggedAt": "2026-12-16T05:37:41.669Z",
       "trabajo": []
+    },
+    {
+      "title": "Can ChatGPT Skydive Turn My Beatbox Into a Beat?",
+      "url": "https://www.youtube.com/shorts/K_WftNDzOAE",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-15T20:06:34.000Z",
+      "excerpt": "Can ChatGPT Skydive turn a beatbox into a beat? I beatboxed live on my stream, hands off the mouse, and asked it to put it in and figure out the BPM. Skydive's guess: \"About 110 BPM by ear.\" I kept asking for slower until it hit 90: \"Stop. Yeah, that's it.\" Then the hi-hats went in. \"Oh my God, you…",
+      "topics": [],
+      "terms": [
+        "skydive"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+      "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-15T20:00:32.000Z",
+      "excerpt": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "pull requests de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "fabricas",
+        "revision"
+      ]
     },
     {
       "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
@@ -246,6 +1277,32 @@
       "trabajo": []
     },
     {
+      "title": "What Cryptographers Mean by \"Broken\"",
+      "url": "https://www.youtube.com/shorts/kg8SzyYvSHU",
+      "source": "syntax",
+      "publishedAt": "2026-12-15T19:19:56.000Z",
+      "excerpt": "A clip from \"What does \"Breaking Encryption\" actually mean?\" ------------------------------------------------------------------------------ http://www.syntax.fm Brought to you by https://sentry.io/syntax #news #explained #encryption #crypto #syntax #webdev #aiengineering",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "openpilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "conduccion autonoma"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
       "title": "El «momento iPhone» de ChatGPT: probamos Skydive",
       "url": "https://www.youtube.com/watch?v=U6xd70pabew",
       "source": "xavier-mitjana",
@@ -257,6 +1314,44 @@
       "terms": [],
       "eje": "novedades",
       "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Tus audífonos graban todo lo que dices",
+      "url": "https://www.youtube.com/shorts/KP8M7gzFhSg",
+      "source": "platzi",
+      "publishedAt": "2026-12-15T18:54:35.000Z",
+      "excerpt": "👉 Platzi es la escuela de tecnología online más grande de habla hispana. Con tu suscripción tienes acceso a cursos en diferentes áreas de aprendizaje: Desarrollo e ingeniería Inteligencia artificial Data Science Diseño y UX Marketing Negocios y emprendimiento Producción audiovisual Liderazgo y man…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "¡Este modelo de IA lee tu mente!",
+      "url": "https://www.youtube.com/watch?v=Qah8f0vn2sY",
+      "source": "midudev",
+      "publishedAt": "2026-12-15T18:43:23.000Z",
+      "excerpt": "¿Puede la inteligencia artificial leer tu mente? Meta acaba de presentar Universal Brain Model, una IA capaz de interpretar la actividad cerebral, identificar imágenes que estás viendo y descifrar lo que escribes. Te explico cómo funciona, sus posibilidades y hasta dónde puede llegar. ¡El futuro ya…",
+      "topics": [],
+      "terms": [
+        "interfaces cerebro-computadora"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "🚨 Medio millón de tarjetas bancarias potencialmente expuestas en España. Y hemos tardado DOS SEMANA",
+      "url": "https://www.youtube.com/shorts/Rp8s_dHzjdA",
+      "source": "midudev",
+      "publishedAt": "2026-12-15T18:30:26.000Z",
+      "excerpt": "🚨 Medio millón de tarjetas bancarias potencialmente expuestas en España. Y hemos tardado DOS SEMANAS en enterarnos. Han hackeado Redsys, la plataforma por la que pasan buena parte de los pagos con tarjeta en España, en plena campaña del Black Friday. 💳 ¿Qué datos podrían haberse filtrado? → Númer…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
       "trabajo": []
     },
     {
@@ -366,6 +1461,23 @@
       "trabajo": []
     },
     {
+      "title": "Hit a vibecoding wall? Vibe smells to the rescue!",
+      "url": "https://www.youtube.com/watch?v=g1lRJ73QZak",
+      "source": "jo-van-eyck",
+      "publishedAt": "2026-12-15T17:32:51.000Z",
+      "excerpt": "Lots of people are building with AI. And lots of people are hitting walls. Software engineers used to talk about \"code smells\", stuff they look out for in code to prevent things from going wrong. This video introduces the similar idea of \"vibe smells\". How can you detect when something \"smells off\"…",
+      "topics": [],
+      "terms": [
+        "vibecoding",
+        "olores de codigo"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "source": "google-ai-blog",
@@ -379,6 +1491,32 @@
       ],
       "eje": "novedades",
       "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Can ChatGPT Skydive Play Video Games?",
+      "url": "https://www.youtube.com/shorts/gY2f7ae0Z44",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-15T17:07:02.000Z",
+      "excerpt": "Can ChatGPT Skydive play video games? I let it play Moon Goons, my own multiplayer space game, live on the day Skydive came out. \"Oh my God, we're dying. How come you're not able to control the game?\" Skydive's answer: \"Steering works, but the input lag makes aiming hard. I collided and then got hi…",
+      "topics": [],
+      "terms": [
+        "skydive"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Hackearon REDSYS el Black Friday ¿está TU TARJETA?",
+      "url": "https://www.youtube.com/watch?v=vr25PFcouIg",
+      "source": "joaquin-ruiz",
+      "publishedAt": "2026-12-15T16:45:37.000Z",
+      "excerpt": "Entre el 27 y el 30 de noviembre, en plena semana del Black Friday y el Cyber Monday, atacaron la pasarela de comercio electrónico de Redsys, la empresa que procesa casi todos los pagos con tarjeta de los bancos españoles, y se llevaron justo los tres datos que hacen falta para comprar por internet…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
       "trabajo": []
     },
     {
@@ -435,6 +1573,20 @@
       "trabajo": [
         "confianza"
       ]
+    },
+    {
+      "title": "Claude Code me mandó un regalo por reportar un bug",
+      "url": "https://www.youtube.com/shorts/sK06YcKzmLU",
+      "source": "daniel-avila",
+      "publishedAt": "2026-12-15T16:28:39.000Z",
+      "excerpt": "Me mandaron un regalo por haber reportado un bug en Claude Code. Fue hace bastante tiempo que se los envié, pero qué bueno que se acordaron de mí 🙌 #Shorts #ClaudeCode #Anthropic #IA",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
@@ -495,6 +1647,20 @@
       "trabajo": []
     },
     {
+      "title": "Can ChatGPT Skydive Draw a Dog That Doesn't Look Like a Tiger?",
+      "url": "https://www.youtube.com/shorts/CvJhtjF2dfk",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-15T15:32:44.000Z",
+      "excerpt": "\"Hey, Skydive, can you also create like a really cute schnauzer?\" ChatGPT Skydive drew one fast, live on my stream. \"That kind of looks like a cat. I'm not going to lie. It looks like a tiger.\" So I asked it to pull up some pictures of schnauzers for reference, then make another one next to the fir…",
+      "topics": [],
+      "terms": [
+        "skydive"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
       "title": "ZRuby: A Ruby Implementation in Zig",
       "url": "https://github.com/tenderlove/zruby",
       "source": "hackernews-ai",
@@ -549,6 +1715,24 @@
       "trabajo": []
     },
     {
+      "title": "¿Delegas todo en la IA? Cuidado con esto",
+      "url": "https://www.youtube.com/watch?v=yzara1wu-f0",
+      "source": "mouredev",
+      "publishedAt": "2026-12-15T15:00:29.000Z",
+      "excerpt": "¿Y si alguien estuviera dando órdenes a tu IA sin que tú lo supieras? Esto es precisamente lo que se ha descubierto en GitLab, una de las plataformas de desarrollo de software más utilizadas del mundo. Como programadores, cada vez delegamos más tareas en la IA. Pero hay algo que nunca deberíamos de…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "inyeccion de prompts"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
       "title": "How scientists really use AI, according to new data",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "source": "google-ai-blog",
@@ -595,6 +1779,50 @@
       ]
     },
     {
+      "title": "ChatGPT Skydive Is Actually Pretty Insane",
+      "url": "https://www.youtube.com/watch?v=5n3HB6tuNHA",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-15T14:45:15.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ https://survivethenightgame.com/",
+      "topics": [],
+      "terms": [
+        "skydive"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Dejé de usar OpenAI y ahora programo con Astra todos los días",
+      "url": "https://www.youtube.com/watch?v=ATDh5qCK518",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-15T14:32:38.000Z",
+      "excerpt": "GPT-6.3 Astra | ¿Por qué volví a programar con OpenAI si Opus ganó la revisión de código? Tenía seis meses gratis de OpenAI y ni lo usaba. Hoy laburo con Astra Medium todos los días. ¿Qué me hizo cambiar de opinión? Les di las mismas 96 pruebas a ocho perfiles. Las 768 ejecuciones dieron verde. Des…",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "modelos de programacion"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "How I Make Thumbnails With ChatGPT Skydive, Hands Off",
+      "url": "https://www.youtube.com/shorts/LqZB_HXHQBM",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-15T14:17:04.000Z",
+      "excerpt": "ChatGPT Skydive made the thumbnail for my livestream, hands off. \"We're having Skydive control Claude Code.\" Skydive typed the prompt, not me, and the covers came back. Then I asked: \"Maybe should we put Skydive on the thumbnail? So that way they know this is powered by Skydive.\" It made the logo v…",
+      "topics": [],
+      "terms": [
+        "skydive"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
       "title": "MiniCPM5-15B-A2.5B",
       "url": "https://www.youtube.com/shorts/wowLtZcHH3Y",
       "source": "sam-witteveen",
@@ -609,6 +1837,38 @@
       "trabajo": []
     },
     {
+      "title": "¡ChatGPT SkyDive es SALVAJE!",
+      "url": "https://www.youtube.com/watch?v=7txxEiQRqFw",
+      "source": "midudev",
+      "publishedAt": "2026-12-15T14:04:09.000Z",
+      "excerpt": "GPT-6.3 Astra me ha volado la cabeza. Analizamos el nuevo modelo de OpenAI, su modo persistente de hasta 24 horas, sus capacidades de programación, generación 3D y remasterización de vídeos en 4K. ¿Estamos ante la IA más potente hasta la fecha? 00:00 GPT-6.3 Astra: ¿La mejor IA del mundo? 00:46 Mod…",
+      "topics": [],
+      "terms": [
+        "modo persistente"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-15T14:00:21.000Z",
+      "excerpt": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and …",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "revision de pull requests"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "source": "google-ai-blog",
@@ -620,6 +1880,34 @@
       ],
       "eje": "novedades",
       "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "Talking To Models Shouldn't Suck",
+      "url": "https://www.youtube.com/shorts/F-gYdGez1_M",
+      "source": "theo-t3gg",
+      "publishedAt": "2026-12-15T13:00:38.000Z",
+      "excerpt": "Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check out my Twitch, Twitter, Discord more at https://t3.gg S/O @Ph4seon3 for the awesome edit 🙏",
+      "topics": [],
+      "terms": [
+        "interfaz de conversacion"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
+      "trabajo": []
+    },
+    {
+      "title": "This Might Change Computers Forever",
+      "url": "https://www.youtube.com/watch?v=UJMrCTgJi0I",
+      "source": "theo-t3gg",
+      "publishedAt": "2026-12-15T13:00:20.000Z",
+      "excerpt": "OpenAI made Skydive, an ai tool that makes your mouse and keyboard useless... so I tried controlling my Mac by voice live on stream :D Thanks to Parallel for Sponsoring! Check them out here: https://soydev.link/parallel Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check …",
+      "topics": [],
+      "terms": [
+        "control por voz"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
       "trabajo": []
     },
     {
@@ -652,6 +1940,22 @@
       ],
       "eje": "novedades",
       "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "github-ai",
+      "publishedAt": "2026-12-15T09:45:49.000Z",
+      "excerpt": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. (★ 963)",
+      "topics": [
+        "mcp"
+      ],
+      "terms": [
+        "captura de pantalla"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
       "trabajo": []
     },
     {
@@ -716,6 +2020,20 @@
       "terms": [],
       "eje": null,
       "taggedAt": "2026-12-16T05:37:41.669Z",
+      "trabajo": []
+    },
+    {
+      "title": "EschatiaLabs/localdive",
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "source": "github-ai",
+      "publishedAt": "2026-12-15T01:30:06.000Z",
+      "excerpt": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use al…",
+      "topics": [],
+      "terms": [
+        "computer use local"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-16T20:50:35.320Z",
       "trabajo": []
     },
     {
