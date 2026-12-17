@@ -1,0 +1,43 @@
+---
+id: post-quantum-cryptography
+title: Criptografía post-cuántica
+kind: concept
+category:
+  - safety
+released: 2024-08
+audience:
+  - technical
+  - business
+level: intermediate
+requires: []
+related:
+  - llm
+  - guardrails
+status: rising
+summary: Cifrado diseñado para resistir computadoras cuánticas. Los avances de la IA en criptografía han vuelto más urgente adoptarlo.
+verified: false
+added: '2026-12-11'
+---
+
+## Para qué sirve
+
+La criptografía post-cuántica reúne algoritmos pensados para resistir ataques de computadoras cuánticas, que podrían romper sistemas muy usados hoy, como RSA y las curvas elípticas. Protege lo mismo que el cifrado actual: conexiones web, firmas digitales, contraseñas y datos guardados.
+
+Entra en el mapa de la IA porque OpenAI y Anthropic informaron avances en criptografía logrados con sus modelos. **Eso no significa que RSA esté roto**, pero sí que la amenaza ya no depende solo de las computadoras cuánticas y que conviene preparar la migración.
+
+## Cómo se usa
+
+En la mayoría de los proyectos no se programa nada de esto a mano: se actualizan las librerías y los servicios que ya lo incorporan. Un plan razonable es:
+
+1. **Hacer un inventario** de dónde usas cifrado: TLS, SSH, firmas, tokens y copias de seguridad.
+2. **Actualizar** servidores, navegadores y librerías a versiones con soporte post-cuántico.
+3. **Preferir esquemas híbridos o compuestos**, que combinan un algoritmo clásico con uno nuevo. OpenSSH, por ejemplo, agregó soporte para ML-DSA 87 junto con ECDSA P-384.
+4. **Diseñar para poder cambiar de algoritmo** sin reescribir el sistema.
+
+Nunca inventes tu propio cifrado ni aceptes uno propuesto por un asistente de IA: usa implementaciones revisadas.
+
+## Para no técnicos
+
+El cifrado es la cerradura que protege tus mensajes, compras y cuentas. Las cerraduras actuales se basan en problemas matemáticos muy difíciles. La criptografía post-cuántica es un nuevo tipo de cerradura, preparado para herramientas mucho más potentes que las de hoy.
+
+Como usuario, lo más útil es **mantener actualizados el navegador, el teléfono y las aplicaciones**, porque el cambio llega con esas actualizaciones. En una empresa, vale la pena preguntar a los proveedores si tienen un plan de migración, sobre todo si guardan datos que deben seguir siendo secretos por muchos años.

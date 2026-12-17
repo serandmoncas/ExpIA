@@ -170,7 +170,8 @@ test('/radar/trabajo muestra el aviso de que mide la conversación, no el mercad
   await page.goto('/radar/trabajo')
   await expect(page.getByRole('heading', { name: 'El trabajo con IA', level: 1 })).toBeVisible()
   await expect(page.getByTestId('trabajo-aviso')).toContainText('no el mercado laboral')
-  await expect(page.getByText('Aún no hay semanas con sección de trabajo.')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Lo que mostró cada semana', level: 2 })).toBeVisible()
+  await expect(page.getByTestId('trabajo-semana').first()).toBeVisible()
 })
 
 test('/radar enlaza a /radar/trabajo', async ({ page }) => {
