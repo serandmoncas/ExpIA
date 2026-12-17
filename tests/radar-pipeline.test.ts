@@ -243,7 +243,7 @@ describe('runRadar con archivo: trabajo', () => {
     const dir = makeDir(ARCHIVE_FILES)
     const { client, calls } = fakeClient(TRABAJO_JUDGEMENT)
     const res = await runRadar({ contentDir: dir, archiveDir: makeArchive(TRABAJO_ITEMS), now: A_NOW, fetch: fakeFetch(ROUTES), client, write: true })
-    expect(calls[0].messages[0].content).toContain('## Candidatos de trabajo')
+    expect(calls[1].messages[0].content).toContain('## Candidatos de trabajo')
     const t = res.report!.trabajo!
     expect(t.items.map((i) => i.url)).toEqual(['https://www.youtube.com/watch?v=p1', 'https://www.youtube.com/watch?v=q1'])
     expect(t.conteos.subtemas.revision.piezas[7]).toBe(2)
@@ -277,7 +277,7 @@ describe('runRadar con archivo: trabajo', () => {
     const only = [archived('p', 1, { trabajo: ['revision'], topics: [], terms: [] }), archived('q', 1, { trabajo: ['revision'], topics: [], terms: [] })]
     const { client, calls } = fakeClient(TRABAJO_JUDGEMENT)
     await runRadar({ contentDir: dir, archiveDir: makeArchive(only), now: A_NOW, fetch: noFeeds, client, write: false })
-    expect(calls).toHaveLength(1)
+    expect(calls).toHaveLength(2)
   })
 })
 
@@ -293,9 +293,10 @@ describe('runRadar con archivo: trabajo no se repite entre informes', () => {
     } } as unknown as RadarFrontmatter
     const dir = makeDir({ ...ARCHIVE_FILES, 'radar/2026-10-16.mdx': renderReport(prev, 'Anterior.') })
     const { client, calls } = fakeClient(TRABAJO_JUDGEMENT)
-    await runRadar({ contentDir: dir, archiveDir: makeArchive(TRABAJO_ITEMS), now: A_NOW, fetch: noFeeds, client, write: false })
-    const msg = calls[0].messages[0].content
+    await runRadar({ contentDir: dir, archiveDir: makeArchive([...TRABAJO_ITEMS, archived('r', 1, { trabajo: ['revision'] })]), now: A_NOW, fetch: noFeeds, client, write: false })
+    const msg = calls[1].messages[0].content
     const cands = JSON.parse(msg.split('## Candidatos de trabajo\n\n')[1].split('\n\n')[0]) as { url: string }[]
+    expect(cands.map((c) => c.url)).toContain('https://www.youtube.com/watch?v=r1')
     expect(cands.map((c) => c.url)).not.toContain('https://www.youtube.com/watch?v=p1')
     expect(cands.map((c) => c.url)).not.toContain('https://www.youtube.com/watch?v=q1')
   })
