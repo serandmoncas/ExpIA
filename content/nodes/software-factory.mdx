@@ -1,0 +1,48 @@
+---
+id: software-factory
+title: Fábricas de software con IA
+kind: concept
+category:
+  - agents
+  - dev-tools
+released: 2026-02
+audience:
+  - technical
+  - business
+level: advanced
+requires:
+  - agents
+  - harness-engineering
+related:
+  - multi-agent
+  - claude-code
+  - evals
+  - context-engineering
+status: rising
+summary: Sistemas donde varios agentes convierten pedidos en software probado y revisado, con personas que fijan objetivos y controlan la calidad.
+verified: false
+added: '2026-12-11'
+---
+
+## Para qué sirve
+
+Una fábrica de software organiza el trabajo de varios agentes como una línea de producción: entra un pedido, los agentes lo planifican, escriben el código, lo prueban y lo revisan, y sale un cambio listo para aprobar. Busca resolver un problema concreto: **los agentes ya producen más código del que una persona puede supervisar sesión por sesión**.
+
+El término todavía no tiene una definición acordada. Nadie está construyendo fábricas totalmente autónomas, y la idea ya se intentó décadas atrás, antes de la IA. Conviene tomarlo como una dirección de trabajo, no como un producto terminado.
+
+## Cómo se usa
+
+Se suele empezar por automatizar una sola etapa, no todo el proceso. Las piezas habituales son:
+
+- **Una cola de tareas** que los agentes toman y actualizan, como un tablero de tickets.
+- **Entornos aislados**, para que cada agente trabaje sin afectar a los demás.
+- **Controles automáticos**: pruebas, análisis de código y revisión con IA en cada cambio.
+- **Puntos de aprobación humana** y un registro claro de qué se revisó.
+
+Antes de sumar más agentes en paralelo, asegúrate de que las pruebas detecten errores reales. Sin esa base, la fábrica solo produce fallos más rápido.
+
+## Para no técnicos
+
+Imagina un taller donde antes cada artesano hacía un mueble completo. Ahora hay estaciones: una corta, otra arma, otra lija y otra inspecciona. En una fábrica de software, varias de esas estaciones son agentes de IA, y las personas deciden qué se fabrica y si el resultado es aceptable.
+
+Lo difícil no es producir más, sino **confiar en lo que sale**. Por eso, si un proveedor te ofrece una «fábrica de software», pregunta cómo verifica la calidad y quién responde cuando algo falla.
