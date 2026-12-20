@@ -1,0 +1,603 @@
+{
+  "day": "2026-12-20",
+  "items": [
+    {
+      "title": "29 certificaciones y 64 cursos de IA en un solo lugar",
+      "url": "https://www.youtube.com/shorts/JSZDu2L7yvY",
+      "source": "daniel-avila",
+      "publishedAt": "2026-12-20T16:29:07.000Z",
+      "excerpt": "En aitmpl.com agregué una sección de certificaciones y cursos. Son 29 certificaciones y 64 cursos de proveedores como Anthropic, NVIDIA, GitHub, Google Cloud y SAP. Todo en un solo lugar para que encuentres la que necesitas. Sígueme para estar al tanto de los cursos y certificaciones de Claude Code…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [
+        "certificaciones de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "One GPT-6.3 Astra Prompt Wasn't Enough, So I Shipped 24 Releases",
+      "url": "https://www.youtube.com/shorts/oo2cBHJ9les",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-20T16:02:26.000Z",
+      "excerpt": "\"I can't just take one prompt that just comes out of GPT-6.3 Astra and submit it. That's kind of embarrassing.\" Moon Goons started as one Astra prompt in Codex. I moved it into Factory Workstreams with 9 agents, and your comments go straight in: \"If you're dropping stuff in the comments, I'm pickin…",
+      "topics": [
+        "agents",
+        "prompting"
+      ],
+      "terms": [
+        "workstreams de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": [
+        "fabricas"
+      ]
+    },
+    {
+      "title": "Coding agents break your design consistency",
+      "url": "https://www.youtube.com/shorts/OuiyLfJDjnE",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-20T16:00:34.000Z",
+      "excerpt": "With an agent writing the code, nobody keeps track of how everything fits together. On my website, the cards and colors started to drift. Full video: https://youtu.be/rwg_FHx0fJg",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "consistencia de diseno"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "10 NOVEDADES de Google en 10 días (te las cuento TODAS)",
+      "url": "https://www.youtube.com/watch?v=RBwzeprV1YE",
+      "source": "xavier-mitjana",
+      "publishedAt": "2026-12-20T15:39:15.000Z",
+      "excerpt": "Descubre Lumo Code (publi): https://www.proton.me/xaviermitjana --- MARCAS DE TIEMPO: 00:00 Inicio 00:58 Novedad 1 05:30 Novedad 2 08:14 Novedad 3 08:57 Novedad 4 11:39 Novedad 5 13:07 Novedad 6 14:51 Novedad 7 17:07 Novedad 8 19:09 Novedad 9 19:49 Novedad 10 20:18 La dimisión de Neel Nanda 21:15 R…",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Two 20-year-olds are building robots to replant forests",
+      "url": "https://www.youtube.com/watch?v=Z3VhrZJ2M3Q",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-20T15:00:32.000Z",
+      "excerpt": "In Portugal, Marta and Sebastião are working with Claude to build Trovador, a robot designed to climb hard-to-reach terrain and plant trees where forests have burned. Find out more: https://trovador.eu",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "robots para reforestacion"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Someone in My Chat Is Going to War With Me",
+      "url": "https://www.youtube.com/shorts/GesXH4yoURQ",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-20T14:06:21.000Z",
+      "excerpt": "One viewer in my chat is going to war with me. First place in OpenGame's game jam pays $25,000. I'm gonna use everything I can under the sun, because we gotta win this thing. Then I read what MaxBladesSon wrote in my chat, \"Unfortunately there will be not 25K for you to win after I win.\" Okay, MaxB…",
+      "topics": [],
+      "terms": [
+        "game jam"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
+      "url": "https://www.youtube.com/watch?v=0mBU9pch-SI",
+      "source": "peter-yang",
+      "publishedAt": "2026-12-20T14:00:37.000Z",
+      "excerpt": "Copy my best AI workflows to save time and automate busywork: https://www.behindthecraft.com/?utm_source=youtube&utm_medium=podcast Karan leads product for Claude Duet, Anthropic’s proactive AI agent for work. He gave me an exclusive preview of 10 ways he uses Duet for work and life. Duet has helpe…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "claude duet"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "The cheap model costs you more",
+      "url": "https://www.youtube.com/shorts/-cnu82umQpQ",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-20T14:00:31.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ Other things I'm building: https://survivethenightgame.com/",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "codificacion agentica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Cohere Transcribe 2",
+      "url": "https://www.youtube.com/watch?v=xS8Ff7uLJTE",
+      "source": "sam-witteveen",
+      "publishedAt": "2026-12-20T14:00:15.000Z",
+      "excerpt": "Cohere has lauched 2 transcrib models - Transcribe 2 Nano: a 450M open-weights model that runs on a Mac, iPhone or iPad. In this video, I look at how to run Nano on a Mac, when to use the bigger 2B model on a GPU, and where both still lose to other transcription models. Cohere blog: https://cohere.…",
+      "topics": [],
+      "terms": [
+        "modelo de transcripcion"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "DevTalles 285: Del código universitario a la industria",
+      "url": "https://www.youtube.com/watch?v=oRHslSSdvXo",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-20T13:00:34.000Z",
+      "excerpt": "En este episodio de DevTalles Podcast les comparto la charla «Del código a la industria», que preparé para estudiantes universitarios de la Universidad Ecotec en Ecuador. Está pensada para quienes están cursando una carrera de desarrollo de software o aplicaciones móviles, o para quienes están cons…",
+      "topics": [],
+      "terms": [
+        "carrera en desarrollo de software"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Everything I Hate About T3 Code",
+      "url": "https://www.youtube.com/watch?v=8m89zd891xo",
+      "source": "theo-t3gg",
+      "publishedAt": "2026-12-20T13:00:27.000Z",
+      "excerpt": "T3 Code is my own project, but there's still plenty of things I hate about it so let's talk about every little thing I can't stand. Thank you Macroscope for sponsoring! Check them out at: https://soydev.link/macroscope Want to sponsor a video? Learn more here: https://soydev.link/sponsor-me Check o…",
+      "topics": [],
+      "terms": [
+        "t3 code"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "bloqueo de rastreadores de ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Play Testing WebDevCody's Game (WebDevTina)",
+      "url": "https://www.youtube.com/watch?v=auaTDQ2icG4",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-20T11:31:16.000Z",
+      "excerpt": "Made with Restream. Livestream on 30+ platforms at once via https://restream.io",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-20T11:13:15.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "huella digital del navegador"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Play Testing WebDevCody's Game (WebDevTina)",
+      "url": "https://www.youtube.com/watch?v=pVinaaxQmpA",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-20T10:10:36.000Z",
+      "excerpt": "Sign up for my newsletter to watch a free 40 minute video teaching many tips & tricks I've learned working with AI: https://agenticjumpstart.com/newsletter checkout my course at https://agenticjumpstart.com",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-20T09:50:06.000Z",
+      "excerpt": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment: https:&#x2F;&#x2F;canvasbrowser.io…",
+      "topics": [],
+      "terms": [
+        "navegador en lienzo"
+      ],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Building the BEST Cleaning Game using Claude",
+      "url": "https://www.youtube.com/watch?v=TVWYfFp7rC4",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-20T04:42:18.000Z",
+      "excerpt": "Learn to Build with AI: https://agenticjumpstart.com/ My Shooter Game: https://survivethenightgame.com/",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "excerpt": "",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "excerpt": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...",
+      "topics": [],
+      "terms": [
+        "conjetura de birch y swinnerton-dyer"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-19T23:56:01.000Z",
+      "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also …",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [
+        "datasette"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "excerpt": "",
+      "topics": [
+        "anthropic-api"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities …",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "excerpt": "",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "source": "github-ai",
+      "publishedAt": "2026-12-19T21:14:14.000Z",
+      "excerpt": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP (★ 361)",
+      "topics": [
+        "mcp"
+      ],
+      "terms": [
+        "base de conocimiento"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Everything new in Claude this month",
+      "url": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-19T21:06:58.000Z",
+      "excerpt": "Make your own Home Screen widgets, turn an artifact into a desktop app, and give Claude Code a new look. Here's everything new in Claude since the last roundup. Follow every update as it ships: https://claude.com/changelog",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "El software que no me dejaba irme de vacaciones #programacion",
+      "url": "https://www.youtube.com/shorts/ToPx4d7wDvg",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-19T21:02:46.000Z",
+      "excerpt": "Una semana al mes encerrado en un data center para que se pagaran las pensiones. Así se ve un sistema que depende de una sola persona. Episodio completo de Café entre líneas #71 \"Programador de vacaciones y novedades\" en YouTube: https://youtu.be/pFOEWblu8Aw #programacion #developer #legacy #softwa…",
+      "topics": [],
+      "terms": [
+        "software legacy"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "How My AI Coding Workflows Changed Over the Last Year",
+      "url": "https://www.youtube.com/watch?v=Z2G0aEpTXsQ",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-19T20:47:46.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ subscribe to watch my FREE 40 minute agentic coding workshop: https://agenticjumpstart.com/newsletter Other things I'm building: https://survivethenightgame.com/",
+      "topics": [
+        "agents"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra: ¿valió la pena subir de Medium a High?",
+      "url": "https://www.youtube.com/shorts/AGXLq4BYJio",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-19T20:02:02.000Z",
+      "excerpt": "En esta tanda esperé casi el doble con Astra High y no mejoró la nota. ¿Con cuál arrancarías vos? #IA #Shorts #OpenAI #Astra #Programación Video completo en el canal.",
+      "topics": [
+        "gpt"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-19T19:18:21.000Z",
+      "excerpt": "I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; ser…",
+      "topics": [],
+      "terms": [
+        "servicios de linkedin premium"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "El Curso de Generación de Video con IA es el regalo de hoy: tómalo gratis en Platzi",
+      "url": "https://www.youtube.com/shorts/YRCQ2WKHOBg",
+      "source": "platzi",
+      "publishedAt": "2026-12-19T19:16:22.000Z",
+      "excerpt": "Crea videos de producto, anuncios y contenido para redes con IA, sin cámara ni equipo de producción 🎬 El Curso de Generación de Video con IA es el regalo de hoy: tómalo gratis en Platzi 🎁",
+      "topics": [
+        "diffusion-models"
+      ],
+      "terms": [
+        "generacion de video con ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-19T18:29:30.000Z",
+      "excerpt": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where s…",
+      "topics": [
+        "claude",
+        "guardrails"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Badi tu nuevo tutor y compañero de Platzi con IA",
+      "url": "https://www.youtube.com/shorts/tQng9reeiqM",
+      "source": "platzi",
+      "publishedAt": "2026-12-19T18:29:14.000Z",
+      "excerpt": "Badi ya está disponible para todos en Platzi: sabe en qué clase vas, recuerda cómo te gusta aprender y, si lo llamas, te lleva directo a la clase que dejaste a medias 🧡 Navega y platica con tu Badi en Platzi 👉",
+      "topics": [],
+      "terms": [
+        "tutor con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Anthropic va a nerfear Claude para todos... menos para ellos. Van a limitar su capacidad para inves",
+      "url": "https://www.youtube.com/shorts/0cEWUld-zhg",
+      "source": "midudev",
+      "publishedAt": "2026-12-19T18:03:45.000Z",
+      "excerpt": "Anthropic va a nerfear Claude para todos... menos para ellos. Van a limitar su capacidad para investigar y crear mejores modelos de IA. Si lo intentas, te hará usar un modelo peor. Ya mucha gente se está quejando y con razón... ¿Tú qué opinas? #claudecode #programacion #informatica #inteligenciaart…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Badi, el compañero de estudio que ve tu pantalla",
+      "url": "https://www.youtube.com/shorts/CAH9iO98ZnA",
+      "source": "platzi",
+      "publishedAt": "2026-12-19T17:11:41.000Z",
+      "excerpt": "Raúl estaba atorado con el auto layout en Figma, así que llamó a su Badi y le compartió la pantalla. ➡️ Badi vio el bloque que se desbordaba y lo guió paso a paso hasta dejarlo responsive. Así se siente estudiar con un compañero que ve lo que estás haciendo. ¿En qué clase te habría servido tenerlo …",
+      "topics": [],
+      "terms": [
+        "companero de estudio con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Agentes de IA: por qué ya no copiás y pegás del chat",
+      "url": "https://www.youtube.com/shorts/V38mpsmUsr0",
+      "source": "gentleman-programming",
+      "publishedAt": "2026-12-19T17:02:00.000Z",
+      "excerpt": "El chat te contestaba; un agente también tiene manos para leer y escribir archivos. Video completo en el canal. https://youtu.be/8BlaMKSXvoo #IA #Shorts #AgentesDeIA #Terminal #GentleShell",
+      "topics": [
+        "agents"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Chat bots still suck",
+      "url": "https://www.youtube.com/shorts/ReewUd8j1vY",
+      "source": "syntax",
+      "publishedAt": "2026-12-19T17:00:13.000Z",
+      "excerpt": "Justin saved this conversation as a test. How would you rate the bot’s last reply on a scale of 1 to 10? All links available at https://syntax.fm/000 ------------------------------------------------------------------------------ Hit us up on Socials! Syntax: https://x.com/syntaxfm Scott: https://x.…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-19T16:14:51.000Z",
+      "excerpt": "",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "licencia contra ia"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+      "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/",
+      "source": "metr-blog",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "excerpt": "",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "reward hacking"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-18T21:27:37.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-18T20:50:26.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "codigo cerrado"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-18T18:47:10.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-20T16:55:53.700Z",
+      "trabajo": []
+    }
+  ]
+}
