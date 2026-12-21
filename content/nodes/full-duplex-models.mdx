@@ -1,0 +1,39 @@
+---
+id: full-duplex-models
+title: Modelos full-duplex
+kind: concept
+category:
+  - audio
+  - llm
+released: 2026-12
+audience:
+  - technical
+  - business
+level: intermediate
+requires:
+  - multimodal-models
+related:
+  - gpt
+  - gemini
+  - whisper
+status: emerging
+summary: Modelos que escuchan, ven y hablan al mismo tiempo, como en una conversación humana, sin esperar a que termines de hablar para responder.
+verified: false
+added: '2026-12-21'
+---
+
+## Para qué sirve
+
+Los modelos full-duplex permiten conversaciones en tiempo real donde el modelo procesa la entrada (voz, vídeo) mientras genera su respuesta. Así puede interrumpir, reaccionar a lo que ve o corregirse sobre la marcha.
+
+Sirven para asistentes de voz naturales, soporte técnico guiado por vídeo, tutorías en vivo y cualquier interfaz donde la latencia y la fluidez importan.
+
+## Cómo se usa
+
+Se consumen a través de APIs en tiempo real (por ejemplo, GPT-Live-1.2 en la API de OpenAI o Gemini Live Duplex 1) mediante conexiones de streaming bidireccional de audio y vídeo.
+
+El desarrollador gestiona el flujo continuo de entrada, las interrupciones y las llamadas a herramientas durante la conversación, en lugar del patrón clásico de petición y respuesta.
+
+## Para no técnicos
+
+Hasta ahora, hablar con una IA era como usar un walkie-talkie: hablas, esperas y te responde. Un modelo full-duplex funciona como una llamada telefónica normal: te escucha mientras habla, puede ver lo que le muestras y reacciona al instante.

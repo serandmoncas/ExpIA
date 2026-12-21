@@ -1,0 +1,539 @@
+---
+week: '2026-12-21'
+from: '2026-12-14'
+sourcesChecked: 53
+items:
+  - title: Lies, Damned Lies, and AI Benchmarks
+    url: https://hamel.dev/blog/posts/benchmarks/
+    source: hamel-husain
+    publishedAt: '2026-12-17'
+    topics:
+      - evals
+      - llm
+    relevance: high
+    summary: Hamel Husain analiza a fondo los benchmarks públicos de IA y muestra por qué sus gráficos engañan con frecuencia. Es una lectura clave para no elegir modelos solo por las tablas de cada lanzamiento.
+  - title: How to Analyze Agent Traces at Scale For Evals
+    url: https://www.youtube.com/watch?v=ke0Hx4tf7xQ
+    source: hamel-husain
+    publishedAt: '2026-12-18'
+    topics:
+      - evals
+      - agents
+    relevance: high
+    summary: Shreya Shankar presenta Quail, un motor SQL con funciones de IA para analizar miles de trazas de agentes. Es una forma práctica de encontrar errores reales y convertirlos en evals.
+  - title: 'OpenAI Skydive: An AI That Works Alongside You (First Look)'
+    url: https://www.youtube.com/watch?v=6Vh6OyBQCeg
+    source: dan-vega
+    publishedAt: '2026-12-17'
+    topics:
+      - chatgpt-skydive
+      - computer-use
+    relevance: high
+    summary: Primera prueba real de OpenAI Skydive controlando apps, código y presentaciones por voz. Muestra qué puede hacer hoy un agente de computer use y cuáles son sus límites.
+  - title: Introducing GPT-Live-1.2 with full-duplex video
+    url: https://openai.com/index/introducing-gpt-live-1-2
+    source: openai-news
+    publishedAt: '2026-12-18'
+    topics:
+      - multimodal-models
+      - gpt
+      - openai-api
+    relevance: high
+    summary: 'GPT-Live-1.2 incorpora vídeo full-duplex a ChatGPT y a la API: ve lo que compartes mientras te escucha y responde en tiempo real. Abre un nuevo tipo de interfaces conversacionales.'
+  - title: Gemini Live 1 and Gemini Live Duplex 1
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+    source: hackernews-ai
+    publishedAt: '2026-12-16'
+    topics:
+      - multimodal-models
+      - gemini
+    relevance: medium
+    summary: Google presenta Gemini Live 1 y Gemini Live Duplex 1, su respuesta a la conversación simultánea por voz. Confirma que los grandes laboratorios compiten ya en modelos de interacción en vivo.
+  - title: Qué es el context rot y la ingeniería de contexto en agentes
+    url: https://www.youtube.com/watch?v=dQZQOSHqdCc
+    source: gentleman-programming
+    publishedAt: '2026-12-19'
+    topics:
+      - context-engineering
+      - agents
+      - multi-agent
+    relevance: high
+    summary: Explicación clara del context rot (el deterioro de las respuestas cuando el contexto crece) y de por qué delegar en subagentes ayuda, incluso con ventanas de un millón de tokens.
+  - title: 'SmolSwarm: learning to collaborate through self-distillation'
+    url: https://huggingface.co/blog/smolswarm
+    source: hugging-face
+    publishedAt: '2026-12-17'
+    topics:
+      - multi-agent
+      - hugging-face
+    relevance: high
+    summary: 'SmolSwarm-9B aprende a colaborar mediante autodestilación: 4 agentes entrenados superan a 16 sin entrenar con una quinta parte de los tokens. El trabajo en equipo de agentes también se puede entrenar.'
+  - title: ¿MCP ha muerto? Probé la nueva versión con Claude
+    url: https://www.youtube.com/watch?v=sgCjJlgoExA
+    source: joaquin-ruiz
+    publishedAt: '2026-12-18'
+    topics:
+      - mcp
+      - agent-skills
+      - claude-code
+    relevance: medium
+    summary: Prueba de la nueva versión de MCP (2026-07-28) con skills servidas por MCP. Responde si MCP sigue teniendo sentido frente a las skills y la terminal.
+  - title: Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap
+    url: https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4
+    source: sebastian-raschka
+    publishedAt: '2026-12-19'
+    topics:
+      - loop-transformer
+      - llm
+      - transformer
+    relevance: medium
+    summary: El resumen de investigación de diciembre de Raschka cubre los Looped Transformers, Qwen4 en local y la distancia entre modelos abiertos y cerrados. Sirve para ponerse al día en arquitectura.
+  - title: 'Prompts aren&#x27;t guardrails: securing AI agents at the API layer'
+    url: https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/
+    source: stackoverflow-blog
+    publishedAt: '2026-12-18'
+    topics:
+      - guardrails
+      - agents
+    relevance: medium
+    summary: Las instrucciones en el prompt no protegen a un agente. El artículo explica por qué los controles deben vivir en la capa de API y en los permisos, no en lo que se le pide al modelo.
+  - title: A day with Claude Duet
+    url: https://www.youtube.com/shorts/0vH2F5fSEbI
+    source: claude-anthropic
+    publishedAt: '2026-12-16'
+    topics:
+      - proactive-agents
+      - claude
+    relevance: medium
+    summary: Claude Duet, el agente proactivo de Anthropic para el trabajo, sale de la vista previa y llega a más de 150 países. Los agentes que toman la iniciativa empiezan a ser productos masivos.
+  - title: Gemini Decision 2
+    url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+    source: hackernews-ai
+    publishedAt: '2026-12-15'
+    topics:
+      - decision-models
+      - gemini
+    relevance: medium
+    summary: Google lanza Gemini Decision 2, un modelo especializado en decisiones rápidas y calibradas. Es útil como juez en evals, para clasificar o para aprobar llamadas a herramientas.
+  - title: Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
+    url: https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
+    source: simon-willison
+    publishedAt: '2026-12-15'
+    topics:
+      - harness-engineering
+      - agents
+      - tool-use
+    relevance: medium
+    summary: Simon Willison añade ejecución de código en sandbox a Datasette Agent con Fly Sprites 2.0. Es un ejemplo concreto de cómo aislar el código que genera un agente.
+  - title: 'The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level'
+    url: https://huggingface.co/blog/qwen4-harness-adapters
+    source: hugging-face
+    publishedAt: '2026-12-18'
+    topics:
+      - lora
+      - fine-tuning
+      - harness-engineering
+    relevance: medium
+    summary: Un único adaptador LoRA ajusta Qwen4 para programar de forma agéntica en todos los niveles de razonamiento. Muestra cómo un ajuste barato adapta un modelo abierto a un harness concreto.
+  - title: 'tokenizers v1.0.0: Faster. Correct. Everywhere.'
+    url: https://huggingface.co/blog/tokenizers-v1-release
+    source: hugging-face
+    publishedAt: '2026-12-16'
+    topics:
+      - tokenization
+      - hugging-face
+    relevance: medium
+    summary: 'La librería tokenizers de Hugging Face alcanza la versión 1.0: más rápida, más correcta y disponible en más entornos. Es una pieza base de casi todo el ecosistema de modelos abiertos.'
+proposals:
+  - type: status
+    target: chatgpt-skydive
+    from: emerging
+    to: rising
+    reason: Tras su lanzamiento a usuarios Pro, en pocos días aparecieron demos de varios creadores y al menos dos alternativas de código abierto, señal de adopción e interés crecientes.
+    evidence:
+      - https://www.youtube.com/watch?v=6Vh6OyBQCeg
+      - https://www.youtube.com/watch?v=U6xd70pabew
+      - https://github.com/saadkamal/opensky
+      - https://github.com/web-casa/divemakeup
+  - type: status
+    target: proactive-agents
+    from: emerging
+    to: rising
+    reason: Claude Duet sale de la vista previa y está disponible en más de 150 países, y otros agentes ya trabajan en segundo plano y avisan al usuario.
+    evidence:
+      - https://www.youtube.com/shorts/0vH2F5fSEbI
+      - https://www.youtube.com/watch?v=0mBU9pch-SI
+      - https://www.youtube.com/shorts/CQmMocYC0MQ
+  - type: new-node
+    target: full-duplex-models
+    reason: OpenAI, Google y Thinking Machines lanzaron modelos de interacción en vivo full-duplex en tres días; es un patrón nuevo que comparten varios laboratorios.
+    evidence:
+      - https://openai.com/index/introducing-gpt-live-1-2
+      - https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+      - https://latent.space/p/ainews-gpt-live-1-2/
+  - type: highlight
+    target: hamel-husain
+    reason: Análisis riguroso de por qué los benchmarks públicos de IA engañan y cómo leerlos con criterio.
+    evidence:
+      - https://hamel.dev/blog/posts/benchmarks/
+  - type: highlight
+    target: gentleman-programming
+    reason: Explicación en español del context rot y del uso de subagentes en la ingeniería de contexto.
+    evidence:
+      - https://www.youtube.com/watch?v=dQZQOSHqdCc
+  - type: highlight
+    target: sebastian-raschka
+    reason: Resumen mensual de investigación con una buena explicación de los Looped Transformers.
+    evidence:
+      - https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4
+  - type: highlight
+    target: joaquin-ruiz
+    reason: Prueba práctica de la nueva versión de MCP con skills servidas por el protocolo.
+    evidence:
+      - https://www.youtube.com/watch?v=sgCjJlgoExA
+  - type: highlight
+    target: sam-witteveen
+    reason: Análisis claro de SmolSwarm-9B y de cómo entrenar agentes para trabajar en equipo.
+    evidence:
+      - https://www.youtube.com/watch?v=Q9-Jvsr2iJk
+history: 3
+generated:
+  by: radar-agent
+  model: claude-opus-5-5
+  at: '2026-12-21T11:22:24.106Z'
+trends:
+  - keys:
+      - node:evals
+    label: Evals y desconfianza en los benchmarks
+    eje: herramientas
+    kind: semana
+    summary: Crece el escepticismo ante los benchmarks públicos y el foco pasa a evals propias basadas en trazas reales. Quien construye con IA necesita medir sus casos, no fiarse de las tablas de cada lanzamiento.
+    evidence:
+      - https://www.youtube.com/watch?v=ke0Hx4tf7xQ
+      - https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/
+      - https://www.youtube.com/watch?v=uAgMfRIM4Wg
+      - https://www.youtube.com/watch?v=tnjCqKhIvbM
+    creators: 10
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 2
+      - 23
+      - 20
+      - 25
+    learn:
+      node: evals
+      videos:
+        - url: https://www.youtube.com/watch?v=ke0Hx4tf7xQ
+          source: hamel-husain
+      path: construir-con-llms
+  - keys:
+      - node:multi-agent
+    label: Enjambres de agentes
+    eje: arquitectura
+    kind: semana
+    summary: Los swarms y los equipos de agentes pasan de la demo a modelos entrenados para colaborar (SmolSwarm, Hydra Flash). Saber cuándo conviene repartir el trabajo entre varios agentes ya es una decisión de diseño.
+    evidence:
+      - https://huggingface.co/blog/smolswarm
+      - https://www.youtube.com/watch?v=XR8DKGE-fMM
+      - https://www.youtube.com/watch?v=vhDvDi0n1JM
+      - https://www.youtube.com/watch?v=tYp_xDWNZ28
+    creators: 10
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 1
+      - 6
+      - 13
+      - 10
+    learn:
+      node: multi-agent
+      videos:
+        - url: https://www.youtube.com/watch?v=Q9-Jvsr2iJk
+          source: sam-witteveen
+        - url: https://www.youtube.com/watch?v=XR8DKGE-fMM
+          source: theo-t3gg
+      path: construir-un-agente
+  - keys:
+      - node:context-engineering
+    label: Ingeniería de contexto y context rot
+    eje: arquitectura
+    kind: semana
+    summary: Ni siquiera las ventanas de un millón de tokens evitan que los agentes empeoren con contextos largos. Gestionar el contexto, delegar en subagentes y ahorrar tokens se vuelve una habilidad central.
+    evidence:
+      - https://www.youtube.com/watch?v=dQZQOSHqdCc
+      - https://www.youtube.com/shorts/O9zBMb9QWlw
+      - https://www.youtube.com/watch?v=SuNJeh0vvZI
+      - https://latent.space/p/databricks-unity-ontology/
+    creators: 11
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 1
+      - 9
+      - 6
+      - 5
+    learn:
+      node: context-engineering
+      videos:
+        - url: https://www.youtube.com/watch?v=dQZQOSHqdCc
+          source: gentleman-programming
+      path: construir-un-agente
+  - keys:
+      - node:agent-skills
+    label: Skills para agentes
+    eje: herramientas
+    kind: semana
+    summary: Las skills se consolidan como la forma de enseñar tareas repetibles a los agentes e incluso se distribuyen por MCP. Conviene aprender a empaquetar conocimiento en skills reutilizables.
+    evidence:
+      - https://www.youtube.com/watch?v=sgCjJlgoExA
+      - https://www.youtube.com/watch?v=oOSVfJ3PUIs
+      - https://www.youtube.com/shorts/HICum8pUMZo
+      - https://www.youtube.com/watch?v=-7M4JuxdWwc
+    creators: 9
+    mentions:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 2
+      - 6
+      - 6
+      - 6
+    learn:
+      node: agent-skills
+      videos:
+        - url: https://www.youtube.com/watch?v=sgCjJlgoExA
+          source: joaquin-ruiz
+      path: construir-un-agente
+trabajo:
+  lectura: 'La revisión domina esta semana con 29 piezas de 17 fuentes, y delegación y confianza empatan con 22 piezas cada una. El patrón es claro: cada vez delegamos más en los agentes, y la conversación se desplaza hacia quién verifica lo que producen y cuánto control humano conservamos.'
+  items:
+    - title: Running agents across Uber
+      url: https://www.youtube.com/watch?v=H7RaHot-U7s
+      source: claude-anthropic
+      publishedAt: '2026-12-18'
+      subtema: revision
+      summary: 'Uber muestra que adoptar agentes a escala es un proceso organizativo: experimentos pequeños, ingenieros veteranos que enseñan a otros, un revisor de IA sobre casi todos los cambios y cada tarea asignada al modelo adecuado.'
+    - title: Building AI agents with Angie Jones
+      url: https://www.youtube.com/watch?v=ASQOSHacnS8
+      source: pragmatic-engineer
+      publishedAt: '2026-12-16'
+      subtema: delegacion
+      summary: 'En Block casi todos los ingenieros usaban IA y aun así no llegaban antes a producción. La lección: escribir código más rápido no basta si el resto del proceso de entrega sigue igual.'
+    - title: 'Staying in the loop: Measuring human oversight of agent-mediated AI research'
+      url: https://openai.com/index/human-oversight-of-ai-research
+      source: openai-news
+      publishedAt: '2026-12-18'
+      subtema: confianza
+      summary: OpenAI mide cuántas decisiones toma un agente al diseñar experimentos y cuántas detectan los investigadores. Delegar exige saber qué se nos escapa, no solo confiar en el resultado final.
+    - title: Coding agents break your design consistency
+      url: https://www.youtube.com/shorts/OuiyLfJDjnE
+      source: arjancodes
+      publishedAt: '2026-12-20'
+      subtema: revision
+      summary: 'Cuando el agente escribe el código, nadie vigila cómo encaja todo: colores y componentes empiezan a desviarse. Mantener la coherencia del diseño pasa a ser una tarea humana explícita.'
+    - title: Quoting Hang Xu
+      url: https://simonwillison.net/2026/Dec/18/hang-xu/
+      source: simon-willison
+      publishedAt: '2026-12-18'
+      subtema: roles
+      summary: Las herramientas de IA generan productos amplios y complejos desde el inicio, así que el diseñador deja de decidir qué construir y pasa a decidir qué recortar de lo que la máquina propone.
+  conteos:
+    subtemas:
+      delegacion:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 2
+          - 11
+          - 16
+          - 22
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 2
+          - 8
+          - 10
+          - 14
+      revision:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 5
+          - 28
+          - 23
+          - 29
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 5
+          - 11
+          - 13
+          - 17
+      harness:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 3
+          - 19
+          - 18
+          - 12
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 3
+          - 8
+          - 9
+          - 11
+      fabricas:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 3
+          - 15
+          - 16
+          - 17
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 3
+          - 7
+          - 10
+          - 10
+      roles:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 3
+          - 10
+          - 3
+          - 7
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 3
+          - 7
+          - 3
+          - 6
+      aprendizaje:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 1
+          - 1
+          - 1
+          - 3
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 1
+          - 1
+          - 1
+          - 3
+      desgaste:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 1
+          - 2
+          - 7
+          - 2
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 1
+          - 2
+          - 2
+          - 2
+      no-programadores:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 0
+          - 6
+          - 10
+          - 9
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 0
+          - 5
+          - 8
+          - 6
+      confianza:
+        piezas:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 1
+          - 8
+          - 16
+          - 22
+        fuentes:
+          - 0
+          - 0
+          - 0
+          - 0
+          - 1
+          - 7
+          - 12
+          - 13
+    total:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 90
+      - 394
+      - 429
+      - 421
+    history: 3
+---
+
+## Resumen de la semana
+
+La semana estuvo marcada por la llegada de **ChatGPT Skydive**, el agente de OpenAI que maneja el Mac en tiempo real. Su lanzamiento produjo demos, análisis y hasta alternativas de código abierto en pocos días. En paralelo, OpenAI (GPT-Live-1.2) y Google (Gemini Live Duplex 1) presentaron modelos *full-duplex*, que escuchan, ven y responden a la vez. Anthropic sacó Claude Duet de su fase de vista previa y lo consolidó como agente proactivo para el trabajo.
+
+En la práctica de construir agentes hubo tres temas recurrentes: la **evaluación** (Hamel Husain cuestionó los benchmarks públicos y explicó cómo analizar trazas a escala), los **sistemas multiagente** (SmolSwarm de Hugging Face, Hydra Flash de Perplexity y los debates sobre *swarms*) y la **ingeniería de contexto**, con el *context rot* y los subagentes como respuesta.
+
+También destacaron los avances en arquitectura, como los Looped Transformers en el resumen de Sebastian Raschka, y la discusión sobre seguridad en agentes: un prompt no sustituye a los guardrails y la inyección de prompts sigue siendo un riesgo real.
