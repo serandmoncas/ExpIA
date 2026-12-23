@@ -24,8 +24,29 @@ function text(v: unknown): string {
   return ''
 }
 
+// El parser XML solo traduce las cinco entidades de XML; los feeds y la API de Hacker News
+// traen además referencias numéricas (&#x27;) y entidades HTML (&eacute;)
+const ENTITIES: Record<string, string> = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  aacute: 'á', eacute: 'é', iacute: 'í', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', uuml: 'ü',
+  Aacute: 'Á', Eacute: 'É', Iacute: 'Í', Oacute: 'Ó', Uacute: 'Ú', Ntilde: 'Ñ', Uuml: 'Ü',
+  iquest: '¿', iexcl: '¡', hellip: '…', mdash: '—', ndash: '–',
+  lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', laquo: '«', raquo: '»',
+}
+
+function decodeEntities(s: string): string {
+  return s.replace(/&(#x[0-9a-f]+|#[0-9]+|[a-z]+);/gi, (m, e: string) => {
+    if (e[0] !== '#') return ENTITIES[e] ?? m
+    const code = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)
+    return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : m
+  })
+}
+
+const stripTags = (s: string) => s.replace(/<[^>]*>/g, ' ')
+
+// Se decodifica una sola vez; el segundo stripTags quita el HTML que venía escapado (&lt;p&gt;)
 function cleanText(s: string): string {
-  return s.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim()
+  return stripTags(decodeEntities(stripTags(s))).replace(/\s+/g, ' ').trim()
 }
 
 function excerpt(s: string): string {
