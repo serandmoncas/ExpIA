@@ -1,0 +1,909 @@
+{
+  "day": "2026-12-23",
+  "items": [
+    {
+      "title": "The hard part of shipping an agent is access. #ai #agents #vercel",
+      "url": "https://www.youtube.com/shorts/tqd6UM9b-H8",
+      "source": "vercel-oficial",
+      "publishedAt": "2026-12-23T18:30:38.000Z",
+      "excerpt": "There are many ways to ship an agent today. The harder parts are access, identity, and the wallet. Vercel Connect has a thousand integrations so your agent can access your data securely.",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "acceso de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Building an AI Teammate with LangSmith Managed Agents",
+      "url": "https://www.youtube.com/watch?v=j4viXafrtXQ",
+      "source": "langchain-oficial",
+      "publishedAt": "2026-12-23T17:50:53.000Z",
+      "excerpt": "Personal assistants like Muse and Instinct have taken off, but getting them to work inside the workplace is still blocked on governance (tool access, shared memory). LangSmith Managed Agents solves those governance problems, so its a perfect fit for building an \"AI teammate\" (personal agent for the…",
+      "topics": [
+        "agents",
+        "langchain"
+      ],
+      "terms": [
+        "companero de equipo ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "fabricas"
+      ]
+    },
+    {
+      "title": "He Talked ChatGPT Skydive Into Fitting His 3D Model",
+      "url": "https://www.youtube.com/shorts/fQ5ZvWmfJ34",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-23T17:06:31.000Z",
+      "excerpt": "Can ChatGPT Skydive line up a 3D model? Avetis (Made Humanoit. 20+ years in game dev) talked it through his pipeline live on my stream. \"Like, I start in Nano Banana. So you need actually, like, three views, front, side, and back.\" Bald, \"because, like, we don't need hair.\" Then he asked ChatGPT Sk…",
+      "topics": [
+        "chatgpt-skydive"
+      ],
+      "terms": [
+        "modelo 3d"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Why the order of columns in a composite index determines whether it gets used at all",
+      "url": "https://www.youtube.com/shorts/yNFl_FRwcyY",
+      "source": "hello-interview",
+      "publishedAt": "2026-12-23T17:02:48.000Z",
+      "excerpt": "A composite index on (city, category, rating) holds the exact same data as one on (rating, city, category). Only one of them can find the top-rated restaurants in Seattle without scanning 50 million rows. It's the order of the composite index that makes all the difference. Here is why: • A composit…",
+      "topics": [],
+      "terms": [
+        "indice compuesto"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Mind the gap: Closing the AI trust gap for developers",
+      "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-23T16:59:22.000Z",
+      "excerpt": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
+      "topics": [],
+      "terms": [
+        "confianza en codigo de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "revision",
+        "confianza"
+      ]
+    },
+    {
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
+      "excerpt": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approxim…",
+      "topics": [],
+      "terms": [
+        "migracion de dashboards"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Manage your coding agents like a development team",
+      "url": "https://www.youtube.com/shorts/CmPISJItPAs",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-23T16:00:21.000Z",
+      "excerpt": "You tell a development team how you work. Coding agents need the same, so I write it down as skills in the repository. Full video: https://youtu.be/rwg_FHx0fJg",
+      "topics": [
+        "agent-skills",
+        "agents"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "Anthropic creó su propio lenguaje de programación.",
+      "url": "https://www.youtube.com/watch?v=3WUUP6vLi9A",
+      "source": "midudev",
+      "publishedAt": "2026-12-23T16:00:14.000Z",
+      "excerpt": "Anthropic lanzó Rattle, un lenguaje inspirado en Rust que busca algo más ambicioso: demostrar matemáticamente que tu programa hace lo que debe hacer. 🤯 Vemos cómo funcionan sus contratos, por qué importa cuando la IA escribe cada vez más código y Bob, un motor 3D para agentes hecho en Rattle que p…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "lenguaje de programacion verificado"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Recent trend: a CPU crunch",
+      "url": "https://www.youtube.com/shorts/WOWr9BhMWe8",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-23T15:30:19.000Z",
+      "excerpt": "with Harjot Gill, Founder and CEO, CodeRabbit See the full episode on The Pragmatic Engineer Podcast",
+      "topics": [],
+      "terms": [
+        "escasez de cpu"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "No te fíes de Claude Code cuando dice que ha terminado",
+      "url": "https://www.youtube.com/shorts/cIV1KOvDpL8",
+      "source": "mouredev",
+      "publishedAt": "2026-12-23T15:00:30.000Z",
+      "excerpt": "Que Claude Code te diga que ha terminado significa que funcione como esperas. Añade esto al final de tu prompt: \"Escribe pruebas que cubran los casos normales y los casos límite. Ejecuta los tests y corrige los errores hasta que todos pasen. No modifiques las pruebas únicamente para conseguir que p…",
+      "topics": [
+        "claude-code",
+        "evals"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "excerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "topics": [
+        "agents",
+        "chatgpt-skydive"
+      ],
+      "terms": [
+        "modos de interaccion agentica"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-23T14:42:01.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "pesos abiertos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "My AI Boss Kept Saying Done When It Wasn't",
+      "url": "https://www.youtube.com/shorts/3afcs_ac8ZY",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-23T14:16:35.000Z",
+      "excerpt": "Sponsored by Factory. I made OpenAI's GPT-6.3 Astra the orchestrator (the boss agent) of my Factory Workstreams project. \"It would be really good about telling me the stuff got completed, but it wasn't necessarily complete.\" So I went back to Fable 5.2. Theo Luan (Engineer at Factory, designed Miss…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "orquestador de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "revision",
+        "fabricas"
+      ]
+    },
+    {
+      "title": "Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)",
+      "url": "https://www.youtube.com/watch?v=qH1I5qr3PD4",
+      "source": "peter-yang",
+      "publishedAt": "2026-12-23T14:00:33.000Z",
+      "excerpt": "This video is sponsored by Anthropic. Get started with Claude Code: https://clau.de/PeterYangYT Copy my best AI workflows to save time and automate busywork: https://www.behindthecraft.com/?utm_source=youtube&utm_medium=tutorial 🤝 Subscribe to my practical AI newsletter read by 150K+ professionals…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "You don't need that skill",
+      "url": "https://www.youtube.com/shorts/R2AFkMwWsJk",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-23T14:00:09.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ Other things I'm building: https://survivethenightgame.com/",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "programacion agentica"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-23T13:43:24.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm",
+        "mixture-of-experts"
+      ],
+      "terms": [
+        "motor de inferencia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "excerpt": "",
+      "topics": [
+        "structured-outputs",
+        "claude"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "The Pragmatic Engineer in 2026",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-23T13:02:41.000Z",
+      "excerpt": "This year&#8217;s most popular articles and podcast episodes &#8211; plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "What Happened to Deno? Ryan Dahl Explains",
+      "url": "https://www.youtube.com/watch?v=8h7ZRfk4EMQ",
+      "source": "syntax",
+      "publishedAt": "2026-12-23T12:00:36.000Z",
+      "excerpt": "Scott and Wes sit down with Ryan Dahl to talk about Deno joining Cloudflare and running your own Cloudflare at home with workerd's new cluster mode. They dig into Durable Objects, Rust, the JavaScript trademark fight with Oracle, and using TLA+ and fuzzing to trust AI-written code. 🔥 Be the ~19,50…",
+      "topics": [],
+      "terms": [
+        "deno"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Opus 5.6 Is the New King of Gaming",
+      "url": "https://www.youtube.com/watch?v=YNuOOYPGtAg",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-23T11:43:06.000Z",
+      "excerpt": "This is how you prompt a game in 2026. Tell Opus 5.6 everything you want to make, and it builds the first take. I typed out my idea, picked clay for the look, and went to sleep. It worked for almost 12 hours without me. Today we play what I woke up to, and I show you the exact setup so you can try …",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "prototipado con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-23T08:57:45.000Z",
+      "excerpt": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machi…",
+      "topics": [
+        "guardrails"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-23T08:07:08.000Z",
+      "excerpt": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier. I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve deve…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "OpenAI's Secret Model Behind GPT-Ada #shorts",
+      "url": "https://www.youtube.com/shorts/hxwXO3BvVjo",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-23T08:00:29.000Z",
+      "excerpt": "Watch the full 5-minute GPT-Ada & OpenAI Voyager breakdown: https://youtu.be/f6P5u7I8xfQ OpenAI just announced Voyager and GPT-Ada — an invite-only frontier model that designed a 5x faster RISC-V chip from scratch and cut a $100M GPU hardware bill down to $28M. Even crazier: buried inside OpenAI's …",
+      "topics": [
+        "gpt"
+      ],
+      "terms": [
+        "diseno de chips con ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "excerpt": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "topics": [],
+      "terms": [
+        "datos de empresa"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-23T07:10:24.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "excerpt": "On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloud... By December 15 …",
+      "topics": [],
+      "terms": [
+        "privacidad de datos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Café entre líneas 72 - ¿Qué habilidades te van a pedir en 2027?",
+      "url": "https://www.youtube.com/watch?v=RzNb8URw_uU",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-23T00:00:27.000Z",
+      "excerpt": "¿Qué habilidades te van a pedir en 2027? En este episodio de Café entre líneas, Melissa y Fernando repasan las 10 habilidades que el Foro Económico Mundial proyecta para el mercado laboral del 2027 al 2032, con la inteligencia artificial como motor principal del cambio. Hablamos de automatización y…",
+      "topics": [],
+      "terms": [
+        "habilidades laborales"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "roles"
+      ]
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "openai-news",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "topics": [],
+      "terms": [
+        "animacion con ia"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "excerpt": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes…",
+      "topics": [],
+      "terms": [
+        "trazas opentelemetry"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "topics": [],
+      "terms": [
+        "datasette"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "topics": [
+        "anthropic-api",
+        "claude"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "excerpt": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (ex…",
+      "topics": [],
+      "terms": [
+        "compresion gzip"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-22T23:26:22.000Z",
+      "excerpt": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live s…",
+      "topics": [
+        "agents",
+        "fine-tuning"
+      ],
+      "terms": [
+        "aprendizaje por refuerzo"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-22T23:03:22.000Z",
+      "excerpt": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results i…",
+      "topics": [
+        "semantic-search",
+        "embeddings"
+      ],
+      "terms": [
+        "busqueda por intencion"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Cómo convertir datos en decisiones de negocio",
+      "url": "https://www.youtube.com/shorts/s0ZsgkYO6VE",
+      "source": "platzi",
+      "publishedAt": "2026-12-22T22:53:34.000Z",
+      "excerpt": "Tus clientes ya te están diciendo qué mejorar. El reto es leer cientos de reseñas cada semana y encontrar lo que se repite. En el Curso de Ciencia de Datos para Análisis de Negocio, Frida Ruh te lleva de los fundamentos a aplicar Machine Learning en problemas reales de empresa. ¿Qué decisión de tu …",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": null
+    },
+    {
+      "title": "You need verification loops (Anthropic Engineers say so)",
+      "url": "https://www.youtube.com/watch?v=__04AcpyskA",
+      "source": "ras-mic",
+      "publishedAt": "2026-12-22T22:51:04.000Z",
+      "excerpt": "Thank you Greptile for sponsoring the video, get 80% odd eligible credit costs: https://rasmic.link/greptile Connect with me: My Site: https://rasmic.link/site Follow me on X: http://rasmic.link/x Follow me on Instagram: https://rasmic.link/instagram Follow me on Tiktok: https://rasmic.link/tiktok …",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": null
+    },
+    {
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-22T22:45:37.000Z",
+      "excerpt": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime…",
+      "topics": [
+        "agents",
+        "vector-db"
+      ],
+      "terms": [
+        "text-to-sql",
+        "cache semantica"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "This Tuk-Tuk Was Drawing Itself in 113 Pieces",
+      "url": "https://www.youtube.com/shorts/Ip67LHets3Y",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-22T22:31:58.000Z",
+      "excerpt": "Kong Royale's tuk-tuk was drawing itself in 113 pieces. Each part was split into pieces for no visual reason, so I merged each part into one mesh per material: 113 draws per tuk-tuk down to 47, same triangles. I'm not a game developer, I'm learning how to use agents to ship software. Making a Brows…",
+      "topics": [],
+      "terms": [
+        "desarrollo de videojuegos"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "no-programadores"
+      ]
+    },
+    {
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-22T21:40:14.000Z",
+      "excerpt": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule s…",
+      "topics": [
+        "agents",
+        "agent-skills"
+      ],
+      "terms": [
+        "politicas de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "Why Would Anyone Trust Your Data Agent's Answer?",
+      "url": "https://www.youtube.com/shorts/yu5H6h_1Xaw",
+      "source": "hamel-husain",
+      "publishedAt": "2026-12-22T21:30:22.000Z",
+      "excerpt": "A data agent that only hands back a number just makes more work for your users. They'll end up rerunning the query to check it, so show the calculation and where each piece came from. Your evals get easier too, since every step becomes something you can grade. Free evals guide: https://bit.ly/evals…",
+      "topics": [
+        "evals"
+      ],
+      "terms": [],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Skydive, Gemini y Claude: la IA se salió del chat",
+      "url": "https://www.youtube.com/shorts/Yk3nMDtyIpo",
+      "source": "platzi",
+      "publishedAt": "2026-12-22T21:11:16.000Z",
+      "excerpt": "La IA ya no espera a que abras la app, ahora toma el mouse, hace mandados por ti y vive en la pantalla de inicio de tu celular. OpenAI, Google y Anthropic lanzaron agentes así el mismo fin de semana. Antes de soltarle el control, lee bien qué permisos te pide y conoce más sobre la IA que ya utiliza…",
+      "topics": [
+        "agents",
+        "computer-use"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "¿La IA va a reemplazar a los programadores?",
+      "url": "https://www.youtube.com/shorts/TW-peaFK1w8",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-22T21:04:24.000Z",
+      "excerpt": "Aunque la IA cambie la forma de trabajar, el desarrollo de software va a seguir necesitando personas que respondan cuando algo falla. Episodio completo: https://youtu.be/oRHslSSdvXo #ia #programacion #desarrollodesoftware #devtalles #shorts",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "roles"
+      ]
+    },
+    {
+      "title": "I Paired My New Mouse to My Neighbor's Printer",
+      "url": "https://www.youtube.com/shorts/1bODlMWMf6A",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-22T20:31:45.000Z",
+      "excerpt": "I tried to pair my new MX Master on Windows after a decade on Mac. I connected to my neighbor's printer instead, until a viewer in chat told me which button to hold. Download SayRay on the App Store: https://rfer.me/sayray",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "source": "yannic-kilcher",
+      "publishedAt": "2026-12-22T20:26:15.000Z",
+      "excerpt": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly cove…",
+      "topics": [
+        "attention",
+        "transformer"
+      ],
+      "terms": [],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-22T19:47:35.000Z",
+      "excerpt": "",
+      "topics": [
+        "gemini"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-22T19:42:53.000Z",
+      "excerpt": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-b…",
+      "topics": [
+        "fine-tuning",
+        "llm"
+      ],
+      "terms": [
+        "codigo de nicho"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "source": "aws-ml-blog",
+      "publishedAt": "2026-12-22T19:38:45.000Z",
+      "excerpt": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "flujos agenticos legales"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "no-programadores"
+      ]
+    },
+    {
+      "title": "¡Nuevo modelo Opus de Anthropic! Regalazo de Navidad... Y mira lo que es capaz de hacer: esto NO es",
+      "url": "https://www.youtube.com/shorts/NIF_Wiexz4c",
+      "source": "midudev",
+      "publishedAt": "2026-12-22T19:04:23.000Z",
+      "excerpt": "¡Nuevo modelo Opus de Anthropic! Regalazo de Navidad... Y mira lo que es capaz de hacer: esto NO es un vídeo, son 2.500 líneas de Python 🐿️ Nada de IA generativa de vídeo, ni modelos 3D descargados, ni fotos. El bosque, el pelo de las patas, la luz y hasta el sonido salen del código que ha escrito…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "One bug fix. Ten tickets.",
+      "url": "https://www.youtube.com/shorts/b6LxXf8kOqs",
+      "source": "syntax",
+      "publishedAt": "2026-12-22T19:00:14.000Z",
+      "excerpt": "Count tickets and one bug fix can turn into ten. Give an AI the same math problem every time and it can pass without learning to add.",
+      "topics": [],
+      "terms": [
+        "trampas en pruebas"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "openai-news",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "topics": [
+        "gpt",
+        "llm"
+      ],
+      "terms": [
+        "servicios financieros"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Why is AI moving so fast?",
+      "url": "https://www.youtube.com/watch?v=a3H2yuIFMCg",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-22T18:43:46.000Z",
+      "excerpt": "Why does AI seem to be moving so fast? Hilary from Anthropic explains why AI progress feels sudden, and why each step forward has been bigger than the last. Almost any useful task is a chain of small steps, and it only succeeds if every step holds. So a small gain in reliability can suddenly unlock…",
+      "topics": [],
+      "terms": [
+        "fiabilidad por pasos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-22T18:13:58.000Z",
+      "excerpt": "It seems like lots of people are cancelling personal subscriptions due to Claude&#x27;s anti-developer behavior. If more of Anthropic&#x27;s revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you&#x27;ve cancel…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-22T18:00:00.000Z",
+      "excerpt": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a household and professional term, and for most of the modern era with their custom harn…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-22T17:56:45.000Z",
+      "excerpt": "",
+      "topics": [
+        "claude"
+      ],
+      "terms": [
+        "codigo de codigo abierto"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Tokens got cheaper and usage went up 26x. #ai #aigateway #vercel",
+      "url": "https://www.youtube.com/shorts/aF8UhHmxtzY",
+      "source": "vercel-oficial",
+      "publishedAt": "2026-12-22T17:31:34.000Z",
+      "excerpt": "Harpreet Arora, Agentic Infrastructure Lead at Vercel, explains the Jevons paradox in AI.",
+      "topics": [],
+      "terms": [
+        "paradoja de jevons"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "openai-news",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "topics": [],
+      "terms": [
+        "casos de seguridad"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "metr-blog",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "excerpt": "",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "control de agentes"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "source": "metr-blog",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [
+        "desalineacion de modelos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-23T18:44:22.386Z",
+      "trabajo": []
+    }
+  ]
+}
