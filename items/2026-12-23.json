@@ -548,10 +548,15 @@
       "source": "platzi",
       "publishedAt": "2026-12-22T22:53:34.000Z",
       "excerpt": "Tus clientes ya te están diciendo qué mejorar. El reto es leer cientos de reseñas cada semana y encontrar lo que se repite. En el Curso de Ciencia de Datos para Análisis de Negocio, Frida Ruh te lleva de los fundamentos a aplicar Machine Learning en problemas reales de empresa. ¿Qué decisión de tu …",
-      "topics": [],
-      "terms": [],
+      "topics": [
+        "machine-learning"
+      ],
+      "terms": [
+        "analisis de resenas"
+      ],
       "eje": null,
-      "taggedAt": null
+      "taggedAt": "2026-12-24T18:22:49.452Z",
+      "trabajo": []
     },
     {
       "title": "You need verification loops (Anthropic Engineers say so)",
@@ -559,10 +564,17 @@
       "source": "ras-mic",
       "publishedAt": "2026-12-22T22:51:04.000Z",
       "excerpt": "Thank you Greptile for sponsoring the video, get 80% odd eligible credit costs: https://rasmic.link/greptile Connect with me: My Site: https://rasmic.link/site Follow me on X: http://rasmic.link/x Follow me on Instagram: https://rasmic.link/instagram Follow me on Tiktok: https://rasmic.link/tiktok …",
-      "topics": [],
-      "terms": [],
-      "eje": null,
-      "taggedAt": null
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "bucles de verificacion"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-24T18:22:49.452Z",
+      "trabajo": [
+        "revision"
+      ]
     },
     {
       "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
