@@ -1,0 +1,420 @@
+{
+  "day": "2026-12-25",
+  "items": [
+    {
+      "title": "Orchestrator, ReAct, hand-off… what do all these AI agent words mean?",
+      "url": "https://www.youtube.com/shorts/F9K7agvyMlI",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-25T17:00:21.000Z",
+      "excerpt": "Building with AI agents comes with a lot of new words. Most of them are patterns: common ways to connect AI models, tools and code. Full video: https://youtu.be/2JahoOOwHrQ",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "patrones de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "15 AI Agent Patterns (And Which Ones You Actually Need)",
+      "url": "https://www.youtube.com/watch?v=2JahoOOwHrQ",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-25T16:00:12.000Z",
+      "excerpt": "💡 Learn how to design great software in 7 steps: https://arjan.codes/designguide. Agent frameworks and blog posts are full of words like orchestrator, ReAct, handoff and evaluator-optimizer, and it's hard to tell which ones you actually need. Most of them are simple ideas: common ways to connect A…",
+      "topics": [
+        "agents",
+        "multi-agent"
+      ],
+      "terms": [
+        "patrones de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-25T15:45:33.000Z",
+      "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Insane Space Shooter Game In One AI Prompt",
+      "url": "https://www.youtube.com/watch?v=LoI-mpmuGx8",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-25T15:30:21.000Z",
+      "excerpt": "I gave AI one prompt to make a game, and about 2 hours later I was playing an insane online space shooter live on stream. Astra 6.3 had already made a whole space game from the same words in 14 minutes, so I didn't know if Claude Opus 5.6 was going to be worth the wait. No Blender and no Higgsfield…",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Explore on the frontier, then hand off. #vercel #aigateway #ai",
+      "url": "https://www.youtube.com/shorts/TJTzdN6pub0",
+      "source": "vercel-oficial",
+      "publishedAt": "2026-12-25T15:15:30.000Z",
+      "excerpt": "Harpreet Arora, Head of AI Infrastructure of Vercel, on how teams decide what to run on a frontier model and what to hand off.",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "ai gateway"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "¿De verdad todo el mundo usa la IA en su trabajo?",
+      "url": "https://www.youtube.com/shorts/FhgWVZ_GGlI",
+      "source": "mouredev",
+      "publishedAt": "2026-12-25T15:08:28.000Z",
+      "excerpt": "Sal a la calle y pregúntale a la gente qué está haciendo la IA en su trabajo. El 90 % te va a decir algo así: → Sí, ChatGPT, me suena. → Lo utilicé el otro día. → Le pedí una receta para cocinar un pollo al horno. En esas estamos. A veces creo que nos pasamos de vueltas: nos vemos en esta burbuja y…",
+      "topics": [],
+      "terms": [
+        "adopcion de la ia en el trabajo"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Quería organizar mis agentes de IA y acabé creando un GTA",
+      "url": "https://www.youtube.com/watch?v=W4Cbsxi8_JU",
+      "source": "eric-risco",
+      "publishedAt": "2026-12-25T15:00:33.000Z",
+      "excerpt": "Con ocho sesiones abiertas de Claude Code, Codex y Antigravity, perdí de vista un arreglo urgente. Para organizar mis agentes de IA acabé creando una ciudad entera, con persecuciones al estilo GTA y hasta una cancha de baloncesto. En RSC City cada proyecto tiene su despacho. Pongo a dos agentes a p…",
+      "topics": [
+        "agents",
+        "claude-code"
+      ],
+      "terms": [
+        "organizacion de agentes"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Stop AI reviewing everyone's PR",
+      "url": "https://www.youtube.com/shorts/f1dsnKVrlnA",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-25T14:00:09.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ Other things I'm building: https://survivethenightgame.com/",
+      "topics": [
+        "llm-as-judge"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "I Asked ChatGPT Skydive for a Dog. It Even Named Him",
+      "url": "https://www.youtube.com/shorts/40r7sM6-7CA",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-25T13:00:03.000Z",
+      "excerpt": "I asked ChatGPT Skydive for a 3D dog in Blender, just by talking: brown fur, a white eye patch, a walk and a wagging tail. Then it gave him a name. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI coding courses, liv…",
+      "topics": [
+        "multimodal-models"
+      ],
+      "terms": [
+        "chatgpt skydive"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines ,…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "A Markdown file isn’t a guardrail",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-25T05:40:00.000Z",
+      "excerpt": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+      "topics": [
+        "guardrails",
+        "agents"
+      ],
+      "terms": [
+        "gobernanza agentica"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "CharlaDev: Especial de Navidad",
+      "url": "https://www.youtube.com/watch?v=y4iiw4qD21I",
+      "source": "manzdev",
+      "publishedAt": "2026-12-25T02:41:50.000Z",
+      "excerpt": "Hablamos sobre Programación, Inteligencia Artificial y programamos un poco.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-24T22:58:15.000Z",
+      "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, an…",
+      "topics": [],
+      "terms": [
+        "sqlite"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Same Prompt: GPT-6.3 Astra vs Claude Opus 5.6",
+      "url": "https://www.youtube.com/shorts/OF93-FpOH0k",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-24T21:31:48.000Z",
+      "excerpt": "Same prompt, two models. GPT-6.3 Astra in Codex came back with a fully multiplayer space game in less than 15 minutes, and then I spent about 100 changes and refinements on it, live coding with my community. Then I gave the same prompt to Claude Opus 5.6, high, in vanilla Claude Code, Ultra mode. \"…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Where Should You Start Reading An AI Trace?",
+      "url": "https://www.youtube.com/shorts/5Ki7txIHxhg",
+      "source": "hamel-husain",
+      "publishedAt": "2026-12-24T21:30:26.000Z",
+      "excerpt": "When you're doing error analysis on a long AI trace, you only need to find the first error. Start with what the user asked and what your agent gave back, then work backwards to the first thing that broke, the rest of the trace can wait. Write that error down in a sentence and move to the next trace…",
+      "topics": [
+        "evals"
+      ],
+      "terms": [
+        "analisis de errores"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "¿Para qué estudiar matemáticas?",
+      "url": "https://www.youtube.com/shorts/vC1-jufUzmc",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-24T21:05:21.000Z",
+      "excerpt": "Materias como matemáticas y experiencias como trabajar en equipo ayudan a desarrollar la lógica y a salir de la zona de confort. Episodio completo: https://youtu.be/oRHslSSdvXo #matematicas #programacion #universidad #devtalles #shorts",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Las 10 habilidades para 2027",
+      "url": "https://www.youtube.com/shorts/EZqfKTXamVM",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-24T20:03:30.000Z",
+      "excerpt": "Repasamos las diez habilidades que el informe del Foro Económico Mundial proyecta para los empleos hacia 2027. Episodio completo: https://youtu.be/RzNb8URw_uU #habilidades #empleo #ia #cafeentrelineas #shorts",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-24T20:02:13.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "source": "two-minute-papers",
+      "publishedAt": "2026-12-24T19:59:42.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "deepseek"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Is ChatGPT Skydive Just Old Computer Use?",
+      "url": "https://www.youtube.com/shorts/JnTw1BHpMh8",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-24T19:31:42.000Z",
+      "excerpt": "Is ChatGPT Skydive just old computer use? I let it work my Mac by voice, live on launch day. Spotlight couldn't find my game, so I told it to use a terminal. It opened Ghostty, found the project with its own search and typed a whole HTML page about Moon Goons by hand. Asked why it didn't just open …",
+      "topics": [
+        "computer-use"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "source": "latent-space",
+      "publishedAt": "2026-12-24T19:22:22.000Z",
+      "excerpt": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "revision de codigo automatizada"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": [
+        "revision",
+        "confianza"
+      ]
+    },
+    {
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+      "source": "latent-space",
+      "publishedAt": "2026-12-24T19:22:18.000Z",
+      "excerpt": "Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today? His answer depends a lot on whether the diff touches billing. A developer in London built a code reviewer on top of Greptile’s API before the founders did. Cust…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "revision de codigo automatizada"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": [
+        "revision",
+        "confianza"
+      ]
+    },
+    {
+      "title": "Your AI Agent Can Wake Itself Up Now (MCP Events)",
+      "url": "https://www.youtube.com/shorts/wlmZZJ7FkDk",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-24T19:03:25.000Z",
+      "excerpt": "MCP Events lets a server tell your AI agent when something happens, so it wakes up and gets to work instead of checking over and over. It's in Claude Code now, in beta. Watch the full 4 minute video: https://youtu.be/7EHMfmz3dUs What would you wake your agent up for? #claudecode #mcp #aiagents",
+      "topics": [
+        "mcp",
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "Google le cobrará a ChatGPT y Claude por entrar a tu Gmail",
+      "url": "https://www.youtube.com/watch?v=LJXDQSw6bw0",
+      "source": "midudev",
+      "publishedAt": "2026-12-24T19:00:06.000Z",
+      "excerpt": "Google empezará a cobrar a los agentes de IA por acceder a Gmail, Drive y Calendar. Desde febrero de 2027 tendrán que pasar por sus herramientas oficiales y en abril llega el cobro. Vemos cuánto costará, cómo afecta a ChatGPT y Claude, y por qué podrían acabar lanzando su propio correo. Además, Gem…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "acceso de agentes a datos"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "MCP Events in 4 Minutes",
+      "url": "https://www.youtube.com/watch?v=7EHMfmz3dUs",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-24T18:56:21.000Z",
+      "excerpt": "MCP Events lets a server tell your AI agent when something happens, so the agent can wake up and get to work instead of checking over and over. A build fails, an incident opens or a long job ends, and Claude Code can respond without you typing anything. In this video: what MCP Events is, how events…",
+      "topics": [
+        "mcp",
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "¡El Claude Code de los hackers! Un agente de IA de código abierto creado para encontrar vulnerabili",
+      "url": "https://www.youtube.com/shorts/3wDUXnPCETg",
+      "source": "midudev",
+      "publishedAt": "2026-12-24T18:34:46.000Z",
+      "excerpt": "¡El Claude Code de los hackers! Un agente de IA de código abierto creado para encontrar vulnerabilidades. Se le vincula con el ataque a la Comisión Europea y ahora se le señala por los últimos hackeos en España. Pero ojo... - En el caso de España, de momento no hay pruebas. - El problema no es Arte…",
+      "topics": [
+        "agents"
+      ],
+      "terms": [
+        "ciberseguridad"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    },
+    {
+      "title": "danielwh2/dormer",
+      "url": "https://github.com/danielwh2/dormer",
+      "source": "github-ai",
+      "publishedAt": "2026-12-23T23:44:10.000Z",
+      "excerpt": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. (★ 380)",
+      "topics": [],
+      "terms": [
+        "motor de renderizado"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-25T18:24:14.191Z",
+      "trabajo": []
+    }
+  ]
+}
