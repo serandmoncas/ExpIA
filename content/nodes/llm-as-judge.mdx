@@ -1,0 +1,36 @@
+---
+id: llm-as-judge
+title: LLM como juez
+kind: technique
+category:
+  - evaluation
+released: 2023-06
+audience:
+  - technical
+level: intermediate
+requires:
+  - evals
+  - llm
+related:
+  - evals
+  - agents
+  - guardrails
+status: rising
+summary: Usar un modelo de lenguaje para puntuar las respuestas de otro sistema de IA según una rúbrica, calibrado con juicios humanos.
+verified: false
+added: '2026-12-25'
+---
+
+## Para qué sirve
+
+Sirve para evaluar a escala respuestas abiertas, como resúmenes, respuestas de soporte o trazas de agentes, que no se pueden comprobar con una regla exacta. El juez sustituye o complementa la revisión manual y permite medir mejoras de forma continua.
+
+## Cómo se usa
+
+Se define una rúbrica clara y se le pide a un LLM que puntúe o elija entre respuestas. Después se calibra con un conjunto etiquetado por expertos humanos para comprobar que coincide con ellos.
+
+Es clave versionar juntos el juez y el dataset, y aislar el juez del entorno del agente para que este no pueda manipularlo.
+
+## Para no técnicos
+
+Es como contratar a un corrector automático que revisa miles de respuestas de una IA siguiendo una guía de criterios. Antes de confiar en él, se compara su nota con la de personas expertas para asegurarse de que califica igual de bien.
