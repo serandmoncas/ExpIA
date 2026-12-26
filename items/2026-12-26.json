@@ -1,0 +1,502 @@
+{
+  "day": "2026-12-26",
+  "items": [
+    {
+      "title": "Badi te presenta todos los cursos de Platzi gratis",
+      "url": "https://www.youtube.com/shorts/0v5oWfsimrU",
+      "source": "platzi",
+      "publishedAt": "2026-12-26T17:04:59.000Z",
+      "excerpt": "Más de 1.500 cursos de Platzi están gratis hasta este domingo 27 de diciembre, y Badi te acompaña en cada clase 🧡 Elige tu primer curso hoy en Platzi",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Enterprises don't want one model, one lab, one archetype. #vercel #aigateway #ai",
+      "url": "https://www.youtube.com/shorts/f49WXhUEi88",
+      "source": "vercel-oficial",
+      "publishedAt": "2026-12-26T17:00:20.000Z",
+      "excerpt": "Harpreet Arora, Head of AI Infrastructure of Vercel, on how AI Gateway helps enterprises hedge against the commoditization of token prices.",
+      "topics": [
+        "llm"
+      ],
+      "terms": [
+        "puerta de enlace de ia"
+      ],
+      "eje": "novedades",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Can a robot be gentle?",
+      "url": "https://www.youtube.com/shorts/WQMj9XC1LAI",
+      "source": "claude-anthropic",
+      "publishedAt": "2026-12-26T16:33:33.000Z",
+      "excerpt": "Plenty of robots are built to take care of people. At a community café in Japan, the people take care of the robot. They call it Sho-chan, and when it drifts into the air conditioning, someone comes to the rescue. Mingyang Xu made the floating fish, and he hopes it brings people together.",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Multi-agent setups can cost 15x more tokens. Start simple.",
+      "url": "https://www.youtube.com/shorts/KulK1OgnU34",
+      "source": "arjancodes",
+      "publishedAt": "2026-12-26T16:00:39.000Z",
+      "excerpt": "Every agent pattern costs money and time. Use one only when it actually adds something. Full video: https://youtu.be/2JahoOOwHrQ",
+      "topics": [
+        "multi-agent",
+        "agents"
+      ],
+      "terms": [
+        "costo de tokens"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Top 6 AI Agent Design Patterns",
+      "url": "https://www.youtube.com/watch?v=6dutPp422mE",
+      "source": "bytebytego",
+      "publishedAt": "2026-12-26T16:00:33.000Z",
+      "excerpt": "Visit https://antigravity.google to learn more and download today. Terms apply. When should one AI agent hand off a conversation to another? When should several agents work in parallel? We walk through six ways to coordinate AI agents, from a two-step invoice check to a shared task board for buildi…",
+      "topics": [
+        "multi-agent",
+        "agents"
+      ],
+      "terms": [
+        "patrones de diseno de agentes"
+      ],
+      "eje": "arquitectura",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-26T15:10:46.000Z",
+      "excerpt": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the aud…",
+      "topics": [],
+      "terms": [
+        "software de nicho"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Eight Claude Code Sessions, One Conversation",
+      "url": "https://www.youtube.com/shorts/CFDid-L4ZOE",
+      "source": "ai-engineer",
+      "publishedAt": "2026-12-26T15:00:23.000Z",
+      "excerpt": "Lydia Hallie (@theavocoder) shows how one Claude Code session can split up the work, launch the others and check their results. From @anthropic-ai. Full talk from AI Engineer Code Summit https://youtu.be/vlfCjWuv4es",
+      "topics": [
+        "claude-code",
+        "agents",
+        "multi-agent"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": [
+        "delegacion"
+      ]
+    },
+    {
+      "title": "Opus 5.6 vs Astra 6.3 Make the Same Space Game",
+      "url": "https://www.youtube.com/watch?v=0gtheEV2WJI",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-26T15:00:15.000Z",
+      "excerpt": "I gave Claude Opus 5.6 and Astra 6.3 the exact same prompt to make an online space game, and it feels like PlayStation 1 versus PlayStation 5. Astra had its first version ready in about 14 minutes, and Opus cooked for 2 hours, so I wanted to see if it was worth the wait. I put them side by side on …",
+      "topics": [
+        "claude"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "ChatGPT Skydive Played My Game Live: 2nd Place, Then It Hit Its Limit",
+      "url": "https://www.youtube.com/shorts/gG6HQWi3M3s",
+      "source": "ray-fernando",
+      "publishedAt": "2026-12-26T14:31:42.000Z",
+      "excerpt": "Can ChatGPT Skydive play video games? I gave OpenAI's new computer-use app my mouse and my own browser game, Moon Goons, live on stream. It died first (\"Steering works, but the input lag makes aiming hard\"), learned the game from its instructions, kept playing while it checked on another task, and …",
+      "topics": [
+        "computer-use"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Todos los cursos de Platzi gratis hasta el domingo 27 de diciembre.",
+      "url": "https://www.youtube.com/shorts/XVjBrfsNoIo",
+      "source": "platzi",
+      "publishedAt": "2026-12-26T14:04:50.000Z",
+      "excerpt": "Todos los cursos de Platzi están gratis hasta este domingo 27 de diciembre ⚽ IA, inglés, finanzas o liderazgo: elige ese pendiente que se te quedó en 2026 y remonta el año en sus últimos minutos. Empieza hoy en Platzi",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Claude Code's Creator: Delete Your CLAUDE.md",
+      "url": "https://www.youtube.com/watch?v=xucX42KNyFk",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-26T14:00:38.000Z",
+      "excerpt": "The creator of Claude Code just shared how he uses it today, and it's a different setup from the one he posted in January. This video covers his advice to start by deleting your CLAUDE.md, and how to try that safely. It also covers what Boris Cherny uses now, what he stopped using, and the one tip …",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "How Claude Code's Creator Uses It Now #shorts",
+      "url": "https://www.youtube.com/shorts/xbDk8iU6-1g",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-26T14:00:37.000Z",
+      "excerpt": "Projects, the cloud, no more plan mode, and delete your CLAUDE.md. What could you not delete? Based on Boris Cherny's public posts and talks. He and Anthropic had no part in making this video. Watch the full video: https://youtu.be/xucX42KNyFk FOLLOW ME → Website: https://dub.sh/dev-digest → X/Twit…",
+      "topics": [
+        "claude-code"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": [
+        "harness"
+      ]
+    },
+    {
+      "title": "How xQc prompts AI",
+      "url": "https://www.youtube.com/shorts/b5r2IdyB-xA",
+      "source": "web-dev-cody",
+      "publishedAt": "2026-12-26T14:00:03.000Z",
+      "excerpt": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/ Other things I'm building: https://survivethenightgame.com/",
+      "topics": [
+        "prompting"
+      ],
+      "terms": [],
+      "eje": "interfaces",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "ChatGPT Skydive Did 5 Jobs in a Row and Forgot Only One",
+      "url": "https://www.youtube.com/shorts/tZ2RrpVRO28",
+      "source": "leon-van-zyl",
+      "publishedAt": "2026-12-26T13:00:57.000Z",
+      "excerpt": "One spoken request for ChatGPT Skydive: screenshot my 3D dog in Unreal Engine, turn him into a lifelike puppy in ChatGPT, and hang the portrait in the game. 🎁 Get the resources from this video + my free AI builder course: https://skool.com/leonvanzyl 🚀 Go deeper inside Agentic Labs: AI coding cou…",
+      "topics": [
+        "computer-use"
+      ],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Todos los cursos gratis hasta el domingo 27 de diciembe aprovéchalos y suscríbete",
+      "url": "https://www.youtube.com/shorts/TULFRac3WYs",
+      "source": "platzi",
+      "publishedAt": "2026-12-26T12:42:04.000Z",
+      "excerpt": "Todos los cursos de Platzi están gratis hasta este domingo 27 de diciembre ☁️ Si esperabas una señal para empezar, aquí está. Entra hoy a Platzi 👉",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+      "source": "two-minute-papers",
+      "publishedAt": "2026-12-26T09:19:22.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+      "source": "two-minute-papers",
+      "publishedAt": "2026-12-26T07:06:07.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you …",
+      "topics": [
+        "claude",
+        "guardrails"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": [
+        "confianza"
+      ]
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "excerpt": "",
+      "topics": [
+        "llm"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "source": "github-ai",
+      "publishedAt": "2026-12-25T22:36:33.000Z",
+      "excerpt": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (★ 1634)",
+      "topics": [
+        "mcp"
+      ],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "The Worse AI Picture Won #shorts",
+      "url": "https://www.youtube.com/shorts/_H8uXVOsxzU",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-25T22:29:29.000Z",
+      "excerpt": "Claude Code drew The Great Wave and lost to a pile of rectangles. A script scored every change. If the score went up, the change stayed. If it didn't, it got undone. That's hill climbing. After 35 rounds the wave scored 47. A second picture made of plain rectangles scored 61, because the score only…",
+      "topics": [
+        "claude-code",
+        "evals"
+      ],
+      "terms": [
+        "escalada de colinas"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Hill Climbing in 5 Minutes",
+      "url": "https://www.youtube.com/watch?v=5L4ZGiNUqcI",
+      "source": "developers-digest",
+      "publishedAt": "2026-12-25T22:26:54.000Z",
+      "excerpt": "Claude Code had one job: redraw The Great Wave with at most 60 flat shapes. A script scored every change, kept the ones that helped and undid the rest. 35 rounds later it had gone from a blank sheet to a wave you'd recognise. Then a picture made of plain rectangles beat it on the same score. That's…",
+      "topics": [
+        "claude-code",
+        "evals"
+      ],
+      "terms": [
+        "escalada de colinas"
+      ],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Do Private Holdout Sets Catch Benchmark Overfitting?",
+      "url": "https://www.youtube.com/shorts/A_BZmuIpbfk",
+      "source": "hamel-husain",
+      "publishedAt": "2026-12-25T21:30:30.000Z",
+      "excerpt": "A private holdout set won't protect a public benchmark for long. Once labs know what kind of tasks are in it, they can build lots of similar ones to train on. The eval that stays useful to you is the one built on your own product's data, because nobody else is training on it.",
+      "topics": [
+        "evals"
+      ],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": [
+        "revision"
+      ]
+    },
+    {
+      "title": "Tu portafolio ya no es un clon de Netflix",
+      "url": "https://www.youtube.com/shorts/y241E6F4VfE",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-25T21:02:33.000Z",
+      "excerpt": "Hoy conviene tener en el portafolio una aplicación que resuelva una necesidad real y que alguien esté usando. Episodio completo: https://youtu.be/oRHslSSdvXo #portafolio #programacion #desarrollodesoftware #devtalles #shorts",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "¿Qué pasó con AI este 2026?",
+      "url": "https://www.youtube.com/shorts/6eOajoAtSY0",
+      "source": "platzi",
+      "publishedAt": "2026-12-25T20:29:48.000Z",
+      "excerpt": "4 cosas impresionantes con AI en este 2026 🎄💚",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Platzi gratis hasta el 27 de diciembre",
+      "url": "https://www.youtube.com/shorts/svrfGAlrBGk",
+      "source": "platzi",
+      "publishedAt": "2026-12-25T20:05:11.000Z",
+      "excerpt": "Todo Platzi está gratis del 25 al domingo 27 de diciembre 💚",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "No sabes más que la barbería",
+      "url": "https://www.youtube.com/shorts/I3tlhHBNzQY",
+      "source": "fernando-herrera",
+      "publishedAt": "2026-12-25T20:04:26.000Z",
+      "excerpt": "Antes de ofrecer una solución a un negocio, conviene entender cómo trabaja y qué problemas tiene. Episodio completo: https://youtu.be/RzNb8URw_uU #programacion #desarrollodesoftware #negocios #cafeentrelineas #shorts",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-25T19:53:20.000Z",
+      "excerpt": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you r…",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "“The best competition is with yourself”",
+      "url": "https://www.youtube.com/shorts/Gzwiwv1SBNw",
+      "source": "pragmatic-engineer",
+      "publishedAt": "2026-12-25T19:00:30.000Z",
+      "excerpt": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale See the full episode on The Pragmatic Engineer Podcast",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Why Anthropic's lead has held in the AI race. #vercel #aigateway #ai",
+      "url": "https://www.youtube.com/shorts/MJ32kgqhmbY",
+      "source": "vercel-oficial",
+      "publishedAt": "2026-12-25T18:45:33.000Z",
+      "excerpt": "Harpreet Arora, Head of AI Infrastructure of Vercel, on what customer usage shows about the race among AI labs.",
+      "topics": [],
+      "terms": [],
+      "eje": "novedades",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-25T15:34:21.000Z",
+      "excerpt": "Just read through Anthropic’s privacy policy https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt o…",
+      "topics": [],
+      "terms": [
+        "privacidad de datos"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "source": "stackoverflow-blog",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "excerpt": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.",
+      "topics": [],
+      "terms": [
+        "pensamiento critico"
+      ],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-25T14:05:26.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "source": "hackernews-ai",
+      "publishedAt": "2026-12-25T09:12:35.000Z",
+      "excerpt": "",
+      "topics": [],
+      "terms": [],
+      "eje": null,
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    },
+    {
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "simon-willison",
+      "publishedAt": "2026-12-25T08:57:27.000Z",
+      "excerpt": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "topics": [],
+      "terms": [],
+      "eje": "herramientas",
+      "taggedAt": "2026-12-26T17:24:23.782Z",
+      "trabajo": []
+    }
+  ]
+}
