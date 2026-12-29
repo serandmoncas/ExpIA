@@ -29,6 +29,16 @@ describe('parseFeed', () => {
       excerpt: 'Explicación de MCP paso a paso.',
     }])
   })
+  it('convierte las referencias numéricas y entidades HTML que el XML deja sin traducir', () => {
+    const rss = `<rss version="2.0"><channel><item>
+      <title>Prompts aren&#x27;t guardrails &#8212; caf&eacute; &amp;amp; m&aacute;s</title>
+      <link>https://blog.example.com/a</link><pubDate>Fri, 18 Dec 2026 10:00:00 GMT</pubDate>
+      <description>&lt;p&gt;It&amp;#39;s &lt;b&gt;real&lt;/b&gt;&lt;/p&gt;</description>
+    </item></channel></rss>`
+    const [item] = parseFeed(rss, 'blog')
+    expect(item.title).toBe("Prompts aren't guardrails — café & más")
+    expect(item.excerpt).toBe("It's real")
+  })
   it('falla con un documento que no es un feed', () => {
     expect(() => parseFeed('<html><body>Captcha</body></html>', 'x')).toThrow(/no es un feed/)
   })
@@ -39,6 +49,10 @@ describe('parseHackerNews', () => {
     const items = parseHackerNews(fixture('hn.json'), 'hn')
     expect(items.map((i) => i.url)).toEqual(['https://github.com/example/agente', 'https://news.ycombinator.com/item?id=2'])
     expect(items[1].excerpt).toBe('Pregunta')
+  })
+  it('convierte las entidades del título y del texto', () => {
+    const json = JSON.stringify({ hits: [{ objectID: '9', title: 'Show HN: It&#x27;s &quot;fast&quot;', url: null, created_at: '2026-10-22T10:00:00.000Z', story_text: 'I&#x27;m <i>here</i>' }] })
+    expect(parseHackerNews(json, 'hn')[0]).toMatchObject({ title: 'Show HN: It\'s "fast"', excerpt: "I'm here" })
   })
 })
 
