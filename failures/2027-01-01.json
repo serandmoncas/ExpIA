@@ -1,0 +1,6 @@
+{
+  "day": "2027-01-01",
+  "failures": [
+    "hackernews-ai: The operation was aborted due to timeout (https://hn.algolia.com/api/v1/search?query=AI+agent&tags=story&numericFilters=created_at_i%3E1798227009%2Cpoints%3E%3D200&hitsPerPage=30)"
+  ]
+}
